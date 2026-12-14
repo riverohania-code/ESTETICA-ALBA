@@ -1,0 +1,1927 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Descubre los servicios de cabello, uñas, maquillaje y mirada perfecta de Estética ALBA.">
+
+    <title>Nuestros Servicios | Estética ALBA</title>
+
+    <!-- Bootstrap -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Iconos -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Tipografías -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* PALETA DE COLORES */
+
+        :root {
+            --vino: #641F27;
+            --negro: #191313;
+            --rosa: #D5A39A;
+            --beige: #E7DFD1;
+            --crema: #F6F2E7;
+            --dorado: #B49A72;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: var(--crema);
+            color: var(--negro);
+            font-family: 'DM Sans', Arial, sans-serif;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Bodoni Moda', Georgia, serif;
+            font-weight: 500;
+            letter-spacing: -2px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* BARRA SUPERIOR */
+
+        .top-bar {
+            background: var(--negro);
+            color: var(--crema);
+            padding: 11px 15px;
+            text-align: center;
+            font-size: 10px;
+            letter-spacing: 4px;
+        }
+
+        /* NAVBAR */
+
+        .navbar {
+            background: var(--crema);
+            border-bottom: 1px solid #D5C8B7;
+            padding: 10px 0;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--vino);
+        }
+
+        .brand img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+            mix-blend-mode: multiply;
+        }
+
+        .brand span {
+            font-family: 'Bodoni Moda', Georgia, serif;
+            font-size: 19px;
+            line-height: 1;
+            letter-spacing: 3px;
+        }
+
+        .nav-link {
+            color: var(--negro);
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 12px !important;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--vino) !important;
+        }
+
+        .nav-link.active {
+            border-bottom: 1px solid var(--vino);
+        }
+
+        .nav-book {
+            background: var(--vino);
+            color: var(--crema) !important;
+            padding: 13px 22px !important;
+        }
+
+        .nav-book:hover {
+            background: var(--negro);
+            color: white !important;
+        }
+
+        /* ENCABEZADO */
+
+        .services-hero {
+            background: var(--vino);
+            color: var(--crema);
+            overflow: hidden;
+        }
+
+        .hero-content {
+            padding: 90px 12%;
+            min-height: 550px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .eyebrow {
+            font-size: 11px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(65px, 8vw, 125px);
+            line-height: 0.90;
+            letter-spacing: -5px;
+            margin: 30px 0;
+            animation: aparecer 1s ease;
+        }
+
+        .hero-content h1 em {
+            color: #EAD2C4;
+        }
+
+        .hero-content p {
+            font-size: 15px;
+            line-height: 1.9;
+            max-width: 430px;
+            color: var(--beige);
+        }
+
+        .hero-image {
+            position: relative;
+            min-height: 550px;
+            height: 100%;
+            background: var(--negro);
+        }
+
+        .hero-image img {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .image-label {
+            position: absolute;
+            bottom: 25px;
+            right: 25px;
+            color: white;
+            background: #19131380;
+            padding: 12px 18px;
+            font-size: 10px;
+            letter-spacing: 3px;
+        }
+
+        /* BOTONES */
+
+        .btn-alba {
+            display: inline-block;
+            background: var(--vino);
+            color: var(--crema);
+            border: 1px solid var(--vino);
+            padding: 15px 25px;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .btn-alba:hover {
+            background: var(--negro);
+            color: white;
+            border-color: var(--negro);
+            transform: translateY(-3px);
+        }
+
+        .btn-light-alba {
+            background: var(--crema);
+            color: var(--vino);
+            border-color: var(--crema);
+        }
+
+        .btn-outline-alba {
+            background: transparent;
+            color: var(--vino);
+            border: 1px solid var(--vino);
+        }
+
+        .btn-outline-alba:hover {
+            background: var(--vino);
+            color: white;
+        }
+
+        /* CONTENIDO PRINCIPAL */
+
+        .main-layout {
+            max-width: 1450px;
+            margin: auto;
+            padding: 80px 6%;
+        }
+
+        .section-label {
+            color: var(--vino);
+            font-size: 11px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            color: var(--vino);
+            font-size: clamp(45px, 6vw, 85px);
+            line-height: 1;
+            margin-bottom: 25px;
+        }
+
+        .intro {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 65px;
+        }
+
+        .intro p {
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+        .decorative-line {
+            width: 65px;
+            height: 1px;
+            background: var(--dorado);
+            margin: 25px auto;
+        }
+
+        /* ASIDE */
+
+        .beauty-aside {
+            background: var(--negro);
+            color: var(--crema);
+            padding: 35px 25px;
+        }
+
+        .beauty-aside h3 {
+            font-size: 42px;
+            line-height: 1;
+            margin: 25px 0;
+        }
+
+        .beauty-aside p {
+            color: var(--beige);
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        .beauty-aside .eyebrow {
+            color: var(--rosa);
+        }
+
+        .aside-line {
+            height: 1px;
+            background: #FFFFFF30;
+            margin: 25px 0;
+        }
+
+        /* FILTROS DE SERVICIOS */
+
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 30px;
+        }
+
+        .filter-btn {
+            background: transparent;
+            color: var(--vino);
+            border: 1px solid #641F2750;
+            padding: 11px 18px;
+            font-size: 11px;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--vino);
+            color: white;
+            border-color: var(--vino);
+        }
+
+        /* TARJETAS */
+
+        .service-card {
+            background: #FFFCF5;
+            border: 1px solid #D5C8B7;
+            height: 100%;
+            overflow: hidden;
+            transition: 0.4s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 15px 35px #641F271A;
+        }
+
+        .service-image {
+            position: relative;
+            height: 340px;
+            overflow: hidden;
+            background: var(--vino);
+        }
+
+        .service-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.7s;
+        }
+
+        .service-card:hover img {
+            transform: scale(1.07);
+        }
+
+        .service-number {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: var(--crema);
+            color: var(--vino);
+            padding: 10px 15px;
+            font-size: 11px;
+            letter-spacing: 2px;
+        }
+
+        .service-body {
+            padding: 30px;
+        }
+
+        .service-category {
+            color: var(--vino);
+            font-size: 10px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .service-body h3 {
+            font-size: 48px;
+            color: var(--vino);
+            margin: 12px 0;
+            line-height: 1;
+        }
+
+        .service-body p {
+            font-size: 13px;
+            line-height: 1.8;
+            color: #655854;
+        }
+
+        .service-list {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0 25px;
+        }
+
+        .service-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #E5DCD0;
+            font-size: 13px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .service-list i {
+            color: var(--vino);
+            font-size: 11px;
+        }
+
+        /* SECCIÓN DESTACADA */
+
+        .feature {
+            background: var(--negro);
+            color: var(--crema);
+            margin-top: 85px;
+            overflow: hidden;
+        }
+
+        .feature-image {
+            width: 100%;
+            height: 100%;
+            min-height: 420px;
+            object-fit: cover;
+        }
+
+        .feature-content {
+            padding: 60px 10%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            height: 100%;
+        }
+
+        .feature-content .eyebrow {
+            color: var(--rosa);
+        }
+
+        .feature-content h2 {
+            font-size: clamp(45px, 5vw, 80px);
+            line-height: 1;
+            margin: 25px 0;
+        }
+
+        .feature-content p {
+            font-size: 14px;
+            line-height: 1.9;
+            color: var(--beige);
+            margin-bottom: 25px;
+        }
+
+        /* FRASE MOTIVACIONAL */
+
+        .quote {
+            background: var(--vino);
+            color: var(--crema);
+            text-align: center;
+            padding: 90px 8%;
+            margin-top: 45px;
+        }
+
+        .quote h2 {
+            font-size: clamp(40px, 6vw, 80px);
+            line-height: 1.1;
+            margin: 25px 0;
+        }
+
+        .quote p {
+            font-size: 14px;
+            line-height: 1.9;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        /* MODAL DE SERVICIOS */
+
+        .modal-content {
+            background: var(--crema);
+            border: none;
+            border-radius: 0;
+        }
+
+        .modal-header {
+            background: var(--vino);
+            color: var(--crema);
+            padding: 20px 25px;
+            border: none;
+        }
+
+        .modal-header .btn-close {
+            filter: invert(1);
+        }
+
+        .modal-title {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .modal-body {
+            padding: 0;
+        }
+
+        .modal-photo {
+            width: 100%;
+            height: 100%;
+            min-height: 420px;
+            object-fit: cover;
+            background: var(--vino);
+        }
+
+        .modal-info {
+            padding: 35px;
+        }
+
+        .modal-info h2 {
+            font-size: 55px;
+            line-height: 1;
+            color: var(--vino);
+            margin-bottom: 20px;
+        }
+
+        .modal-info p {
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .modal-service {
+            display: block;
+            padding: 13px 10px;
+            border-bottom: 1px solid #D5C8B7;
+            font-size: 13px;
+            cursor: pointer;
+        }
+
+        .modal-service:hover {
+            background: var(--beige);
+        }
+
+        .modal-service input {
+            accent-color: var(--vino);
+            margin-right: 10px;
+        }
+
+        /* FOOTER */
+
+        .beauty-band {
+            background: var(--negro);
+            color: var(--crema);
+            text-align: center;
+            padding: 24px 15px;
+            font-size: 11px;
+            letter-spacing: 4px;
+        }
+
+        footer {
+            background: var(--negro);
+            color: var(--crema);
+            padding: 50px 0 25px;
+        }
+
+        .footer-brand {
+            font-family: 'Bodoni Moda', Georgia, serif;
+            font-size: 50px;
+            letter-spacing: 8px;
+        }
+
+        footer small {
+            font-size: 11px;
+            color: var(--beige);
+        }
+
+        footer a {
+            color: var(--crema);
+            transition: 0.3s;
+        }
+
+        footer a:hover {
+            color: var(--rosa);
+        }
+
+        .social {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .social i {
+            font-size: 21px;
+        }
+
+        .image-note {
+            border-top: 1px solid #FFFFFF25;
+            margin-top: 30px;
+            padding-top: 20px;
+            text-align: center;
+            font-size: 10px;
+            color: var(--beige);
+        }
+
+        /* BOTÓN FLOTANTE */
+
+        .float-wa {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 55px;
+            height: 55px;
+            background: var(--vino);
+            color: white;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            font-size: 25px;
+            z-index: 100;
+            box-shadow: 0 5px 25px #00000030;
+            transition: 0.3s;
+        }
+
+        .float-wa:hover {
+            background: var(--negro);
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        /* ANIMACIONES */
+
+        @keyframes aparecer {
+
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+        }
+
+        .fallback {
+            background: linear-gradient(
+                135deg,
+                var(--vino),
+                var(--negro)
+            );
+        }
+
+        :focus-visible {
+            outline: 3px solid var(--dorado);
+            outline-offset: 4px;
+        }
+
+        /* DISEÑO RESPONSIVE */
+
+        @media (max-width: 991px) {
+
+            .navbar-nav {
+                padding: 15px 0;
+            }
+
+            .hero-content {
+                padding: 65px 8%;
+                min-height: 450px;
+            }
+
+            .hero-image {
+                min-height: 450px;
+            }
+
+            .beauty-aside {
+                margin-bottom: 25px;
+            }
+
+        }
+
+        @media (max-width: 767px) {
+
+            .top-bar {
+                font-size: 8px;
+                letter-spacing: 2px;
+            }
+
+            .brand img {
+                width: 50px;
+                height: 50px;
+            }
+
+            .hero-content {
+                padding: 55px 7%;
+                min-height: 400px;
+            }
+
+            .hero-content h1 {
+                letter-spacing: -3px;
+            }
+
+            .hero-image {
+                min-height: 350px;
+            }
+
+            .main-layout {
+                padding: 50px 5%;
+            }
+
+            .service-image {
+                height: 300px;
+            }
+
+            .service-body {
+                padding: 25px;
+            }
+
+            .feature-content {
+                padding: 45px 8%;
+            }
+
+            .feature-image {
+                min-height: 300px;
+                max-height: 400px;
+            }
+
+            .modal-photo {
+                min-height: 250px;
+                max-height: 300px;
+            }
+
+            .quote {
+                padding: 60px 7%;
+            }
+
+            .beauty-band {
+                font-size: 9px;
+                letter-spacing: 2px;
+            }
+
+            .social {
+                margin-top: 20px;
+            }
+
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation: none !important;
+                transition: none !important;
+                scroll-behavior: auto !important;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- BARRA SUPERIOR -->
+
+    <div class="top-bar">
+        THE BEAUTY EDIT ✦ BEAUTY ON YOUR TERMS
+    </div>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+
+        <div class="container">
+
+            <a class="brand" href="index.html">
+
+                <img src="logo-alba.webp"
+                     alt="Logotipo de Estética ALBA">
+
+                <span>ESTÉTICA<br>ALBA</span>
+
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menu"
+                    aria-label="Abrir menú"
+                    aria-controls="menu"
+                    aria-expanded="false">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <div class="navbar-nav ms-auto gap-lg-3">
+
+                    <a class="nav-link" href="index.html">
+                        Home
+                    </a>
+
+                    <a class="nav-link active"
+                       href="servicios.html"
+                       aria-current="page">
+
+                        Nuestros servicios
+
+                    </a>
+
+                    <a class="nav-link" href="hairmatch.html">
+                        Hair Match
+                    </a>
+
+                    <a class="nav-link" href="glowreels.html">
+                        Glow Reels
+                    </a>
+
+                    <a class="nav-link nav-book"
+                       href="reservaciones.html">
+
+                        Book your glow ↗
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- ENCABEZADO PRINCIPAL -->
+
+    <header class="services-hero">
+
+        <div class="row g-0">
+
+            <div class="col-lg-6">
+
+                <div class="hero-content">
+
+                    <div class="eyebrow">
+                        02 / THE BEAUTY COLLECTION
+                    </div>
+
+                    <h1>
+                        Beauty<br>
+                        <em>rituals.</em>
+                    </h1>
+
+                    <p>
+                        Cada detalle cuenta. Descubre nuestros
+                        servicios y encuentra la experiencia
+                        perfecta para realzar tu belleza,
+                        confianza y estilo.
+                    </p>
+
+                    <a href="#coleccion"
+                       class="btn-alba btn-light-alba mt-3">
+
+                        Explorar servicios ↓
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <div class="hero-image">
+
+                    <img src="fotos/maquillaje.webp"
+                         alt="Retrato editorial de maquillaje">
+
+                    <div class="image-label">
+                        ALBA / BEAUTY EDIT NO. 02
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main class="main-layout" id="coleccion">
+
+        <!-- INTRODUCCIÓN -->
+
+        <section class="intro">
+
+            <div class="section-label">
+                THE ART OF SELF-CARE
+            </div>
+
+            <h2 class="section-title">
+
+                Más que belleza,<br>
+                <em>una experiencia.</em>
+
+            </h2>
+
+            <div class="decorative-line"></div>
+
+            <p>
+                En Estética Alba queremos que cada visita
+                sea un momento para ti. Nuestros servicios
+                están pensados para ayudarte a expresar
+                tu personalidad y sentirte bien contigo.
+            </p>
+
+        </section>
+
+        <!-- ASIDE Y SERVICIOS -->
+
+        <div class="row g-4">
+
+            <!-- COLUMNA LATERAL -->
+
+            <aside class="col-lg-3">
+
+                <div class="beauty-aside">
+
+                    <div class="eyebrow">
+                        THE ALBA PHILOSOPHY
+                    </div>
+
+                    <h3>
+                        Realza tu belleza,
+                        <em>confianza y estilo.</em>
+                    </h3>
+
+                    <p>
+                        Creemos que la belleza comienza
+                        cuando te sientes bien contigo.
+                        Por eso, cada servicio se adapta
+                        a tus gustos y necesidades.
+                    </p>
+
+                    <div class="aside-line"></div>
+
+                    <p>
+                        <i class="bi bi-stars me-2"></i>
+                        Atención personalizada
+                    </p>
+
+                    <p>
+                        <i class="bi bi-heart me-2"></i>
+                        Belleza sin etiquetas
+                    </p>
+
+                    <p>
+                        <i class="bi bi-gem me-2"></i>
+                        Cuidado en cada detalle
+                    </p>
+
+                    <div class="aside-line"></div>
+
+                    <a href="reservaciones.html"
+                       class="btn-alba btn-light-alba w-100 text-center">
+
+                        Agenda tu cita ↗
+
+                    </a>
+
+                </div>
+
+            </aside>
+
+            <!-- GALERÍA DE SERVICIOS -->
+
+            <section class="col-lg-9">
+
+                <!-- FILTROS INTERACTIVOS -->
+
+                <div class="filter-bar">
+
+                    <button class="filter-btn active"
+                            data-filter="todos"
+                            aria-pressed="true">
+
+                        Todos
+
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="cabello"
+                            aria-pressed="false">
+
+                        Cabello
+
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="unas"
+                            aria-pressed="false">
+
+                        Uñas
+
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="maquillaje"
+                            aria-pressed="false">
+
+                        Maquillaje
+
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="mirada"
+                            aria-pressed="false">
+
+                        Mirada perfecta
+
+                    </button>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- SERVICIO 1: CABELLO -->
+
+                    <div class="col-md-6 service-item"
+                         data-category="cabello">
+
+                        <article class="service-card">
+
+                            <div class="service-image">
+
+                                <img src="fotos/cabello.webp"
+                                     alt="Cabello con ondas y acabado profesional"
+                                     loading="lazy">
+
+                                <span class="service-number">
+                                    01 / HAIR
+                                </span>
+
+                            </div>
+
+                            <div class="service-body">
+
+                                <div class="service-category">
+                                    THE HAIR EDIT
+                                </div>
+
+                                <h3>Cabello.</h3>
+
+                                <p>
+                                    Renueva tu imagen y encuentra
+                                    un estilo que refleje quién eres.
+                                </p>
+
+                                <ul class="service-list">
+
+                                    <li>
+                                        Cortes de cabello
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </li>
+
+                                    <li>
+                                        Tintes
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </li>
+
+                                    <li>
+                                        Reflejos
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </li>
+
+                                    <li>
+                                        Tratamientos capilares
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </li>
+
+                                </ul>
+
+                                <button class="btn-alba w-100 ver-servicio"
+                                        data-service="cabello">
+
+                                    Ver más ↗
+
+                                </button>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <!-- SERVICIO 2: UÑAS -->
+
+                    <div class="col-md-6 service-item"
+                         data-category="unas">
+
+                        <article class="service-card">
+
+                            <div class="service-image">
+
+                                <img src="fotos/unas.webp"
+                                     alt="Manicura elegante en color vino"
+                                     loading="lazy">
+
+                                <span class="service-number">
+                                    02 / NAILS
+                                </span>
+
+                            </div>
+
+                            <div class="service-body">
+
+                                <div class="service-category">
+                                    THE NAIL EDIT
+                                </div>
+
+                                <h3>Uñas.</h3>
+
+                                <p>
+                                    Pequeños detalles que hacen
+                                    una gran diferencia en tu estilo.
+                                </p>
+
+                                <ul class="service-list">
+
+                                    <li>
+                                        Gelish
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </li>
+
+                                    <li>
+                                        Uñas acrílicas
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </li>
+
+                                    <li>
+                                        Manicure
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </li>
+
+                                    <li>
+                                        Pedicure
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </li>
+
+                                </ul>
+
+                                <button class="btn-alba w-100 ver-servicio"
+                                        data-service="unas">
+
+                                    Ver más ↗
+
+                                </button>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <!-- SERVICIO 3: MAQUILLAJE -->
+
+                    <div class="col-md-6 service-item"
+                         data-category="maquillaje">
+
+                        <article class="service-card">
+
+                            <div class="service-image">
+
+                                <img src="fotos/maquillaje.webp"
+                                     alt="Maquillaje editorial elegante"
+                                     loading="lazy">
+
+                                <span class="service-number">
+                                    03 / MAKEUP
+                                </span>
+
+                            </div>
+
+                            <div class="service-body">
+
+                                <div class="service-category">
+                                    THE MAKEUP EDIT
+                                </div>
+
+                                <h3>Maquillaje.</h3>
+
+                                <p>
+                                    Realza tus facciones y disfruta
+                                    cada ocasión con un look especial.
+                                </p>
+
+                                <ul class="service-list">
+
+                                    <li>
+                                        Maquillaje social
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </li>
+
+                                    <li>
+                                        Maquillaje para eventos
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </li>
+
+                                    <li>
+                                        Ocasiones especiales
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </li>
+
+                                    <li>
+                                        Looks personalizados
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </li>
+
+                                </ul>
+
+                                <button class="btn-alba w-100 ver-servicio"
+                                        data-service="maquillaje">
+
+                                    Ver más ↗
+
+                                </button>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <!-- SERVICIO 4: MIRADA PERFECTA -->
+
+                    <div class="col-md-6 service-item"
+                         data-category="mirada">
+
+                        <article class="service-card">
+
+                            <div class="service-image">
+
+                                <img src="fotos/mirada.webp"
+                                     alt="Diseño de cejas y pestañas"
+                                     loading="lazy">
+
+                                <span class="service-number">
+                                    04 / BROWS & LASHES
+                                </span>
+
+                            </div>
+
+                            <div class="service-body">
+
+                                <div class="service-category">
+                                    THE EYE EDIT
+                                </div>
+
+                                <h3>Mirada perfecta.</h3>
+
+                                <p>
+                                    Destaca la expresión natural
+                                    de tu mirada con un cuidado
+                                    personalizado.
+                                </p>
+
+                                <ul class="service-list">
+
+                                    <li>
+                                        Diseño de cejas
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </li>
+
+                                    <li>
+                                        Lifting de pestañas
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </li>
+
+                                    <li>
+                                        Depilación facial
+                                        <i class="bi bi-arrow-up-right"></i>
+                                    </li>
+
+                                </ul>
+
+                                <button class="btn-alba w-100 ver-servicio"
+                                        data-service="mirada">
+
+                                    Ver más ↗
+
+                                </button>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- SECCIÓN DESTACADA -->
+
+        <section class="feature">
+
+            <div class="row g-0">
+
+                <div class="col-lg-6">
+
+                    <img src="fotos/editorial.webp"
+                         alt="Inspiración editorial de belleza"
+                         class="feature-image"
+                         loading="lazy">
+
+                </div>
+
+                <div class="col-lg-6">
+
+                    <div class="feature-content">
+
+                        <div class="eyebrow">
+                            THE BEAUTY LAB
+                        </div>
+
+                        <h2>
+
+                            Find your<br>
+                            <em>perfect shade.</em>
+
+                        </h2>
+
+                        <p>
+                            ¿Estás pensando en cambiar tu color
+                            de cabello, pero no sabes qué tono
+                            elegir? Descubre Hair Match, nuestro
+                            cuestionario de colorimetría que te
+                            ayudará a encontrar nuevas ideas
+                            para tu próximo cambio de look.
+                        </p>
+
+                        <a href="hairmatch.html"
+                           class="btn-alba btn-light-alba">
+
+                            Descubre Hair Match ↗
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FRASE MOTIVACIONAL -->
+
+        <section class="quote">
+
+            <div class="eyebrow">
+                A LITTLE LOVE FOR YOURSELF
+            </div>
+
+            <h2>
+
+                Consiente, renuévate<br>
+                <em>y descubre tu mejor versión.</em>
+
+            </h2>
+
+            <p>
+                Dedicarte tiempo también es una forma
+                de amor propio. Haz de tu bienestar
+                una prioridad.
+            </p>
+
+            <a href="reservaciones.html"
+               class="btn-alba btn-light-alba mt-4">
+
+                Book your glow ↗
+
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- MODAL INTERACTIVO -->
+
+    <div class="modal fade"
+         id="servicioModal"
+         tabindex="-1"
+         aria-labelledby="modalTitulo"
+         aria-hidden="true">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h2 class="modal-title" id="modalTitulo">
+                        THE ALBA EXPERIENCE
+                    </h2>
+
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal"
+                            aria-label="Cerrar">
+
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <div class="row g-0">
+
+                        <div class="col-md-5">
+
+                            <img id="modalImagen"
+                                 class="modal-photo"
+                                 alt="Imagen del servicio">
+
+                        </div>
+
+                        <div class="col-md-7">
+
+                            <div class="modal-info">
+
+                                <div class="section-label">
+                                    YOUR BEAUTY RITUAL
+                                </div>
+
+                                <h2 id="modalNombre"></h2>
+
+                                <p id="modalDescripcion"></p>
+
+                                <p class="fw-semibold">
+                                    Selecciona el servicio que deseas:
+                                </p>
+
+                                <div id="modalServicios"></div>
+
+                                <p class="small text-secondary mt-3">
+                                    Los precios y la disponibilidad
+                                    se confirman al solicitar tu cita.
+                                </p>
+
+                                <button class="btn-alba w-100 mt-2"
+                                        id="reservarServicio">
+
+                                    Reservar este servicio ↗
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- BANDA DECORATIVA -->
+
+    <div class="beauty-band">
+
+        GOOD HAIR ✦ GOOD MOOD ✦ GOOD GLOW
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-7">
+
+                    <div class="footer-brand">
+                        ALBA.
+                    </div>
+
+                    <small>
+                        © 2026 ESTÉTICA ALBA.
+                        Todos los derechos reservados.
+                    </small>
+
+                </div>
+
+                <div class="col-lg-5">
+
+                    <div class="social">
+
+                        <a href="#"
+                           data-pending
+                           aria-label="Instagram">
+
+                            <i class="bi bi-instagram"></i>
+
+                        </a>
+
+                        <a href="#"
+                           data-pending
+                           aria-label="TikTok">
+
+                            <i class="bi bi-tiktok"></i>
+
+                        </a>
+
+                        <a href="#"
+                           data-pending
+                           aria-label="Pinterest">
+
+                            <i class="bi bi-pinterest"></i>
+
+                        </a>
+
+                        <a href="reservaciones.html">
+
+                            <i class="bi bi-envelope"></i>
+                            Contacto
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="image-note">
+                Imágenes ilustrativas generadas con IA.
+                No representan instalaciones ni resultados reales.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- BOTÓN FLOTANTE DE CONTACTO -->
+
+    <a href="reservaciones.html"
+       class="float-wa"
+       aria-label="Preparar solicitud por WhatsApp">
+
+        <i class="bi bi-whatsapp"></i>
+
+    </a>
+
+    <!-- NOTIFICACIONES TOAST -->
+
+    <div class="toast-container position-fixed bottom-0 start-0 p-3">
+
+        <div class="toast"
+             id="aviso"
+             role="status"
+             aria-live="polite">
+
+            <div class="toast-header">
+
+                <strong class="me-auto">
+                    Estética ALBA
+                </strong>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="toast"
+                        aria-label="Cerrar">
+
+                </button>
+
+            </div>
+
+            <div class="toast-body" id="toastText"></div>
+
+        </div>
+
+    </div>
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- DATOS JSON DE LOS SERVICIOS -->
+
+    <script type="application/json" id="datosServicios">
+
+        {
+            "cabello": {
+                "nombre": "Cabello.",
+                "imagen": "fotos/cabello.webp",
+                "descripcion": "Encuentra un estilo que se adapte a tu personalidad. Desde un pequeño cambio hasta una transformación completa.",
+                "opciones": [
+                    "Cortes de cabello",
+                    "Tintes",
+                    "Reflejos",
+                    "Tratamientos capilares"
+                ]
+            },
+
+            "unas": {
+                "nombre": "Uñas.",
+                "imagen": "fotos/unas.webp",
+                "descripcion": "Disfruta un momento de cuidado personal y elige un diseño que combine con tu estilo.",
+                "opciones": [
+                    "Gelish",
+                    "Uñas acrílicas",
+                    "Manicure",
+                    "Pedicure"
+                ]
+            },
+
+            "maquillaje": {
+                "nombre": "Maquillaje.",
+                "imagen": "fotos/maquillaje.webp",
+                "descripcion": "Realza tu belleza natural con un maquillaje pensado especialmente para ti y para cada ocasión.",
+                "opciones": [
+                    "Maquillaje social",
+                    "Maquillaje para eventos",
+                    "Ocasiones especiales",
+                    "Looks personalizados"
+                ]
+            },
+
+            "mirada": {
+                "nombre": "Mirada perfecta.",
+                "imagen": "fotos/mirada.webp",
+                "descripcion": "Resalta tus ojos y facciones con servicios que buscan complementar la expresión natural de tu rostro.",
+                "opciones": [
+                    "Diseño de cejas",
+                    "Lifting de pestañas",
+                    "Depilación facial"
+                ]
+            }
+        }
+
+    </script>
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        // Mostrar notificaciones
+
+        function aviso(mensaje) {
+
+            document.getElementById("toastText").textContent =
+                mensaje;
+
+            if (window.bootstrap) {
+
+                const toast = bootstrap.Toast.getOrCreateInstance(
+                    document.getElementById("aviso")
+                );
+
+                toast.show();
+
+            } else {
+
+                alert(mensaje);
+
+            }
+
+        }
+
+        // Leer los datos JSON
+
+        const servicios = JSON.parse(
+            document.getElementById("datosServicios").textContent
+        );
+
+        // FILTRAR LAS TARJETAS
+
+        const filtros = document.querySelectorAll(".filter-btn");
+
+        const tarjetas = document.querySelectorAll(".service-item");
+
+        filtros.forEach(function(boton) {
+
+            boton.addEventListener("click", function() {
+
+                const categoria = boton.dataset.filter;
+
+                filtros.forEach(function(filtro) {
+
+                    filtro.classList.remove("active");
+
+                    filtro.setAttribute("aria-pressed", "false");
+
+                });
+
+                boton.classList.add("active");
+
+                boton.setAttribute("aria-pressed", "true");
+
+                tarjetas.forEach(function(tarjeta) {
+
+                    if (
+                        categoria === "todos" ||
+                        tarjeta.dataset.category === categoria
+                    ) {
+
+                        tarjeta.classList.remove("d-none");
+
+                    } else {
+
+                        tarjeta.classList.add("d-none");
+
+                    }
+
+                });
+
+            });
+
+        });
+
+        // ABRIR MODAL DE CADA SERVICIO
+
+        const botonesServicio = document.querySelectorAll(
+            ".ver-servicio"
+        );
+
+        const contenedorOpciones = document.getElementById(
+            "modalServicios"
+        );
+
+        botonesServicio.forEach(function(boton) {
+
+            boton.addEventListener("click", function() {
+
+                const categoria = boton.dataset.service;
+
+                const servicio = servicios[categoria];
+
+                document.getElementById("modalNombre").textContent =
+                    servicio.nombre;
+
+                document.getElementById("modalDescripcion").textContent =
+                    servicio.descripcion;
+
+                const imagen = document.getElementById("modalImagen");
+
+                imagen.style.visibility = "visible";
+
+                imagen.src = servicio.imagen;
+
+                imagen.alt = "Inspiración de " + servicio.nombre;
+
+                // Limpiar las opciones anteriores
+
+                contenedorOpciones.innerHTML = "";
+
+                // Crear las opciones de forma dinámica
+
+                servicio.opciones.forEach(function(opcion, indice) {
+
+                    const etiqueta = document.createElement("label");
+
+                    etiqueta.classList.add("modal-service");
+
+                    const radio = document.createElement("input");
+
+                    radio.type = "radio";
+
+                    radio.name = "servicioElegido";
+
+                    radio.value = opcion;
+
+                    radio.id = "opcion-" + indice;
+
+                    etiqueta.htmlFor = radio.id;
+
+                    etiqueta.appendChild(radio);
+
+                    etiqueta.appendChild(
+                        document.createTextNode(opcion)
+                    );
+
+                    contenedorOpciones.appendChild(etiqueta);
+
+                });
+
+                // Mostrar ventana de Bootstrap
+
+                if (window.bootstrap) {
+
+                    const modal = bootstrap.Modal.getOrCreateInstance(
+                        document.getElementById("servicioModal")
+                    );
+
+                    modal.show();
+
+                } else {
+
+                    aviso("No se pudo cargar Bootstrap.");
+
+                }
+
+            });
+
+        });
+
+        // RESERVAR UN SERVICIO
+
+        document.getElementById("reservarServicio")
+            .addEventListener("click", function() {
+
+                const seleccionado = document.querySelector(
+                    'input[name="servicioElegido"]:checked'
+                );
+
+                if (!seleccionado) {
+
+                    aviso("Selecciona el servicio que deseas reservar.");
+
+                    return;
+
+                }
+
+                // Guardar únicamente el servicio seleccionado
+
+                try {
+
+                    localStorage.setItem(
+                        "albaServicio",
+                        seleccionado.value
+                    );
+
+                } catch (error) {
+
+                    console.log("El almacenamiento no está disponible.");
+
+                }
+
+                // Enviar el servicio a la página de reservaciones
+
+                window.location.href =
+                    "reservaciones.html?servicio=" +
+                    encodeURIComponent(seleccionado.value);
+
+            });
+
+        // REDES SOCIALES PENDIENTES
+
+        const redes = document.querySelectorAll("[data-pending]");
+
+        redes.forEach(function(red) {
+
+            red.addEventListener("click", function(evento) {
+
+                evento.preventDefault();
+
+                aviso("Información oficial por confirmar.");
+
+            });
+
+        });
+
+        // CONTROLAR ERRORES DE IMÁGENES
+
+        const fotografias = document.querySelectorAll(
+            'img[src^="fotos/"], #modalImagen'
+        );
+
+        fotografias.forEach(function(imagen) {
+
+            function imagenNoDisponible() {
+
+                imagen.style.visibility = "hidden";
+
+                imagen.parentElement.classList.add("fallback");
+
+            }
+
+            imagen.addEventListener(
+                "error",
+                imagenNoDisponible
+            );
+
+            if (
+                imagen.getAttribute("src") &&
+                imagen.complete &&
+                imagen.naturalWidth === 0
+            ) {
+
+                imagenNoDisponible();
+
+            }
+
+        });
+
+    </script>
+
+</body>
+
+</html>

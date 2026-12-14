@@ -1,0 +1,1445 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Estética ALBA. Un espacio de belleza, estilo y cuidado personal.">
+
+    <title>Home | Estética ALBA</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Iconos de Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Tipografías -->
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* PALETA DE COLORES */
+
+        :root {
+            --vino: #641F27;
+            --negro: #191313;
+            --rosa: #D5A39A;
+            --beige: #E7DFD1;
+            --crema: #F6F2E7;
+            --dorado: #B49A72;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: var(--crema);
+            color: var(--negro);
+            font-family: 'DM Sans', Arial, sans-serif;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Bodoni Moda', Georgia, serif;
+            font-weight: 500;
+            letter-spacing: -2px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* BARRA SUPERIOR */
+
+        .top-bar {
+            background: var(--negro);
+            color: var(--crema);
+            padding: 11px 15px;
+            text-align: center;
+            font-size: 10px;
+            letter-spacing: 4px;
+        }
+
+        /* BARRA DE NAVEGACIÓN */
+
+        .navbar {
+            background: var(--crema);
+            border-bottom: 1px solid #D5C8B7;
+            padding: 10px 0;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--vino);
+        }
+
+        .brand img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+            mix-blend-mode: multiply;
+        }
+
+        .brand span {
+            font-family: 'Bodoni Moda', Georgia, serif;
+            font-size: 19px;
+            line-height: 1;
+            letter-spacing: 3px;
+        }
+
+        .nav-link {
+            color: var(--negro);
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 12px !important;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--vino) !important;
+        }
+
+        .nav-link.active {
+            border-bottom: 1px solid var(--vino);
+        }
+
+        .nav-book {
+            background: var(--vino);
+            color: var(--crema) !important;
+            padding: 13px 22px !important;
+        }
+
+        .nav-book:hover {
+            background: var(--negro);
+            color: white !important;
+        }
+
+        /* BOTONES */
+
+        .btn-alba {
+            display: inline-block;
+            background: var(--vino);
+            color: var(--crema);
+            border: 1px solid var(--vino);
+            padding: 15px 28px;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        .btn-alba:hover {
+            background: var(--negro);
+            color: white;
+            border-color: var(--negro);
+            transform: translateY(-3px);
+        }
+
+        .btn-light-alba {
+            background: var(--crema);
+            color: var(--vino);
+            border: 1px solid var(--crema);
+        }
+
+        .btn-light-alba:hover {
+            background: var(--vino);
+            color: white;
+            border-color: var(--vino);
+        }
+
+        /* CARRUSEL PRINCIPAL */
+
+        .home-hero {
+            position: relative;
+            min-height: 740px;
+            background: var(--vino);
+            isolation: isolate;
+            overflow: hidden;
+        }
+
+        .hero-carousel {
+            position: absolute;
+            inset: 0;
+            z-index: -2;
+        }
+
+        .carousel,
+        .carousel-inner,
+        .carousel-item {
+            height: 100%;
+        }
+
+        .carousel-item img {
+            width: 100%;
+            height: 100%;
+            min-height: 740px;
+            object-fit: cover;
+            object-position: center 38%;
+            filter: brightness(0.75) saturate(0.85);
+        }
+
+        .home-hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                90deg,
+                rgba(25, 8, 12, 0.92),
+                rgba(50, 15, 20, 0.40),
+                transparent
+            );
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        /* TEXTO DEL ENCABEZADO */
+
+        .home-copy {
+            min-height: 740px;
+            padding: 90px 10%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            color: var(--crema);
+            pointer-events: none;
+        }
+
+        .home-copy > * {
+            pointer-events: auto;
+        }
+
+        .eyebrow {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-weight: 500;
+        }
+
+        .home-copy h1 {
+            font-size: clamp(70px, 11vw, 165px);
+            line-height: 0.88;
+            letter-spacing: -7px;
+            margin: 30px 0;
+            animation: aparecer 1.2s ease;
+        }
+
+        .home-copy h1 em {
+            color: #EAD2C4;
+            font-weight: 400;
+        }
+
+        .home-copy p {
+            max-width: 430px;
+            font-size: 15px;
+            line-height: 1.9;
+            margin-bottom: 30px;
+        }
+
+        .carousel-control-prev,
+        .carousel-control-next {
+            width: 5%;
+        }
+
+        .carousel-controls {
+            position: absolute;
+            bottom: 35px;
+            right: 6%;
+            z-index: 5;
+            display: flex;
+            gap: 10px;
+        }
+
+        .control-btn {
+            width: 42px;
+            height: 42px;
+            border: 1px solid #FFFFFF80;
+            background: #19131360;
+            color: white;
+            border-radius: 50%;
+            transition: 0.3s;
+        }
+
+        .control-btn:hover {
+            background: var(--vino);
+        }
+
+        .carousel-indicators {
+            bottom: 20px;
+        }
+
+        /* BANDA DECORATIVA */
+
+        .beauty-band {
+            background: var(--negro);
+            color: var(--crema);
+            text-align: center;
+            padding: 24px 15px;
+            font-size: 11px;
+            letter-spacing: 4px;
+        }
+
+        /* CONTENIDO PRINCIPAL */
+
+        .layout {
+            max-width: 1500px;
+            margin: auto;
+            padding: 55px 6% 80px;
+        }
+
+        /* BIENVENIDA */
+
+        .home-intro {
+            position: relative;
+            margin: -75px auto 65px;
+            background: var(--crema);
+            border-radius: 35px 35px 0 0;
+            padding: 70px 10%;
+            text-align: center;
+            z-index: 2;
+        }
+
+        .section-label {
+            color: var(--vino);
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            margin-bottom: 25px;
+        }
+
+        .home-intro h2 {
+            color: var(--vino);
+            font-size: clamp(45px, 7vw, 95px);
+            line-height: 0.95;
+            margin-bottom: 30px;
+        }
+
+        .home-intro p {
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.9;
+            font-size: 15px;
+        }
+
+        .decorative-line {
+            width: 65px;
+            height: 1px;
+            background: var(--dorado);
+            margin: 30px auto;
+        }
+
+        /* ACCESOS A LAS CUATRO PÁGINAS */
+
+        .section-title {
+            font-size: clamp(40px, 5vw, 75px);
+            color: var(--vino);
+            margin-bottom: 30px;
+        }
+
+        .beauty-card {
+            display: block;
+            position: relative;
+            min-height: 420px;
+            overflow: hidden;
+            background: var(--vino);
+            color: white;
+        }
+
+        .beauty-card img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.7s;
+        }
+
+        .beauty-card::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                0deg,
+                rgba(25, 19, 19, 0.95),
+                rgba(25, 19, 19, 0.10)
+            );
+        }
+
+        .beauty-card:hover img {
+            transform: scale(1.09);
+        }
+
+        .card-number {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 12px;
+            letter-spacing: 3px;
+            z-index: 2;
+        }
+
+        .card-content {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 25px;
+            z-index: 2;
+        }
+
+        .card-content i {
+            font-size: 24px;
+            color: var(--rosa);
+        }
+
+        .card-content h3 {
+            font-size: 37px;
+            line-height: 1;
+            margin: 15px 0;
+            color: var(--crema);
+        }
+
+        .card-content p {
+            font-size: 13px;
+            color: var(--beige);
+        }
+
+        .card-link {
+            color: white;
+            font-size: 10px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .beauty-card:hover {
+            color: white;
+        }
+
+        /* SECCIÓN DESTACADA HAIR MATCH */
+
+        .hair-feature {
+            background: var(--negro);
+            color: var(--crema);
+            margin-top: 85px;
+            overflow: hidden;
+        }
+
+        .hair-feature img {
+            width: 100%;
+            height: 100%;
+            min-height: 450px;
+            object-fit: cover;
+        }
+
+        .feature-content {
+            padding: 60px 10%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            height: 100%;
+        }
+
+        .feature-content .eyebrow {
+            color: var(--rosa);
+        }
+
+        .feature-content h2 {
+            font-size: clamp(45px, 6vw, 85px);
+            line-height: 0.95;
+            margin: 25px 0;
+        }
+
+        .feature-content p {
+            color: var(--beige);
+            font-size: 14px;
+            line-height: 1.9;
+            margin-bottom: 30px;
+        }
+
+        /* FRASE MOTIVACIONAL */
+
+        .quote {
+            background: var(--vino);
+            color: var(--crema);
+            text-align: center;
+            padding: 90px 8%;
+            margin-top: 45px;
+        }
+
+        .quote h2 {
+            font-size: clamp(40px, 6vw, 85px);
+            line-height: 1;
+            margin: 30px 0;
+        }
+
+        .quote p {
+            max-width: 600px;
+            margin: auto;
+            line-height: 1.9;
+            font-size: 14px;
+        }
+
+        /* PIE DE PÁGINA */
+
+        footer {
+            background: var(--negro);
+            color: var(--crema);
+            padding: 50px 0 25px;
+        }
+
+        .footer-brand {
+            font-family: 'Bodoni Moda', Georgia, serif;
+            font-size: 50px;
+            letter-spacing: 8px;
+        }
+
+        footer small {
+            font-size: 11px;
+            color: var(--beige);
+        }
+
+        footer a {
+            color: var(--crema);
+            transition: 0.3s;
+        }
+
+        footer a:hover {
+            color: var(--rosa);
+        }
+
+        .social {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .social i {
+            font-size: 21px;
+        }
+
+        .image-note {
+            border-top: 1px solid #FFFFFF25;
+            margin-top: 30px;
+            padding-top: 20px;
+            text-align: center;
+            font-size: 10px;
+            color: var(--beige);
+        }
+
+        /* BOTÓN FLOTANTE DE WHATSAPP */
+
+        .float-wa {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 55px;
+            height: 55px;
+            background: var(--vino);
+            color: white;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            font-size: 25px;
+            z-index: 100;
+            box-shadow: 0 5px 25px #00000030;
+            transition: 0.3s;
+        }
+
+        .float-wa:hover {
+            background: var(--negro);
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        /* ALTERNATIVA SI NO CARGA UNA IMAGEN */
+
+        .fallback {
+            background: linear-gradient(
+                135deg,
+                var(--vino),
+                var(--negro)
+            );
+        }
+
+        /* ANIMACIONES */
+
+        @keyframes aparecer {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        :focus-visible {
+            outline: 3px solid var(--dorado);
+            outline-offset: 4px;
+        }
+
+        /* DISEÑO RESPONSIVE */
+
+        @media (max-width: 991px) {
+
+            .home-copy {
+                padding: 70px 8%;
+            }
+
+            .home-copy h1 {
+                letter-spacing: -4px;
+            }
+
+            .navbar-nav {
+                padding: 15px 0;
+            }
+
+            .beauty-card {
+                min-height: 380px;
+            }
+        }
+
+        @media (max-width: 767px) {
+
+            .top-bar {
+                font-size: 8px;
+                letter-spacing: 2px;
+            }
+
+            .brand img {
+                width: 50px;
+                height: 50px;
+            }
+
+            .home-hero,
+            .home-copy {
+                min-height: 610px;
+            }
+
+            .carousel-item img {
+                min-height: 610px;
+            }
+
+            .home-copy h1 {
+                font-size: clamp(55px, 13vw, 100px);
+                letter-spacing: -3px;
+            }
+
+            .home-copy p {
+                font-size: 13px;
+            }
+
+            .home-intro {
+                margin: 0 auto 30px;
+                padding: 40px 5%;
+                border-radius: 0;
+            }
+
+            .layout {
+                padding: 35px 5% 50px;
+            }
+
+            .beauty-card {
+                min-height: 370px;
+            }
+
+            .feature-content {
+                padding: 45px 8%;
+            }
+
+            .hair-feature img {
+                min-height: 300px;
+                max-height: 400px;
+            }
+
+            .quote {
+                padding: 60px 7%;
+            }
+
+            .beauty-band {
+                font-size: 9px;
+                letter-spacing: 2px;
+            }
+
+            .social {
+                margin-top: 20px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation: none !important;
+                transition: none !important;
+                scroll-behavior: auto !important;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- BARRA SUPERIOR -->
+
+    <div class="top-bar">
+        THE BEAUTY EDIT ✦ BEAUTY ON YOUR TERMS
+    </div>
+
+    <!-- BARRA DE NAVEGACIÓN -->
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+
+        <div class="container">
+
+            <a class="brand" href="index.html">
+
+                <img src="logo-alba.webp"
+                     alt="Logotipo oficial de Estética ALBA">
+
+                <span>ESTÉTICA<br>ALBA</span>
+
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menu"
+                    aria-label="Abrir menú"
+                    aria-controls="menu"
+                    aria-expanded="false">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <div class="navbar-nav ms-auto gap-lg-3">
+
+                    <a class="nav-link active"
+                       aria-current="page"
+                       href="index.html">
+                        Home
+                    </a>
+
+                    <a class="nav-link" href="servicios.html">
+                        Nuestros servicios
+                    </a>
+
+                    <a class="nav-link" href="hairmatch.html">
+                        Hair Match
+                    </a>
+
+                    <a class="nav-link" href="glowreels.html">
+                        Glow Reels
+                    </a>
+
+                    <a class="nav-link nav-book"
+                       href="reservaciones.html">
+                        Book your glow ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- ENCABEZADO PRINCIPAL -->
+
+    <header class="home-hero">
+
+        <!-- Carrusel de fotografías -->
+
+        <div class="hero-carousel">
+
+            <div id="hero"
+                 class="carousel slide carousel-fade"
+                 data-bs-ride="carousel"
+                 data-bs-interval="5000">
+
+                <div class="carousel-indicators">
+
+                    <button type="button"
+                            data-bs-target="#hero"
+                            data-bs-slide-to="0"
+                            class="active"
+                            aria-current="true"
+                            aria-label="Imagen 1">
+                    </button>
+
+                    <button type="button"
+                            data-bs-target="#hero"
+                            data-bs-slide-to="1"
+                            aria-label="Imagen 2">
+                    </button>
+
+                    <button type="button"
+                            data-bs-target="#hero"
+                            data-bs-slide-to="2"
+                            aria-label="Imagen 3">
+                    </button>
+
+                    <button type="button"
+                            data-bs-target="#hero"
+                            data-bs-slide-to="3"
+                            aria-label="Imagen 4">
+                    </button>
+
+                </div>
+
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+
+                        <img src="fotos/cabello.webp"
+                             alt="Cabello con ondas y acabado profesional">
+
+                    </div>
+
+                    <div class="carousel-item">
+
+                        <img src="fotos/salon.webp"
+                             alt="Inspiración de un salón de belleza elegante">
+
+                    </div>
+
+                    <div class="carousel-item">
+
+                        <img src="fotos/unas.webp"
+                             alt="Diseño de uñas en color vino">
+
+                    </div>
+
+                    <div class="carousel-item">
+
+                        <img src="fotos/mirada.webp"
+                             alt="Diseño de cejas y pestañas">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Eslogan y presentación -->
+
+        <div class="home-copy">
+
+            <div class="eyebrow">
+                ESTÉTICA ALBA / THE BEAUTY EDIT
+            </div>
+
+            <h1>
+                Your beauty,<br>
+                <em>your rules.</em>
+            </h1>
+
+            <p>
+                Tu estilo no tiene reglas.
+                Descubre una experiencia de belleza diseñada
+                alrededor de ti.
+            </p>
+
+            <a href="reservaciones.html"
+               class="btn-alba btn-light-alba">
+
+                Agenda tu momento ↗
+
+            </a>
+
+        </div>
+
+        <!-- Controles del carrusel -->
+
+        <div class="carousel-controls">
+
+            <button class="control-btn"
+                    type="button"
+                    data-bs-target="#hero"
+                    data-bs-slide="prev"
+                    aria-label="Imagen anterior">
+
+                <i class="bi bi-arrow-left"></i>
+
+            </button>
+
+            <button class="control-btn"
+                    type="button"
+                    id="pause"
+                    aria-label="Pausar carrusel">
+
+                <i class="bi bi-pause-fill"></i>
+
+            </button>
+
+            <button class="control-btn"
+                    type="button"
+                    data-bs-target="#hero"
+                    data-bs-slide="next"
+                    aria-label="Siguiente imagen">
+
+                <i class="bi bi-arrow-right"></i>
+
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main class="layout">
+
+        <!-- Bienvenida -->
+
+        <section class="home-intro">
+
+            <div class="section-label">
+                01 / THE ALBA EXPERIENCE
+            </div>
+
+            <h2>
+                La belleza no tiene<br>
+                <em>reglas.</em>
+            </h2>
+
+            <div class="decorative-line"></div>
+
+            <p>
+                Bienvenido a Estética Alba.
+                Un espacio de belleza unisex, creado para
+                realzar tu estilo con servicios personalizados
+                y una experiencia única.
+            </p>
+
+            <a href="servicios.html"
+               class="btn-alba mt-4">
+
+                Descubre ALBA ↗
+
+            </a>
+
+        </section>
+
+        <!-- Accesos rápidos -->
+
+        <section>
+
+            <div class="section-label">
+                02 / EXPLORE YOUR BEAUTY
+            </div>
+
+            <h2 class="section-title">
+                The beauty <em>collection.</em>
+            </h2>
+
+            <!-- Sistema de rejilla de Bootstrap -->
+
+            <div class="row g-3">
+
+                <!-- Nuestros servicios -->
+
+                <div class="col-12 col-sm-6 col-xl-3">
+
+                    <a href="servicios.html"
+                       class="beauty-card">
+
+                        <img src="fotos/unas.webp"
+                             alt="Manicura profesional"
+                             loading="lazy">
+
+                        <span class="card-number">01 /</span>
+
+                        <div class="card-content">
+
+                            <i class="bi bi-scissors"></i>
+
+                            <h3>Nuestros servicios</h3>
+
+                            <p>
+                                Encuentra tu ritual de belleza.
+                            </p>
+
+                            <span class="card-link">
+                                Descubrir ↗
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                </div>
+
+                <!-- Hair Match -->
+
+                <div class="col-12 col-sm-6 col-xl-3">
+
+                    <a href="hairmatch.html"
+                       class="beauty-card">
+
+                        <img src="fotos/cabello.webp"
+                             alt="Inspiración de color de cabello"
+                             loading="lazy">
+
+                        <span class="card-number">02 /</span>
+
+                        <div class="card-content">
+
+                            <i class="bi bi-palette"></i>
+
+                            <h3>Hair Match</h3>
+
+                            <p>
+                                Descubre tu tono ideal.
+                            </p>
+
+                            <span class="card-link">
+                                Descubrir ↗
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                </div>
+
+                <!-- Glow Reels -->
+
+                <div class="col-12 col-sm-6 col-xl-3">
+
+                    <a href="glowreels.html"
+                       class="beauty-card">
+
+                        <img src="fotos/mirada.webp"
+                             alt="Inspiración de maquillaje de ojos"
+                             loading="lazy">
+
+                        <span class="card-number">03 /</span>
+
+                        <div class="card-content">
+
+                            <i class="bi bi-play-circle"></i>
+
+                            <h3>Glow Reels</h3>
+
+                            <p>
+                                Inspírate con nuevas ideas de belleza.
+                            </p>
+
+                            <span class="card-link">
+                                Descubrir ↗
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                </div>
+
+                <!-- Reservaciones -->
+
+                <div class="col-12 col-sm-6 col-xl-3">
+
+                    <a href="reservaciones.html"
+                       class="beauty-card">
+
+                        <img src="fotos/salon.webp"
+                             alt="Inspiración de instalaciones de belleza"
+                             loading="lazy">
+
+                        <span class="card-number">04 /</span>
+
+                        <div class="card-content">
+
+                            <i class="bi bi-calendar-heart"></i>
+
+                            <h3>Book your glow</h3>
+
+                            <p>
+                                Reserva tiempo para ti.
+                            </p>
+
+                            <span class="card-link">
+                                Descubrir ↗
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Sección especial de Hair Match -->
+
+        <section class="hair-feature">
+
+            <div class="row g-0">
+
+                <div class="col-lg-6">
+
+                    <img src="fotos/editorial.webp"
+                         alt="Retrato editorial de belleza"
+                         loading="lazy">
+
+                </div>
+
+                <div class="col-lg-6">
+
+                    <div class="feature-content">
+
+                        <div class="eyebrow">
+                            THE BEAUTY LAB / 01
+                        </div>
+
+                        <h2>
+                            Tu color.<br>
+                            <em>Tu esencia.</em>
+                        </h2>
+
+                        <p>
+                            Descubre una nueva manera de elegir
+                            tu próximo tono de cabello con nuestra
+                            experiencia de colorimetría personalizada.
+                        </p>
+
+                        <a href="hairmatch.html"
+                           class="btn-alba btn-light-alba">
+
+                            Descubre Hair Match ↗
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Frase motivacional -->
+
+        <section class="quote">
+
+            <div class="eyebrow">
+                THE ALBA EXPERIENCE
+            </div>
+
+            <h2>
+                Your beauty,<br>
+                <em>your rules.</em>
+            </h2>
+
+            <p>
+                Atrévete a resaltar lo que te hace única,
+                cuida de ti y descubre la mejor versión
+                de ti misma(o) en Estética Alba.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- BANDA DECORATIVA -->
+
+    <div class="beauty-band">
+
+        GOOD HAIR ✦ GOOD MOOD ✦ GOOD GLOW
+
+    </div>
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-7">
+
+                    <div class="footer-brand">
+                        ALBA.
+                    </div>
+
+                    <small>
+                        © 2026 ESTÉTICA ALBA.
+                        Todos los derechos reservados.
+                    </small>
+
+                </div>
+
+                <div class="col-lg-5">
+
+                    <div class="social">
+
+                        <a href="#"
+                           data-pending
+                           aria-label="Instagram">
+
+                            <i class="bi bi-instagram"></i>
+
+                        </a>
+
+                        <a href="#"
+                           data-pending
+                           aria-label="TikTok">
+
+                            <i class="bi bi-tiktok"></i>
+
+                        </a>
+
+                        <a href="#"
+                           data-pending
+                           aria-label="Pinterest">
+
+                            <i class="bi bi-pinterest"></i>
+
+                        </a>
+
+                        <a href="reservaciones.html">
+
+                            <i class="bi bi-envelope"></i>
+                            Contacto
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="image-note">
+                Imágenes ilustrativas generadas con IA.
+                No representan instalaciones ni resultados reales.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- Botón flotante de contacto -->
+
+    <a href="reservaciones.html"
+       class="float-wa"
+       aria-label="Preparar solicitud por WhatsApp">
+
+        <i class="bi bi-whatsapp"></i>
+
+    </a>
+
+    <!-- Toast de notificaciones -->
+
+    <div class="toast-container position-fixed bottom-0 start-0 p-3">
+
+        <div class="toast"
+             id="aviso"
+             role="status"
+             aria-live="polite">
+
+            <div class="toast-header">
+
+                <strong class="me-auto">
+                    Estética ALBA
+                </strong>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="toast"
+                        aria-label="Cerrar">
+                </button>
+
+            </div>
+
+            <div class="toast-body" id="toastText"></div>
+
+        </div>
+
+    </div>
+
+    <!-- Bootstrap Bundle -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        // Función para mostrar notificaciones
+
+        function aviso(mensaje) {
+
+            document.getElementById("toastText").textContent = mensaje;
+
+            if (window.bootstrap) {
+
+                const toast = bootstrap.Toast.getOrCreateInstance(
+                    document.getElementById("aviso")
+                );
+
+                toast.show();
+
+            } else {
+
+                alert(mensaje);
+
+            }
+        }
+
+        // Redes sociales pendientes de configurar
+
+        const redes = document.querySelectorAll("[data-pending]");
+
+        redes.forEach(function(red) {
+
+            red.addEventListener("click", function(evento) {
+
+                evento.preventDefault();
+
+                aviso("Información oficial por confirmar.");
+
+            });
+
+        });
+
+        // Pausar y reanudar el carrusel
+
+        let pausado = false;
+
+        const botonPausa = document.getElementById("pause");
+
+        botonPausa.addEventListener("click", function() {
+
+            if (!window.bootstrap) {
+
+                aviso("No se pudo cargar Bootstrap.");
+
+                return;
+
+            }
+
+            const carrusel = bootstrap.Carousel.getOrCreateInstance(
+                document.getElementById("hero")
+            );
+
+            pausado = !pausado;
+
+            if (pausado) {
+
+                carrusel.pause();
+
+                botonPausa.innerHTML =
+                    '<i class="bi bi-play-fill"></i>';
+
+                botonPausa.setAttribute(
+                    "aria-label",
+                    "Reanudar carrusel"
+                );
+
+            } else {
+
+                carrusel.cycle();
+
+                botonPausa.innerHTML =
+                    '<i class="bi bi-pause-fill"></i>';
+
+                botonPausa.setAttribute(
+                    "aria-label",
+                    "Pausar carrusel"
+                );
+
+            }
+
+        });
+
+        // Alternativa si una fotografía no carga
+
+        const fotografias = document.querySelectorAll(
+            'img[src^="fotos/"]'
+        );
+
+        fotografias.forEach(function(imagen) {
+
+            function imagenNoDisponible() {
+
+                imagen.style.visibility = "hidden";
+
+                imagen.parentElement.classList.add("fallback");
+
+            }
+
+            imagen.addEventListener(
+                "error",
+                imagenNoDisponible
+            );
+
+            if (imagen.complete && imagen.naturalWidth === 0) {
+
+                imagenNoDisponible();
+
+            }
+
+        });
+
+        // Respetar preferencias de movimiento reducido
+
+        if (
+            window.bootstrap &&
+            window.matchMedia(
+                "(prefers-reduced-motion: reduce)"
+            ).matches
+        ) {
+
+            const carrusel = bootstrap.Carousel.getOrCreateInstance(
+                document.getElementById("hero")
+            );
+
+            carrusel.pause();
+
+            pausado = true;
+
+            botonPausa.innerHTML =
+                '<i class="bi bi-play-fill"></i>';
+
+            botonPausa.setAttribute(
+                "aria-label",
+                "Reanudar carrusel"
+            );
+
+        }
+
+    </script>
+
+</body>
+
+</html>

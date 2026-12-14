@@ -1,0 +1,2793 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Agenda tu próxima experiencia de belleza en Estética ALBA.">
+
+    <title>Book Your Glow | Estética ALBA</title>
+
+    <!-- Bootstrap -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Iconos -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Tipografías -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* PALETA DE COLORES */
+
+        :root {
+            --vino: #641F27;
+            --negro: #191313;
+            --rosa: #D5A39A;
+            --beige: #E7DFD1;
+            --crema: #F6F2E7;
+            --dorado: #B49A72;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: var(--crema);
+            color: var(--negro);
+            font-family: 'DM Sans', Arial, sans-serif;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Bodoni Moda', Georgia, serif;
+            font-weight: 500;
+            letter-spacing: -2px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* BARRA SUPERIOR */
+
+        .top-bar {
+            background: var(--negro);
+            color: var(--crema);
+            padding: 11px 15px;
+            text-align: center;
+            font-size: 10px;
+            letter-spacing: 4px;
+        }
+
+        /* NAVBAR */
+
+        .navbar {
+            background: var(--crema);
+            border-bottom: 1px solid #D5C8B7;
+            padding: 10px 0;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--vino);
+        }
+
+        .brand img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+            mix-blend-mode: multiply;
+        }
+
+        .brand span {
+            font-family: 'Bodoni Moda', Georgia, serif;
+            font-size: 19px;
+            line-height: 1;
+            letter-spacing: 3px;
+        }
+
+        .nav-link {
+            color: var(--negro);
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 12px !important;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--vino) !important;
+        }
+
+        .nav-link.active {
+            border-bottom: 1px solid var(--vino);
+        }
+
+        .nav-book,
+        .nav-book.active {
+            background: var(--vino);
+            color: var(--crema) !important;
+            padding: 13px 22px !important;
+        }
+
+        .nav-book:hover {
+            background: var(--negro);
+            color: white !important;
+        }
+
+        /* ENCABEZADO PRINCIPAL */
+
+        .booking-hero {
+            background: var(--vino);
+            color: var(--crema);
+            overflow: hidden;
+        }
+
+        .hero-content {
+            padding: 90px 12%;
+            min-height: 600px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .eyebrow {
+            font-size: 11px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(65px, 9vw, 135px);
+            line-height: 0.9;
+            letter-spacing: -5px;
+            margin: 30px 0;
+            animation: aparecer 1s ease;
+        }
+
+        .hero-content h1 em {
+            color: #EAD2C4;
+        }
+
+        .hero-content p {
+            font-size: 15px;
+            line-height: 1.9;
+            max-width: 430px;
+            color: var(--beige);
+        }
+
+        .hero-image {
+            position: relative;
+            min-height: 600px;
+            height: 100%;
+            background: var(--negro);
+        }
+
+        .hero-image img {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .image-label {
+            position: absolute;
+            bottom: 25px;
+            right: 25px;
+            background: #19131390;
+            color: white;
+            padding: 12px 18px;
+            font-size: 10px;
+            letter-spacing: 3px;
+        }
+
+        /* BOTONES */
+
+        .btn-alba {
+            display: inline-block;
+            background: var(--vino);
+            color: var(--crema);
+            border: 1px solid var(--vino);
+            padding: 15px 25px;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .btn-alba:hover {
+            background: var(--negro);
+            color: white;
+            border-color: var(--negro);
+            transform: translateY(-3px);
+        }
+
+        .btn-light-alba {
+            background: var(--crema);
+            color: var(--vino);
+            border-color: var(--crema);
+        }
+
+        .btn-outline-alba {
+            background: transparent;
+            color: var(--vino);
+            border: 1px solid var(--vino);
+        }
+
+        /* CONTENIDO PRINCIPAL */
+
+        .main-layout {
+            max-width: 1500px;
+            margin: auto;
+            padding: 80px 5%;
+        }
+
+        #reservar {
+            scroll-margin-top: 110px;
+        }
+
+        .section-label {
+            color: var(--vino);
+            font-size: 11px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            color: var(--vino);
+            font-size: clamp(45px, 6vw, 85px);
+            line-height: 1;
+            margin-bottom: 25px;
+        }
+
+        .intro {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 65px;
+        }
+
+        .intro p {
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+        .decorative-line {
+            width: 65px;
+            height: 1px;
+            background: var(--dorado);
+            margin: 25px auto;
+        }
+
+        /* COLUMNA LATERAL */
+
+        .beauty-aside {
+            background: var(--negro);
+            color: var(--crema);
+            padding: 35px 25px;
+        }
+
+        .beauty-aside .eyebrow {
+            color: var(--rosa);
+        }
+
+        .beauty-aside h3 {
+            font-size: 42px;
+            line-height: 1;
+            margin: 25px 0;
+        }
+
+        .beauty-aside p {
+            color: var(--beige);
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        .aside-line {
+            height: 1px;
+            background: #FFFFFF30;
+            margin: 25px 0;
+        }
+
+        .aside-photo {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            margin-top: 15px;
+        }
+
+        /* FORMULARIO */
+
+        .booking-panel {
+            background: #FFFCF5;
+            border: 1px solid #D5C8B7;
+            padding: 35px;
+            height: 100%;
+        }
+
+        .booking-panel h2 {
+            font-size: 48px;
+            line-height: 1;
+            color: var(--vino);
+            margin-bottom: 20px;
+        }
+
+        .booking-panel p {
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .form-label {
+            color: var(--vino);
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .form-control,
+        .form-select {
+            border-radius: 0;
+            background-color: var(--crema);
+            border: 1px solid #D5C8B7;
+            padding: 14px;
+            font-size: 13px;
+            color: var(--negro);
+        }
+
+        .form-control:focus,
+        .form-select:focus {
+            background-color: var(--crema);
+            border-color: var(--vino);
+            box-shadow: 0 0 0 3px #641F271A;
+        }
+
+        .form-select {
+            padding-right: 35px;
+        }
+
+        .input-group-text {
+            border-radius: 0;
+            background: var(--beige);
+            color: var(--vino);
+            border: 1px solid #D5C8B7;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 110px;
+        }
+
+        .form-check-input {
+            accent-color: var(--vino);
+        }
+
+        .form-check-input:checked {
+            background-color: var(--vino);
+            border-color: var(--vino);
+        }
+
+        .form-check-input:focus {
+            border-color: var(--vino);
+            box-shadow: 0 0 0 3px #641F271A;
+        }
+
+        .form-check-label {
+            font-size: 13px;
+        }
+
+        /* PRIMERA VISITA */
+
+        .visit-options {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .visit-option {
+            position: relative;
+            cursor: pointer;
+        }
+
+        .visit-option input {
+            position: absolute;
+            opacity: 0;
+            width: 100%;
+            height: 100%;
+            cursor: pointer;
+        }
+
+        .visit-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 20px 10px;
+            background: var(--crema);
+            border: 1px solid #D5C8B7;
+            text-align: center;
+            font-size: 12px;
+            transition: 0.3s;
+        }
+
+        .visit-content i {
+            font-size: 25px;
+            color: var(--vino);
+        }
+
+        .visit-option input:checked + .visit-content {
+            background: #F1E0DA;
+            border: 2px solid var(--vino);
+        }
+
+        .visit-option input:focus-visible + .visit-content {
+            outline: 3px solid var(--dorado);
+            outline-offset: 3px;
+        }
+
+        /* RESULTADO HAIR MATCH */
+
+        .hairmatch-box {
+            background: var(--beige);
+            border-left: 3px solid var(--vino);
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+
+        .hairmatch-box h3 {
+            font-size: 30px;
+            color: var(--vino);
+        }
+
+        .hairmatch-box p {
+            margin-bottom: 8px;
+        }
+
+        /* INFORMACIÓN DE CONTACTO */
+
+        .contact-panel {
+            background: var(--negro);
+            color: var(--crema);
+            overflow: hidden;
+        }
+
+        .contact-header {
+            background: var(--vino);
+            padding: 30px;
+        }
+
+        .contact-header .eyebrow {
+            color: var(--rosa);
+        }
+
+        .contact-header h2 {
+            font-size: 43px;
+            line-height: 1;
+            margin: 15px 0 0;
+        }
+
+        .contact-photo {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+        }
+
+        .contact-body {
+            padding: 30px;
+        }
+
+        .contact-item {
+            padding: 20px 0;
+            border-bottom: 1px solid #FFFFFF25;
+        }
+
+        .contact-item i {
+            font-size: 22px;
+            color: var(--rosa);
+            margin-bottom: 12px;
+        }
+
+        .contact-item h3 {
+            font-size: 29px;
+            letter-spacing: -1px;
+        }
+
+        .contact-item p {
+            font-size: 13px;
+            color: var(--beige);
+            line-height: 1.8;
+            margin-bottom: 0;
+        }
+
+        /* MAPA ILUSTRATIVO */
+
+        .map-placeholder {
+            position: relative;
+            background-color: var(--beige);
+            background-image:
+                linear-gradient(
+                    90deg,
+                    #FFFFFF80 2px,
+                    transparent 2px
+                ),
+                linear-gradient(
+                    #FFFFFF80 2px,
+                    transparent 2px
+                );
+            background-size: 35px 35px;
+            color: var(--vino);
+            padding: 40px 20px;
+            text-align: center;
+            margin-top: 25px;
+            overflow: hidden;
+        }
+
+        .map-placeholder i {
+            font-size: 40px;
+        }
+
+        .map-placeholder h3 {
+            font-size: 28px;
+            margin-top: 12px;
+        }
+
+        .map-placeholder p {
+            font-size: 11px;
+            margin-bottom: 0;
+        }
+
+        /* PROCESO DE RESERVACIÓN */
+
+        .steps-section {
+            margin-top: 85px;
+        }
+
+        .step-card {
+            background: #FFFCF5;
+            border: 1px solid #D5C8B7;
+            padding: 30px;
+            height: 100%;
+            transition: 0.3s;
+        }
+
+        .step-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .step-number {
+            font-family: 'Bodoni Moda', Georgia, serif;
+            color: var(--dorado);
+            font-size: 60px;
+            line-height: 1;
+        }
+
+        .step-card h3 {
+            font-size: 35px;
+            color: var(--vino);
+            margin: 20px 0;
+        }
+
+        .step-card p {
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        /* PREGUNTAS FRECUENTES */
+
+        .faq-section {
+            margin-top: 85px;
+        }
+
+        .accordion-item {
+            background: #FFFCF5;
+            border: 1px solid #D5C8B7;
+            border-radius: 0 !important;
+            margin-bottom: 10px;
+        }
+
+        .accordion-button {
+            background: #FFFCF5;
+            color: var(--vino);
+            font-size: 14px;
+            font-weight: 600;
+            padding: 20px;
+        }
+
+        .accordion-button:not(.collapsed) {
+            background: var(--beige);
+            color: var(--vino);
+            box-shadow: none;
+        }
+
+        .accordion-button:focus {
+            box-shadow: 0 0 0 2px #641F2730;
+        }
+
+        .accordion-body {
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        /* SECCIÓN EDITORIAL */
+
+        .editorial-section {
+            background: var(--vino);
+            color: var(--crema);
+            margin-top: 85px;
+            overflow: hidden;
+        }
+
+        .editorial-image {
+            width: 100%;
+            height: 100%;
+            min-height: 450px;
+            object-fit: cover;
+        }
+
+        .editorial-content {
+            padding: 60px 10%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            height: 100%;
+        }
+
+        .editorial-content .eyebrow {
+            color: var(--rosa);
+        }
+
+        .editorial-content h2 {
+            font-size: clamp(45px, 6vw, 85px);
+            line-height: 1;
+            margin: 25px 0;
+        }
+
+        .editorial-content p {
+            font-size: 14px;
+            line-height: 1.9;
+            color: var(--beige);
+        }
+
+        /* MODAL DE RESERVACIÓN */
+
+        .modal-content {
+            background: var(--crema);
+            border: none;
+            border-radius: 0;
+        }
+
+        .modal-header {
+            background: var(--vino);
+            color: var(--crema);
+            border: none;
+            padding: 20px 25px;
+        }
+
+        .modal-title {
+            font-size: 12px;
+            letter-spacing: 3px;
+        }
+
+        .modal-header .btn-close {
+            filter: invert(1);
+        }
+
+        .modal-body {
+            padding: 30px;
+        }
+
+        .modal-body h2 {
+            color: var(--vino);
+            font-size: 45px;
+            line-height: 1;
+        }
+
+        .modal-body p {
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .message-preview {
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+            background: var(--beige);
+            border: 1px solid #D5C8B7;
+            padding: 20px;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 13px;
+            line-height: 1.9;
+            max-height: 320px;
+            overflow-y: auto;
+        }
+
+        .booking-notice {
+            background: #F1E0DA;
+            border-left: 3px solid var(--vino);
+            padding: 15px;
+            font-size: 12px;
+            line-height: 1.8;
+            margin: 20px 0;
+        }
+
+        /* FOOTER */
+
+        .beauty-band {
+            background: var(--negro);
+            color: var(--crema);
+            text-align: center;
+            padding: 24px 15px;
+            font-size: 11px;
+            letter-spacing: 4px;
+        }
+
+        footer {
+            background: var(--negro);
+            color: var(--crema);
+            padding: 50px 0 25px;
+        }
+
+        .footer-brand {
+            font-family: 'Bodoni Moda', Georgia, serif;
+            font-size: 50px;
+            letter-spacing: 8px;
+        }
+
+        footer small {
+            font-size: 11px;
+            color: var(--beige);
+        }
+
+        footer a {
+            color: var(--crema);
+            transition: 0.3s;
+        }
+
+        footer a:hover {
+            color: var(--rosa);
+        }
+
+        .social {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .social i {
+            font-size: 21px;
+        }
+
+        .image-note {
+            border-top: 1px solid #FFFFFF25;
+            margin-top: 30px;
+            padding-top: 20px;
+            text-align: center;
+            font-size: 10px;
+            color: var(--beige);
+        }
+
+        /* BOTÓN FLOTANTE */
+
+        .float-wa {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 55px;
+            height: 55px;
+            background: var(--vino);
+            color: white;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            font-size: 25px;
+            z-index: 100;
+            box-shadow: 0 5px 25px #00000030;
+            transition: 0.3s;
+        }
+
+        .float-wa:hover {
+            background: var(--negro);
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        .fallback {
+            background: linear-gradient(
+                135deg,
+                var(--vino),
+                var(--negro)
+            );
+        }
+
+        @keyframes aparecer {
+
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+        }
+
+        :focus-visible {
+            outline: 3px solid var(--dorado);
+            outline-offset: 4px;
+        }
+
+        /* DISEÑO RESPONSIVE */
+
+        @media (max-width: 991px) {
+
+            .navbar-nav {
+                padding: 15px 0;
+            }
+
+            .hero-content {
+                padding: 65px 8%;
+                min-height: 450px;
+            }
+
+            .hero-image {
+                min-height: 450px;
+            }
+
+            .beauty-aside {
+                margin-bottom: 20px;
+            }
+
+        }
+
+        @media (max-width: 767px) {
+
+            .top-bar {
+                font-size: 8px;
+                letter-spacing: 2px;
+            }
+
+            .brand img {
+                width: 50px;
+                height: 50px;
+            }
+
+            .hero-content {
+                padding: 55px 7%;
+                min-height: 400px;
+            }
+
+            .hero-content h1 {
+                letter-spacing: -3px;
+            }
+
+            .hero-image {
+                min-height: 350px;
+            }
+
+            .main-layout {
+                padding: 50px 5%;
+            }
+
+            .booking-panel {
+                padding: 22px;
+            }
+
+            .contact-body {
+                padding: 25px;
+            }
+
+            .editorial-content {
+                padding: 45px 8%;
+            }
+
+            .editorial-image {
+                min-height: 300px;
+                max-height: 400px;
+            }
+
+            .beauty-band {
+                font-size: 9px;
+                letter-spacing: 2px;
+            }
+
+            .social {
+                margin-top: 20px;
+            }
+
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation: none !important;
+                transition: none !important;
+                scroll-behavior: auto !important;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- BARRA SUPERIOR -->
+
+    <div class="top-bar">
+        THE BEAUTY EDIT ✦ BEAUTY ON YOUR TERMS
+    </div>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+
+        <div class="container">
+
+            <a class="brand" href="index.html">
+
+                <img src="logo-alba.webp"
+                     alt="Logotipo de Estética ALBA">
+
+                <span>ESTÉTICA<br>ALBA</span>
+
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menu"
+                    aria-label="Abrir menú"
+                    aria-controls="menu"
+                    aria-expanded="false">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <div class="navbar-nav ms-auto gap-lg-3">
+
+                    <a class="nav-link" href="index.html">
+                        Home
+                    </a>
+
+                    <a class="nav-link" href="servicios.html">
+                        Nuestros servicios
+                    </a>
+
+                    <a class="nav-link" href="hairmatch.html">
+                        Hair Match
+                    </a>
+
+                    <a class="nav-link" href="glowreels.html">
+                        Glow Reels
+                    </a>
+
+                    <a class="nav-link nav-book active"
+                       href="reservaciones.html"
+                       aria-current="page">
+
+                        Book your glow ↗
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- ENCABEZADO PRINCIPAL -->
+
+    <header class="booking-hero">
+
+        <div class="row g-0">
+
+            <div class="col-lg-6">
+
+                <div class="hero-content">
+
+                    <div class="eyebrow">
+                        05 / YOUR BEAUTY APPOINTMENT
+                    </div>
+
+                    <h1>
+
+                        Book your<br>
+                        <em>glow.</em>
+
+                    </h1>
+
+                    <p>
+                        Elige cuidarte, consentirte y dedicarte
+                        el tiempo que mereces. Tu próxima
+                        experiencia de belleza comienza aquí.
+                    </p>
+
+                    <a href="#reservar"
+                       class="btn-alba btn-light-alba mt-3">
+
+                        Agenda tu cita ↓
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <div class="hero-image">
+
+                    <img src="fotos/salon.webp"
+                         alt="Inspiración de salón de belleza elegante">
+
+                    <div class="image-label">
+                        ALBA / BEAUTY EDIT NO. 05
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main class="main-layout">
+
+        <!-- INTRODUCCIÓN -->
+
+        <section class="intro">
+
+            <div class="section-label">
+                MAKE TIME FOR YOURSELF
+            </div>
+
+            <h2 class="section-title">
+
+                It's your time<br>
+                <em>to shine.</em>
+
+            </h2>
+
+            <div class="decorative-line"></div>
+
+            <p>
+                En Estética Alba te acompañamos a resaltar
+                tu belleza y a convertirte en la mejor versión
+                de ti. Selecciona tu servicio, completa tus datos
+                y prepara tu solicitud de cita.
+            </p>
+
+        </section>
+
+        <!-- ASIDE, FORMULARIO Y CONTACTO -->
+
+        <div class="row g-4" id="reservar">
+
+            <!-- COLUMNA LATERAL -->
+
+            <aside class="col-xl-3">
+
+                <div class="beauty-aside">
+
+                    <div class="eyebrow">
+                        A MOMENT FOR YOU
+                    </div>
+
+                    <h3>
+
+                        Self-care<br>
+                        <em>is self-love.</em>
+
+                    </h3>
+
+                    <p>
+                        Regálate un momento para desconectar,
+                        renovarte y disfrutar de una experiencia
+                        pensada especialmente para ti.
+                    </p>
+
+                    <div class="aside-line"></div>
+
+                    <p>
+                        <i class="bi bi-heart me-2"></i>
+                        Atención personalizada.
+                    </p>
+
+                    <p>
+                        <i class="bi bi-stars me-2"></i>
+                        Un espacio para expresar tu belleza.
+                    </p>
+
+                    <p>
+                        <i class="bi bi-calendar-check me-2"></i>
+                        Solicitudes de cita por WhatsApp.
+                    </p>
+
+                    <img src="fotos/editorial.webp"
+                         class="aside-photo"
+                         alt="Inspiración editorial de belleza"
+                         loading="lazy">
+
+                    <div class="aside-line"></div>
+
+                    <a href="servicios.html"
+                       class="btn-alba btn-light-alba w-100 text-center">
+
+                        Ver servicios ↗
+
+                    </a>
+
+                </div>
+
+            </aside>
+
+            <!-- FORMULARIO DE RESERVACIÓN -->
+
+            <section class="col-lg-7 col-xl-5">
+
+                <div class="booking-panel">
+
+                    <div class="section-label">
+                        YOUR APPOINTMENT
+                    </div>
+
+                    <h2>Let's book your glow.</h2>
+
+                    <p>
+                        Completa los siguientes datos para
+                        preparar tu solicitud de reservación.
+                    </p>
+
+                    <!-- RESULTADO DE HAIR MATCH -->
+
+                    <div class="hairmatch-box d-none"
+                         id="hairMatchBox">
+
+                        <div class="section-label mb-2">
+                            YOUR HAIR MATCH
+                        </div>
+
+                        <h3 id="hairMatchEstacion"></h3>
+
+                        <p id="hairMatchTono"></p>
+
+                        <div class="form-check mt-3">
+
+                            <input class="form-check-input"
+                                   type="checkbox"
+                                   id="incluirHairMatch">
+
+                            <label class="form-check-label"
+                                   for="incluirHairMatch">
+
+                                Incluir mi resultado de Hair Match
+                                en la solicitud.
+
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                    <form id="formReserva">
+
+                        <!-- NOMBRE -->
+
+                        <div class="mb-4">
+
+                            <label class="form-label"
+                                   for="nombre">
+
+                                01 / Nombre completo *
+
+                            </label>
+
+                            <div class="input-group">
+
+                                <span class="input-group-text">
+
+                                    <i class="bi bi-person"></i>
+
+                                </span>
+
+                                <input type="text"
+                                       class="form-control"
+                                       id="nombre"
+                                       name="nombre"
+                                       placeholder="Escribe tu nombre"
+                                       autocomplete="name"
+                                       maxlength="100"
+                                       required>
+
+                            </div>
+
+                        </div>
+
+                        <!-- SERVICIO -->
+
+                        <div class="mb-4">
+
+                            <label class="form-label"
+                                   for="servicio">
+
+                                02 / Servicio deseado *
+
+                            </label>
+
+                            <select class="form-select"
+                                    id="servicio"
+                                    name="servicio"
+                                    required>
+
+                                <option value="">
+                                    Selecciona un servicio
+                                </option>
+
+                                <optgroup label="Cabello">
+
+                                    <option>Cortes de cabello</option>
+
+                                    <option>Tintes</option>
+
+                                    <option>Reflejos</option>
+
+                                    <option>Tratamientos capilares</option>
+
+                                    <option>Asesoría Hair Match</option>
+
+                                </optgroup>
+
+                                <optgroup label="Uñas">
+
+                                    <option>Gelish</option>
+
+                                    <option>Uñas acrílicas</option>
+
+                                    <option>Manicure</option>
+
+                                    <option>Pedicure</option>
+
+                                </optgroup>
+
+                                <optgroup label="Maquillaje">
+
+                                    <option>Maquillaje social</option>
+
+                                    <option>Maquillaje para eventos</option>
+
+                                    <option>Ocasiones especiales</option>
+
+                                    <option>Looks personalizados</option>
+
+                                </optgroup>
+
+                                <optgroup label="Mirada perfecta">
+
+                                    <option>Diseño de cejas</option>
+
+                                    <option>Lifting de pestañas</option>
+
+                                    <option>Depilación facial</option>
+
+                                </optgroup>
+
+                                <option>Otro servicio / Consulta</option>
+
+                            </select>
+
+                            <small class="text-secondary d-none"
+                                   id="servicioAutomatico">
+
+                                <i class="bi bi-check-circle me-1"></i>
+
+                                Recuperamos el servicio que seleccionaste.
+
+                            </small>
+
+                        </div>
+
+                        <!-- CORREO -->
+
+                        <div class="mb-4">
+
+                            <label class="form-label"
+                                   for="correo">
+
+                                03 / Correo electrónico *
+
+                            </label>
+
+                            <div class="input-group">
+
+                                <span class="input-group-text">
+
+                                    <i class="bi bi-envelope"></i>
+
+                                </span>
+
+                                <input type="email"
+                                       class="form-control"
+                                       id="correo"
+                                       name="correo"
+                                       placeholder="ejemplo@correo.com"
+                                       autocomplete="email"
+                                       maxlength="150"
+                                       required>
+
+                            </div>
+
+                        </div>
+
+                        <!-- FECHA PREFERIDA -->
+
+                        <div class="mb-4">
+
+                            <label class="form-label"
+                                   for="fecha">
+
+                                04 / Fecha de preferencia
+
+                            </label>
+
+                            <input type="date"
+                                   class="form-control"
+                                   id="fecha"
+                                   name="fecha">
+
+                            <small class="text-secondary">
+                                Sujeta a disponibilidad.
+                            </small>
+
+                        </div>
+
+                        <!-- HORARIO PREFERIDO -->
+
+                        <div class="mb-4">
+
+                            <label class="form-label"
+                                   for="horario">
+
+                                05 / Horario de preferencia
+
+                            </label>
+
+                            <select class="form-select"
+                                    id="horario"
+                                    name="horario">
+
+                                <option value="">
+                                    Selecciona un horario
+                                </option>
+
+                                <option value="Por la mañana">
+                                    Por la mañana
+                                </option>
+
+                                <option value="Por la tarde">
+                                    Por la tarde
+                                </option>
+
+                                <option value="Horario flexible">
+                                    Tengo un horario flexible
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <!-- PRIMERA VISITA -->
+
+                        <fieldset class="mb-4">
+
+                            <legend class="form-label">
+
+                                06 / ¿Es tu primera visita? *
+
+                            </legend>
+
+                            <div class="visit-options">
+
+                                <label class="visit-option">
+
+                                    <input type="radio"
+                                           name="primeraVisita"
+                                           value="Sí"
+                                           required>
+
+                                    <span class="visit-content">
+
+                                        <i class="bi bi-stars"></i>
+
+                                        Sí, es mi primera vez.
+
+                                    </span>
+
+                                </label>
+
+                                <label class="visit-option">
+
+                                    <input type="radio"
+                                           name="primeraVisita"
+                                           value="No">
+
+                                    <span class="visit-content">
+
+                                        <i class="bi bi-heart"></i>
+
+                                        No, ya he visitado ALBA.
+
+                                    </span>
+
+                                </label>
+
+                            </div>
+
+                        </fieldset>
+
+                        <!-- COMENTARIOS -->
+
+                        <div class="mb-4">
+
+                            <label class="form-label"
+                                   for="comentarios">
+
+                                07 / Cuéntanos un poco más
+
+                            </label>
+
+                            <textarea class="form-control"
+                                      id="comentarios"
+                                      name="comentarios"
+                                      maxlength="500"
+                                      placeholder="¿Tienes algún estilo en mente o alguna pregunta?"></textarea>
+
+                            <small class="text-secondary">
+
+                                <span id="contadorCaracteres">0</span>
+
+                                / 500 caracteres
+
+                            </small>
+
+                        </div>
+
+                        <!-- AUTORIZACIÓN -->
+
+                        <div class="form-check mb-4">
+
+                            <input type="checkbox"
+                                   class="form-check-input"
+                                   id="aceptar"
+                                   required>
+
+                            <label class="form-check-label"
+                                   for="aceptar">
+
+                                Acepto utilizar estos datos para
+                                preparar mi solicitud de cita.
+                                Entiendo que la reservación está
+                                sujeta a confirmación.
+
+                            </label>
+
+                        </div>
+
+                        <!-- BOTÓN DE RESERVACIÓN -->
+
+                        <button type="submit"
+                                class="btn-alba w-100">
+
+                            <i class="bi bi-whatsapp me-2"></i>
+
+                            Confirmar solicitud por WhatsApp
+
+                        </button>
+
+                        <button type="reset"
+                                class="btn-alba btn-outline-alba w-100 mt-2">
+
+                            Limpiar formulario
+
+                        </button>
+
+                        <p class="small text-secondary mt-3">
+
+                            Tus datos personales no se guardan
+                            permanentemente en este sitio.
+                            Podrás revisar el mensaje antes de enviarlo.
+
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+            <!-- INFORMACIÓN DE CONTACTO -->
+
+            <section class="col-lg-5 col-xl-4">
+
+                <div class="contact-panel">
+
+                    <div class="contact-header">
+
+                        <div class="eyebrow">
+                            THE ALBA EXPERIENCE
+                        </div>
+
+                        <h2>Come glow with us.</h2>
+
+                    </div>
+
+                    <img src="fotos/salon.webp"
+                         class="contact-photo"
+                         alt="Referencia visual de un salón de belleza"
+                         loading="lazy">
+
+                    <div class="contact-body">
+
+                        <!-- HORARIOS -->
+
+                        <div class="contact-item">
+
+                            <i class="bi bi-clock"></i>
+
+                            <h3>Horarios.</h3>
+
+                            <p>
+                                Horarios de atención por confirmar.
+                                Consulta la disponibilidad al
+                                solicitar tu cita.
+                            </p>
+
+                        </div>
+
+                        <!-- UBICACIÓN -->
+
+                        <div class="contact-item">
+
+                            <i class="bi bi-geo-alt"></i>
+
+                            <h3>Encuéntranos.</h3>
+
+                            <p>
+                                Dirección de Estética ALBA
+                                por confirmar.
+                            </p>
+
+                        </div>
+
+                        <!-- CONTACTO -->
+
+                        <div class="contact-item">
+
+                            <i class="bi bi-whatsapp"></i>
+
+                            <h3>Let's talk.</h3>
+
+                            <p>
+                                Prepara tu mensaje de WhatsApp
+                                desde nuestro formulario de citas.
+                            </p>
+
+                        </div>
+
+                        <!-- MAPA ILUSTRATIVO -->
+
+                        <div class="map-placeholder">
+
+                            <i class="bi bi-geo-alt-fill"></i>
+
+                            <h3>ALBA.</h3>
+
+                            <p>
+                                Ubicación pendiente de confirmar.
+                                Mapa ilustrativo.
+                            </p>
+
+                        </div>
+
+                        <div class="mt-4">
+
+                            <div class="eyebrow mb-3">
+                                FOLLOW THE GLOW
+                            </div>
+
+                            <div class="social">
+
+                                <a href="#"
+                                   data-pending
+                                   class="text-light"
+                                   aria-label="Instagram">
+
+                                    <i class="bi bi-instagram"></i>
+
+                                </a>
+
+                                <a href="#"
+                                   data-pending
+                                   class="text-light"
+                                   aria-label="TikTok">
+
+                                    <i class="bi bi-tiktok"></i>
+
+                                </a>
+
+                                <a href="#"
+                                   data-pending
+                                   class="text-light"
+                                   aria-label="Pinterest">
+
+                                    <i class="bi bi-pinterest"></i>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- PASOS PARA RESERVAR -->
+
+        <section class="steps-section">
+
+            <div class="section-label">
+                YOUR BEAUTY JOURNEY
+            </div>
+
+            <h2 class="section-title">
+
+                Three steps<br>
+                <em>to your glow.</em>
+
+            </h2>
+
+            <div class="row g-3">
+
+                <div class="col-md-4">
+
+                    <article class="step-card">
+
+                        <div class="step-number">01.</div>
+
+                        <h3>Choose your ritual.</h3>
+
+                        <p>
+                            Explora nuestros servicios y selecciona
+                            el que mejor se adapte a tus necesidades.
+                        </p>
+
+                        <a href="servicios.html"
+                           class="btn-alba btn-outline-alba">
+
+                            Ver servicios ↗
+
+                        </a>
+
+                    </article>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <article class="step-card">
+
+                        <div class="step-number">02.</div>
+
+                        <h3>Make it personal.</h3>
+
+                        <p>
+                            Completa el formulario con tus datos,
+                            preferencias y cualquier detalle
+                            que quieras compartir.
+                        </p>
+
+                        <a href="#reservar"
+                           class="btn-alba btn-outline-alba">
+
+                            Completar formulario ↗
+
+                        </a>
+
+                    </article>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <article class="step-card">
+
+                        <div class="step-number">03.</div>
+
+                        <h3>Get ready to glow.</h3>
+
+                        <p>
+                            Revisa tu solicitud y envíala por
+                            WhatsApp cuando el contacto esté
+                            disponible. Espera la confirmación
+                            de tu cita.
+                        </p>
+
+                        <i class="bi bi-calendar-heart fs-2"
+                           style="color:#641F27"></i>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PREGUNTAS FRECUENTES -->
+
+        <section class="faq-section">
+
+            <div class="row g-4">
+
+                <div class="col-lg-5">
+
+                    <div class="section-label">
+                        GOOD TO KNOW
+                    </div>
+
+                    <h2 class="section-title">
+
+                        Beauty<br>
+                        <em>questions.</em>
+
+                    </h2>
+
+                    <p class="small">
+
+                        Resolvemos algunas dudas antes
+                        de tu próxima experiencia ALBA.
+
+                    </p>
+
+                </div>
+
+                <div class="col-lg-7">
+
+                    <div class="accordion" id="preguntas">
+
+                        <!-- PREGUNTA 1 -->
+
+                        <div class="accordion-item">
+
+                            <h3 class="accordion-header">
+
+                                <button class="accordion-button"
+                                        type="button"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#pregunta1"
+                                        aria-expanded="true"
+                                        aria-controls="pregunta1">
+
+                                    ¿Cómo puedo solicitar una cita?
+
+                                </button>
+
+                            </h3>
+
+                            <div id="pregunta1"
+                                 class="accordion-collapse collapse show"
+                                 data-bs-parent="#preguntas">
+
+                                <div class="accordion-body">
+
+                                    Completa el formulario,
+                                    selecciona el servicio que deseas
+                                    y revisa el mensaje de WhatsApp.
+                                    Tu cita quedará confirmada cuando
+                                    recibas una respuesta de Estética ALBA.
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- PREGUNTA 2 -->
+
+                        <div class="accordion-item">
+
+                            <h3 class="accordion-header">
+
+                                <button class="accordion-button collapsed"
+                                        type="button"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#pregunta2"
+                                        aria-expanded="false"
+                                        aria-controls="pregunta2">
+
+                                    ¿Puedo solicitar más de un servicio?
+
+                                </button>
+
+                            </h3>
+
+                            <div id="pregunta2"
+                                 class="accordion-collapse collapse"
+                                 data-bs-parent="#preguntas">
+
+                                <div class="accordion-body">
+
+                                    Puedes seleccionar tu servicio
+                                    principal y mencionar los demás
+                                    servicios que te interesan en
+                                    el apartado de comentarios.
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- PREGUNTA 3 -->
+
+                        <div class="accordion-item">
+
+                            <h3 class="accordion-header">
+
+                                <button class="accordion-button collapsed"
+                                        type="button"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#pregunta3"
+                                        aria-expanded="false"
+                                        aria-controls="pregunta3">
+
+                                    ¿Cómo puedo conocer los precios?
+
+                                </button>
+
+                            </h3>
+
+                            <div id="pregunta3"
+                                 class="accordion-collapse collapse"
+                                 data-bs-parent="#preguntas">
+
+                                <div class="accordion-body">
+
+                                    Los precios se consultan directamente
+                                    con Estética ALBA, ya que pueden
+                                    variar según el servicio y las
+                                    necesidades de cada cliente.
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- PREGUNTA 4 -->
+
+                        <div class="accordion-item">
+
+                            <h3 class="accordion-header">
+
+                                <button class="accordion-button collapsed"
+                                        type="button"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#pregunta4"
+                                        aria-expanded="false"
+                                        aria-controls="pregunta4">
+
+                                    ¿Puedo llevar mi resultado de Hair Match?
+
+                                </button>
+
+                            </h3>
+
+                            <div id="pregunta4"
+                                 class="accordion-collapse collapse"
+                                 data-bs-parent="#preguntas">
+
+                                <div class="accordion-body">
+
+                                    Sí. Completa el cuestionario de
+                                    Hair Match, guarda tu resultado
+                                    y selecciona la opción para
+                                    incluirlo en tu solicitud.
+
+                                    <a href="hairmatch.html"
+                                       style="color:#641F27"
+                                       class="fw-semibold">
+
+                                        Descubre Hair Match.
+
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- PREGUNTA 5 -->
+
+                        <div class="accordion-item">
+
+                            <h3 class="accordion-header">
+
+                                <button class="accordion-button collapsed"
+                                        type="button"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#pregunta5"
+                                        aria-expanded="false"
+                                        aria-controls="pregunta5">
+
+                                    ¿La cita se confirma automáticamente?
+
+                                </button>
+
+                            </h3>
+
+                            <div id="pregunta5"
+                                 class="accordion-collapse collapse"
+                                 data-bs-parent="#preguntas">
+
+                                <div class="accordion-body">
+
+                                    No. El formulario prepara una
+                                    solicitud de reservación.
+                                    La fecha, el horario y el servicio
+                                    deben ser confirmados directamente
+                                    por Estética ALBA.
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SECCIÓN EDITORIAL FINAL -->
+
+        <section class="editorial-section">
+
+            <div class="row g-0">
+
+                <div class="col-lg-6">
+
+                    <img src="fotos/editorial.webp"
+                         class="editorial-image"
+                         alt="Retrato editorial de belleza"
+                         loading="lazy">
+
+                </div>
+
+                <div class="col-lg-6">
+
+                    <div class="editorial-content">
+
+                        <div class="eyebrow">
+                            THE ALBA PHILOSOPHY
+                        </div>
+
+                        <h2>
+
+                            Your beauty.<br>
+                            Your time.<br>
+                            <em>Your rules.</em>
+
+                        </h2>
+
+                        <p>
+                            Porque cuidarte no debería ser
+                            una excepción, sino una forma
+                            de celebrar quién eres.
+                        </p>
+
+                        <a href="index.html"
+                           class="btn-alba btn-light-alba mt-3">
+
+                            Back to ALBA ↗
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- MODAL DE SOLICITUD -->
+
+    <div class="modal fade"
+         id="reservaModal"
+         tabindex="-1"
+         aria-labelledby="reservaModalTitulo"
+         aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h2 class="modal-title"
+                        id="reservaModalTitulo">
+
+                        ALBA / YOUR APPOINTMENT
+
+                    </h2>
+
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal"
+                            aria-label="Cerrar">
+
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <div class="text-center mb-4">
+
+                        <i class="bi bi-calendar-heart"
+                           style="font-size:45px;color:#641F27">
+
+                        </i>
+
+                    </div>
+
+                    <h2 class="text-center">
+
+                        You're almost glowing.
+
+                    </h2>
+
+                    <p class="text-center">
+
+                        Tu solicitud está preparada.
+                        Revisa la información antes de enviarla.
+
+                    </p>
+
+                    <pre class="message-preview"
+                         id="mensajePreview"></pre>
+
+                    <div class="booking-notice"
+                         id="avisoContacto">
+
+                    </div>
+
+                    <a href="#"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn-alba w-100 text-center d-none"
+                       id="enviarWhatsApp">
+
+                        <i class="bi bi-whatsapp me-2"></i>
+
+                        Enviar por WhatsApp
+
+                    </a>
+
+                    <button class="btn-alba btn-outline-alba w-100 mt-2"
+                            id="copiarMensaje">
+
+                        <i class="bi bi-copy me-2"></i>
+
+                        Copiar solicitud
+
+                    </button>
+
+                    <button class="btn-alba btn-outline-alba w-100 mt-2"
+                            data-bs-dismiss="modal">
+
+                        Editar mis datos
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- BANDA DECORATIVA -->
+
+    <div class="beauty-band">
+
+        GOOD HAIR ✦ GOOD MOOD ✦ GOOD GLOW
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-7">
+
+                    <div class="footer-brand">
+                        ALBA.
+                    </div>
+
+                    <small>
+                        © 2026 ESTÉTICA ALBA.
+                        Todos los derechos reservados.
+                    </small>
+
+                </div>
+
+                <div class="col-lg-5">
+
+                    <div class="social">
+
+                        <a href="#"
+                           data-pending
+                           aria-label="Instagram">
+
+                            <i class="bi bi-instagram"></i>
+
+                        </a>
+
+                        <a href="#"
+                           data-pending
+                           aria-label="TikTok">
+
+                            <i class="bi bi-tiktok"></i>
+
+                        </a>
+
+                        <a href="#"
+                           data-pending
+                           aria-label="Pinterest">
+
+                            <i class="bi bi-pinterest"></i>
+
+                        </a>
+
+                        <a href="#reservar">
+
+                            <i class="bi bi-envelope"></i>
+                            Contacto
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="image-note">
+                Imágenes ilustrativas generadas con IA.
+                No representan instalaciones ni resultados reales.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- BOTÓN FLOTANTE -->
+
+    <a href="#reservar"
+       class="float-wa"
+       aria-label="Preparar solicitud de cita">
+
+        <i class="bi bi-whatsapp"></i>
+
+    </a>
+
+    <!-- NOTIFICACIONES TOAST -->
+
+    <div class="toast-container position-fixed bottom-0 start-0 p-3"
+         style="z-index:2000">
+
+        <div class="toast"
+             id="aviso"
+             role="status"
+             aria-live="polite">
+
+            <div class="toast-header">
+
+                <strong class="me-auto">
+                    Estética ALBA
+                </strong>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="toast"
+                        aria-label="Cerrar">
+
+                </button>
+
+            </div>
+
+            <div class="toast-body" id="toastText"></div>
+
+        </div>
+
+    </div>
+
+    <!-- BOOTSTRAP -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- CONFIGURACIÓN JSON -->
+
+    <script type="application/json" id="configuracionAlba">
+
+        {
+            "nombre": "Estética ALBA",
+            "whatsapp": "",
+            "ubicacion": "Por confirmar",
+            "horarios": "Por confirmar"
+        }
+
+    </script>
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        // Leer configuración de Estética ALBA
+
+        const configuracion = JSON.parse(
+            document.getElementById("configuracionAlba")
+                .textContent
+        );
+
+        const formulario = document.getElementById("formReserva");
+
+        const selectorServicio = document.getElementById("servicio");
+
+        const campoFecha = document.getElementById("fecha");
+
+        const comentarios = document.getElementById("comentarios");
+
+        let mensajeFinal = "";
+
+        let resultadoHairMatch = null;
+
+        // NOTIFICACIONES
+
+        function aviso(mensaje) {
+
+            document.getElementById("toastText").textContent =
+                mensaje;
+
+            if (window.bootstrap) {
+
+                const toast = bootstrap.Toast.getOrCreateInstance(
+                    document.getElementById("aviso")
+                );
+
+                toast.show();
+
+            } else {
+
+                alert(mensaje);
+
+            }
+
+        }
+
+        // EVITAR SELECCIONAR FECHAS PASADAS
+
+        const hoy = new Date();
+
+        const fechaMinima =
+            hoy.getFullYear() + "-" +
+            String(hoy.getMonth() + 1).padStart(2, "0") + "-" +
+            String(hoy.getDate()).padStart(2, "0");
+
+        campoFecha.min = fechaMinima;
+
+        // CONTADOR DE CARACTERES
+
+        comentarios.addEventListener("input", function() {
+
+            document.getElementById("contadorCaracteres")
+                .textContent = comentarios.value.length;
+
+        });
+
+        // RECUPERAR SERVICIO DE OTRAS PÁGINAS
+
+        const parametros = new URLSearchParams(
+            window.location.search
+        );
+
+        let servicioGuardado =
+            parametros.get("servicio") || "";
+
+        if (!servicioGuardado) {
+
+            try {
+
+                servicioGuardado =
+                    localStorage.getItem("albaServicio") || "";
+
+            } catch (error) {
+
+                console.log("Almacenamiento no disponible.");
+
+            }
+
+        }
+
+        // Verificar que el servicio exista
+
+        const serviciosDisponibles = Array.from(
+            selectorServicio.options
+        ).map(function(opcion) {
+
+            return opcion.value;
+
+        });
+
+        if (
+            servicioGuardado &&
+            serviciosDisponibles.includes(servicioGuardado)
+        ) {
+
+            selectorServicio.value = servicioGuardado;
+
+            document.getElementById("servicioAutomatico")
+                .classList.remove("d-none");
+
+            try {
+
+                localStorage.removeItem("albaServicio");
+
+            } catch (error) {
+
+                console.log("Almacenamiento no disponible.");
+
+            }
+
+        }
+
+        selectorServicio.addEventListener("change", function() {
+
+            document.getElementById("servicioAutomatico")
+                .classList.add("d-none");
+
+        });
+
+        // RECUPERAR RESULTADO DE HAIR MATCH
+
+        try {
+
+            const resultado = JSON.parse(
+                localStorage.getItem("albaHairMatch") || "null"
+            );
+
+            const estacionesValidas = [
+                "Primavera",
+                "Verano",
+                "Otoño",
+                "Invierno"
+            ];
+
+            if (
+                resultado &&
+                estacionesValidas.includes(resultado.estacion) &&
+                typeof resultado.tono === "string"
+            ) {
+
+                resultadoHairMatch = resultado;
+
+            }
+
+        } catch (error) {
+
+            resultadoHairMatch = null;
+
+        }
+
+        // Recuperar estación desde el enlace
+        // si el almacenamiento no está disponible
+
+        if (!resultadoHairMatch) {
+
+            const estacionURL = parametros.get("estacion");
+
+            if (
+                ["Primavera", "Verano", "Otoño", "Invierno"]
+                    .includes(estacionURL)
+            ) {
+
+                resultadoHairMatch = {
+
+                    estacion: estacionURL,
+
+                    tono: "Pendiente de valoración profesional."
+
+                };
+
+            }
+
+        }
+
+        // Mostrar Hair Match
+
+        if (resultadoHairMatch) {
+
+            document.getElementById("hairMatchBox")
+                .classList.remove("d-none");
+
+            document.getElementById("hairMatchEstacion")
+                .textContent =
+                    resultadoHairMatch.estacion + ".";
+
+            document.getElementById("hairMatchTono")
+                .textContent =
+                    resultadoHairMatch.tono;
+
+        }
+
+        // FORMATEAR FECHA
+
+        function formatearFecha(fecha) {
+
+            if (!fecha) {
+
+                return "Por acordar";
+
+            }
+
+            const partes = fecha.split("-");
+
+            return partes[2] + "/" +
+                   partes[1] + "/" +
+                   partes[0];
+
+        }
+
+        // GENERAR SOLICITUD DE RESERVACIÓN
+
+        formulario.addEventListener("submit", function(evento) {
+
+            evento.preventDefault();
+
+            const datos = new FormData(formulario);
+
+            const nombre = datos.get("nombre").trim();
+
+            const servicio = datos.get("servicio");
+
+            const correo = datos.get("correo").trim();
+
+            const fecha = datos.get("fecha");
+
+            const horario =
+                datos.get("horario") || "Por acordar";
+
+            const primeraVisita = datos.get("primeraVisita");
+
+            const mensajeAdicional =
+                datos.get("comentarios").trim() ||
+                "Sin comentarios adicionales.";
+
+            // Validar información
+
+            if (!nombre) {
+
+                aviso("Por favor, escribe tu nombre.");
+
+                document.getElementById("nombre").focus();
+
+                return;
+
+            }
+
+            if (
+                !serviciosDisponibles.includes(servicio) ||
+                !servicio
+            ) {
+
+                aviso("Selecciona un servicio válido.");
+
+                selectorServicio.focus();
+
+                return;
+
+            }
+
+            if (fecha && fecha < fechaMinima) {
+
+                aviso("Selecciona una fecha válida.");
+
+                campoFecha.focus();
+
+                return;
+
+            }
+
+            // Construir mensaje de WhatsApp
+
+            mensajeFinal =
+                "¡Hola, Estética ALBA! ✨\n\n" +
+
+                "Me gustaría solicitar una cita.\n\n" +
+
+                "Nombre: " + nombre + "\n" +
+
+                "Servicio: " + servicio + "\n" +
+
+                "Correo electrónico: " + correo + "\n" +
+
+                "Fecha preferida: " +
+                formatearFecha(fecha) + "\n" +
+
+                "Horario preferido: " + horario + "\n" +
+
+                "¿Es mi primera visita?: " +
+                primeraVisita + "\n\n" +
+
+                "Comentarios:\n" +
+                mensajeAdicional + "\n";
+
+            // Incluir resultado Hair Match si el usuario acepta
+
+            if (
+                resultadoHairMatch &&
+                document.getElementById("incluirHairMatch").checked
+            ) {
+
+                mensajeFinal +=
+
+                    "\nMi resultado de Hair Match:\n" +
+
+                    "Estación orientativa: " +
+                    resultadoHairMatch.estacion + "\n" +
+
+                    "Tono recomendado: " +
+                    resultadoHairMatch.tono + "\n";
+
+            }
+
+            mensajeFinal +=
+
+                "\nQuedo pendiente de la disponibilidad " +
+
+                "y confirmación de mi cita. ¡Muchas gracias!";
+
+            // Mostrar mensaje
+
+            document.getElementById("mensajePreview")
+                .textContent = mensajeFinal;
+
+            // Configurar WhatsApp
+
+            const numero = configuracion.whatsapp.trim();
+
+            const botonWhatsApp = document.getElementById(
+                "enviarWhatsApp"
+            );
+
+            const avisoContacto = document.getElementById(
+                "avisoContacto"
+            );
+
+            // Validar formato internacional del número
+
+            if (/^[1-9]\d{7,14}$/.test(numero)) {
+
+                botonWhatsApp.href =
+                    "https://wa.me/" +
+                    numero +
+                    "?text=" +
+                    encodeURIComponent(mensajeFinal);
+
+                botonWhatsApp.classList.remove("d-none");
+
+                avisoContacto.textContent =
+                    "Tu solicitud está lista. " +
+                    "La cita quedará confirmada cuando " +
+                    "recibas una respuesta de Estética ALBA.";
+
+            } else {
+
+                botonWhatsApp.classList.add("d-none");
+
+                botonWhatsApp.href = "#";
+
+                avisoContacto.textContent =
+                    "El número oficial de WhatsApp todavía " +
+                    "no está configurado. Puedes copiar " +
+                    "tu solicitud. No se ha enviado ningún mensaje.";
+
+            }
+
+            // Abrir ventana modal
+
+            if (window.bootstrap) {
+
+                const modal = bootstrap.Modal.getOrCreateInstance(
+                    document.getElementById("reservaModal")
+                );
+
+                modal.show();
+
+            } else {
+
+                window.prompt(
+                    "Tu solicitud está preparada. Puedes copiarla:",
+                    mensajeFinal
+                );
+
+            }
+
+        });
+
+        // COPIAR MENSAJE
+
+        document.getElementById("copiarMensaje")
+            .addEventListener("click", async function() {
+
+                if (!mensajeFinal) {
+
+                    return;
+
+                }
+
+                try {
+
+                    if (navigator.clipboard) {
+
+                        await navigator.clipboard.writeText(
+                            mensajeFinal
+                        );
+
+                        aviso("¡Solicitud copiada correctamente!");
+
+                    } else {
+
+                        window.prompt(
+                            "Copia tu solicitud:",
+                            mensajeFinal
+                        );
+
+                    }
+
+                } catch (error) {
+
+                    window.prompt(
+                        "Copia tu solicitud:",
+                        mensajeFinal
+                    );
+
+                }
+
+            });
+
+        // LIMPIAR FORMULARIO
+
+        formulario.addEventListener("reset", function() {
+
+            mensajeFinal = "";
+
+            document.getElementById("contadorCaracteres")
+                .textContent = "0";
+
+            document.getElementById("servicioAutomatico")
+                .classList.add("d-none");
+
+            document.getElementById("mensajePreview")
+                .textContent = "";
+
+            document.getElementById("enviarWhatsApp")
+                .classList.add("d-none");
+
+            document.getElementById("enviarWhatsApp")
+                .href = "#";
+
+            aviso("Formulario limpiado.");
+
+        });
+
+        // REDES SOCIALES PENDIENTES
+
+        document.querySelectorAll("[data-pending]")
+            .forEach(function(red) {
+
+                red.addEventListener("click", function(evento) {
+
+                    evento.preventDefault();
+
+                    aviso("Información oficial por confirmar.");
+
+                });
+
+            });
+
+        // CONTROLAR ERRORES DE IMÁGENES
+
+        document.querySelectorAll('img[src^="fotos/"]')
+            .forEach(function(imagen) {
+
+                function imagenNoDisponible() {
+
+                    imagen.style.visibility = "hidden";
+
+                    imagen.parentElement.classList.add("fallback");
+
+                }
+
+                imagen.addEventListener(
+                    "error",
+                    imagenNoDisponible
+                );
+
+                if (
+                    imagen.complete &&
+                    imagen.naturalWidth === 0
+                ) {
+
+                    imagenNoDisponible();
+
+                }
+
+            });
+
+    </script>
+
+</body>
+
+</html>

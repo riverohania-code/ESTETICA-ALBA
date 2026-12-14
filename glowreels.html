@@ -1,0 +1,2572 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Descubre inspiración, tendencias y estilos de belleza en Glow Reels de Estética ALBA.">
+
+    <title>Glow Reels | Estética ALBA</title>
+
+    <!-- Bootstrap -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Iconos -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Tipografías -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* PALETA DE COLORES */
+
+        :root {
+            --vino: #641F27;
+            --negro: #191313;
+            --rosa: #D5A39A;
+            --beige: #E7DFD1;
+            --crema: #F6F2E7;
+            --dorado: #B49A72;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: var(--crema);
+            color: var(--negro);
+            font-family: 'DM Sans', Arial, sans-serif;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Bodoni Moda', Georgia, serif;
+            font-weight: 500;
+            letter-spacing: -2px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* BARRA SUPERIOR */
+
+        .top-bar {
+            background: var(--negro);
+            color: var(--crema);
+            padding: 11px 15px;
+            text-align: center;
+            font-size: 10px;
+            letter-spacing: 4px;
+        }
+
+        /* NAVBAR */
+
+        .navbar {
+            background: var(--crema);
+            border-bottom: 1px solid #D5C8B7;
+            padding: 10px 0;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--vino);
+        }
+
+        .brand img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+            mix-blend-mode: multiply;
+        }
+
+        .brand span {
+            font-family: 'Bodoni Moda', Georgia, serif;
+            font-size: 19px;
+            line-height: 1;
+            letter-spacing: 3px;
+        }
+
+        .nav-link {
+            color: var(--negro);
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 12px !important;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--vino) !important;
+        }
+
+        .nav-link.active {
+            border-bottom: 1px solid var(--vino);
+        }
+
+        .nav-book {
+            background: var(--vino);
+            color: var(--crema) !important;
+            padding: 13px 22px !important;
+        }
+
+        .nav-book:hover {
+            background: var(--negro);
+            color: white !important;
+        }
+
+        /* ENCABEZADO PRINCIPAL */
+
+        .glow-hero {
+            position: relative;
+            background: var(--vino);
+            min-height: 650px;
+            overflow: hidden;
+            isolation: isolate;
+        }
+
+        .hero-photo {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 35%;
+            z-index: -2;
+        }
+
+        .glow-hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                90deg,
+                #191313F0,
+                #641F2770,
+                #19131315
+            );
+            z-index: -1;
+        }
+
+        .hero-content {
+            padding: 90px 10%;
+            min-height: 650px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            color: var(--crema);
+        }
+
+        .eyebrow {
+            font-size: 11px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(75px, 12vw, 170px);
+            line-height: 0.85;
+            letter-spacing: -6px;
+            margin: 30px 0;
+            animation: aparecer 1s ease;
+        }
+
+        .hero-content h1 em {
+            color: #EAD2C4;
+        }
+
+        .hero-content p {
+            font-size: 15px;
+            line-height: 1.9;
+            max-width: 430px;
+            color: var(--beige);
+        }
+
+        .hero-label {
+            position: absolute;
+            bottom: 30px;
+            right: 5%;
+            color: white;
+            font-size: 10px;
+            letter-spacing: 3px;
+        }
+
+        /* BOTONES */
+
+        .btn-alba {
+            display: inline-block;
+            background: var(--vino);
+            color: var(--crema);
+            border: 1px solid var(--vino);
+            padding: 15px 25px;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .btn-alba:hover {
+            background: var(--negro);
+            color: white;
+            border-color: var(--negro);
+            transform: translateY(-3px);
+        }
+
+        .btn-light-alba {
+            background: var(--crema);
+            color: var(--vino);
+            border-color: var(--crema);
+        }
+
+        .btn-outline-alba {
+            background: transparent;
+            color: var(--vino);
+            border-color: var(--vino);
+        }
+
+        /* CONTENIDO PRINCIPAL */
+
+        .main-layout {
+            max-width: 1500px;
+            margin: auto;
+            padding: 75px 6%;
+        }
+
+        #galeria {
+            scroll-margin-top: 110px;
+        }
+
+        .section-label {
+            color: var(--vino);
+            font-size: 11px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            color: var(--vino);
+            font-size: clamp(45px, 6vw, 85px);
+            line-height: 1;
+            margin-bottom: 25px;
+        }
+
+        .intro {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 65px;
+        }
+
+        .intro p {
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+        .decorative-line {
+            width: 65px;
+            height: 1px;
+            background: var(--dorado);
+            margin: 25px auto;
+        }
+
+        /* COLUMNA LATERAL */
+
+        .beauty-aside {
+            background: var(--negro);
+            color: var(--crema);
+            padding: 35px 25px;
+        }
+
+        .beauty-aside .eyebrow {
+            color: var(--rosa);
+        }
+
+        .beauty-aside h3 {
+            font-size: 42px;
+            line-height: 1;
+            margin: 25px 0;
+        }
+
+        .beauty-aside p {
+            color: var(--beige);
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        .aside-line {
+            height: 1px;
+            background: #FFFFFF30;
+            margin: 25px 0;
+        }
+
+        /* FILTROS */
+
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 30px;
+        }
+
+        .filter-btn {
+            background: transparent;
+            color: var(--vino);
+            border: 1px solid #641F2750;
+            padding: 11px 18px;
+            font-size: 11px;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--vino);
+            color: white;
+            border-color: var(--vino);
+        }
+
+        /* TARJETAS GLOW REELS */
+
+        .reel-card {
+            background: var(--negro);
+            color: var(--crema);
+            height: 100%;
+            overflow: hidden;
+            transition: 0.4s;
+        }
+
+        .reel-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 15px 35px #19131330;
+        }
+
+        .reel-visual {
+            position: relative;
+            aspect-ratio: 9 / 13;
+            overflow: hidden;
+            background: var(--vino);
+        }
+
+        .reel-visual img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 1s ease;
+        }
+
+        .reel-card:hover .reel-visual img {
+            transform: scale(1.05);
+        }
+
+        .reel-visual::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                0deg,
+                #191313E0,
+                transparent 65%
+            );
+            pointer-events: none;
+        }
+
+        .reel-number {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            z-index: 2;
+            background: var(--crema);
+            color: var(--vino);
+            font-size: 10px;
+            letter-spacing: 2px;
+            padding: 9px 12px;
+        }
+
+        .reel-duration {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: #19131390;
+            color: white;
+            font-size: 11px;
+            padding: 8px 10px;
+            z-index: 2;
+        }
+
+        .play-button {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            background: #F6F2E730;
+            border: 1px solid #FFFFFFAA;
+            color: white;
+            display: grid;
+            place-items: center;
+            font-size: 32px;
+            backdrop-filter: blur(8px);
+            z-index: 3;
+            transition: 0.3s;
+        }
+
+        .play-button:hover {
+            background: var(--crema);
+            color: var(--vino);
+        }
+
+        .reel-caption {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            right: 20px;
+            z-index: 2;
+        }
+
+        .reel-caption span {
+            font-size: 9px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--beige);
+        }
+
+        .reel-caption h3 {
+            font-size: 34px;
+            line-height: 1;
+            margin-top: 12px;
+        }
+
+        .reel-body {
+            padding: 22px;
+        }
+
+        .reel-body p {
+            font-size: 12px;
+            line-height: 1.8;
+            color: var(--beige);
+        }
+
+        .reel-actions {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #FFFFFF25;
+            padding-top: 15px;
+        }
+
+        .action-btn {
+            background: transparent;
+            color: var(--crema);
+            border: none;
+            padding: 6px;
+            font-size: 20px;
+            transition: 0.3s;
+        }
+
+        .action-btn:hover,
+        .action-btn.selected {
+            color: var(--rosa);
+        }
+
+        .action-text {
+            font-size: 10px;
+            letter-spacing: 1px;
+            margin-left: 4px;
+        }
+
+        /* FAVORITOS */
+
+        .favorites-counter {
+            font-size: 12px;
+            color: var(--vino);
+            margin-bottom: 20px;
+        }
+
+        .empty-message {
+            padding: 50px 20px;
+            text-align: center;
+            border: 1px solid #D5C8B7;
+            color: var(--vino);
+        }
+
+        /* MODAL DE REPRODUCCIÓN */
+
+        .modal-content {
+            background: var(--negro);
+            color: var(--crema);
+            border: 1px solid #FFFFFF25;
+            border-radius: 0;
+        }
+
+        .modal-header {
+            background: var(--vino);
+            border: none;
+            padding: 18px 22px;
+        }
+
+        .modal-title {
+            font-size: 12px;
+            letter-spacing: 3px;
+        }
+
+        .modal-header .btn-close {
+            filter: invert(1);
+        }
+
+        .modal-body {
+            padding: 0;
+        }
+
+        .reel-player {
+            position: relative;
+            max-width: 420px;
+            height: min(58vh, 570px);
+            margin: auto;
+            background: var(--vino);
+            overflow: hidden;
+        }
+
+        .reel-player img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .reel-player::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                0deg,
+                #191313D0,
+                transparent 70%
+            );
+            pointer-events: none;
+        }
+
+        .player-caption {
+            position: absolute;
+            bottom: 30px;
+            left: 25px;
+            right: 25px;
+            z-index: 2;
+        }
+
+        .player-caption h2 {
+            font-size: 40px;
+            line-height: 1;
+        }
+
+        .player-caption p {
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .player-controls {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            padding: 18px;
+        }
+
+        .player-controls button {
+            width: 42px;
+            height: 42px;
+            border: 1px solid #FFFFFF50;
+            background: transparent;
+            color: white;
+            border-radius: 50%;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .player-controls button:hover {
+            background: var(--vino);
+        }
+
+        .player-controls .main-play {
+            width: 55px;
+            height: 55px;
+            background: var(--crema);
+            color: var(--vino);
+            font-size: 24px;
+        }
+
+        .player-controls .main-play:hover {
+            color: white;
+        }
+
+        .player-progress {
+            height: 4px;
+            background: #FFFFFF30;
+        }
+
+        .player-progress-bar {
+            height: 100%;
+            width: 0;
+            background: var(--rosa);
+            transition: width 0.1s linear;
+        }
+
+        .player-time {
+            text-align: center;
+            font-size: 11px;
+            color: var(--beige);
+            padding-bottom: 15px;
+        }
+
+        /* SECCIÓN EDITORIAL */
+
+        .editorial-section {
+            background: var(--vino);
+            color: var(--crema);
+            margin-top: 85px;
+            overflow: hidden;
+        }
+
+        .editorial-image {
+            width: 100%;
+            height: 100%;
+            min-height: 450px;
+            object-fit: cover;
+        }
+
+        .editorial-content {
+            padding: 60px 10%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            height: 100%;
+        }
+
+        .editorial-content .eyebrow {
+            color: var(--rosa);
+        }
+
+        .editorial-content h2 {
+            font-size: clamp(45px, 6vw, 85px);
+            line-height: 1;
+            margin: 25px 0;
+        }
+
+        .editorial-content p {
+            font-size: 14px;
+            line-height: 1.9;
+            color: var(--beige);
+            margin-bottom: 25px;
+        }
+
+        /* FRASES MOTIVACIONALES */
+
+        .phrases-section {
+            margin-top: 75px;
+        }
+
+        .phrase-card {
+            background: var(--beige);
+            color: var(--vino);
+            padding: 40px 25px;
+            min-height: 240px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .phrase-card.dark {
+            background: var(--negro);
+            color: var(--crema);
+        }
+
+        .phrase-card.wine {
+            background: var(--vino);
+            color: var(--crema);
+        }
+
+        .phrase-card i {
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        .phrase-card h3 {
+            font-size: 37px;
+            line-height: 1.1;
+        }
+
+        .phrase-card span {
+            font-size: 10px;
+            letter-spacing: 3px;
+            margin-top: 15px;
+        }
+
+        /* FOOTER */
+
+        .beauty-band {
+            background: var(--negro);
+            color: var(--crema);
+            text-align: center;
+            padding: 24px 15px;
+            font-size: 11px;
+            letter-spacing: 4px;
+        }
+
+        footer {
+            background: var(--negro);
+            color: var(--crema);
+            padding: 50px 0 25px;
+        }
+
+        .footer-brand {
+            font-family: 'Bodoni Moda', Georgia, serif;
+            font-size: 50px;
+            letter-spacing: 8px;
+        }
+
+        footer small {
+            font-size: 11px;
+            color: var(--beige);
+        }
+
+        footer a {
+            color: var(--crema);
+            transition: 0.3s;
+        }
+
+        footer a:hover {
+            color: var(--rosa);
+        }
+
+        .social {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .social i {
+            font-size: 21px;
+        }
+
+        .image-note {
+            border-top: 1px solid #FFFFFF25;
+            margin-top: 30px;
+            padding-top: 20px;
+            text-align: center;
+            font-size: 10px;
+            color: var(--beige);
+        }
+
+        /* BOTÓN FLOTANTE */
+
+        .float-wa {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 55px;
+            height: 55px;
+            background: var(--vino);
+            color: white;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            font-size: 25px;
+            z-index: 100;
+            box-shadow: 0 5px 25px #00000030;
+            transition: 0.3s;
+        }
+
+        .float-wa:hover {
+            background: var(--negro);
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        .fallback {
+            background: linear-gradient(
+                135deg,
+                var(--vino),
+                var(--negro)
+            );
+        }
+
+        @keyframes aparecer {
+
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+        }
+
+        :focus-visible {
+            outline: 3px solid var(--dorado);
+            outline-offset: 4px;
+        }
+
+        /* DISEÑO RESPONSIVE */
+
+        @media (max-width: 991px) {
+
+            .navbar-nav {
+                padding: 15px 0;
+            }
+
+            .hero-content {
+                padding: 65px 8%;
+            }
+
+            .beauty-aside {
+                margin-bottom: 20px;
+            }
+
+        }
+
+        @media (max-width: 767px) {
+
+            .top-bar {
+                font-size: 8px;
+                letter-spacing: 2px;
+            }
+
+            .brand img {
+                width: 50px;
+                height: 50px;
+            }
+
+            .glow-hero,
+            .hero-content {
+                min-height: 540px;
+            }
+
+            .hero-content h1 {
+                font-size: clamp(65px, 15vw, 100px);
+                letter-spacing: -3px;
+            }
+
+            .hero-content p {
+                font-size: 13px;
+            }
+
+            .main-layout {
+                padding: 50px 5%;
+            }
+
+            .editorial-content {
+                padding: 45px 8%;
+            }
+
+            .editorial-image {
+                min-height: 300px;
+                max-height: 400px;
+            }
+
+            .beauty-band {
+                font-size: 9px;
+                letter-spacing: 2px;
+            }
+
+            .social {
+                margin-top: 20px;
+            }
+
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation: none !important;
+                transition: none !important;
+                scroll-behavior: auto !important;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- BARRA SUPERIOR -->
+
+    <div class="top-bar">
+        THE BEAUTY EDIT ✦ BEAUTY ON YOUR TERMS
+    </div>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+
+        <div class="container">
+
+            <a class="brand" href="index.html">
+
+                <img src="logo-alba.webp"
+                     alt="Logotipo de Estética ALBA">
+
+                <span>ESTÉTICA<br>ALBA</span>
+
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menu"
+                    aria-label="Abrir menú"
+                    aria-controls="menu"
+                    aria-expanded="false">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <div class="navbar-nav ms-auto gap-lg-3">
+
+                    <a class="nav-link" href="index.html">
+                        Home
+                    </a>
+
+                    <a class="nav-link" href="servicios.html">
+                        Nuestros servicios
+                    </a>
+
+                    <a class="nav-link" href="hairmatch.html">
+                        Hair Match
+                    </a>
+
+                    <a class="nav-link active"
+                       href="glowreels.html"
+                       aria-current="page">
+
+                        Glow Reels
+
+                    </a>
+
+                    <a class="nav-link nav-book"
+                       href="reservaciones.html">
+
+                        Book your glow ↗
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- ENCABEZADO PRINCIPAL -->
+
+    <header class="glow-hero">
+
+        <img src="fotos/editorial.webp"
+             class="hero-photo"
+             alt="Retrato editorial de belleza">
+
+        <div class="hero-content">
+
+            <div class="eyebrow">
+                04 / THE BEAUTY JOURNAL
+            </div>
+
+            <h1>
+
+                Glow<br>
+                <em>Reels.</em>
+
+            </h1>
+
+            <p>
+                Un espacio para inspirarte, descubrir nuevas
+                tendencias y explorar diferentes maneras
+                de expresar tu belleza.
+            </p>
+
+            <a href="#galeria"
+               class="btn-alba btn-light-alba mt-3">
+
+                Explore the glow ↓
+
+            </a>
+
+        </div>
+
+        <div class="hero-label">
+            ALBA / BEAUTY EDIT NO. 04
+        </div>
+
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main class="main-layout">
+
+        <!-- INTRODUCCIÓN -->
+
+        <section class="intro">
+
+            <div class="section-label">
+                THE BEAUTY JOURNAL
+            </div>
+
+            <h2 class="section-title">
+
+                Inspiration<br>
+                <em>looks good on you.</em>
+
+            </h2>
+
+            <div class="decorative-line"></div>
+
+            <p>
+                Descubre ideas de cabello, uñas y mirada perfecta.
+                Guarda tus estilos favoritos y encuentra inspiración
+                para tu próxima visita a Estética Alba.
+            </p>
+
+        </section>
+
+        <!-- ASIDE Y GALERÍA -->
+
+        <div class="row g-4" id="galeria">
+
+            <!-- COLUMNA LATERAL -->
+
+            <aside class="col-lg-3">
+
+                <div class="beauty-aside">
+
+                    <div class="eyebrow">
+                        THE GLOW CLUB
+                    </div>
+
+                    <h3>
+
+                        Get inspired.<br>
+                        <em>Be yourself.</em>
+
+                    </h3>
+
+                    <p>
+                        Cada cambio comienza con una idea.
+                        Explora nuestra colección de inspiración
+                        y descubre lo que más conecta contigo.
+                    </p>
+
+                    <div class="aside-line"></div>
+
+                    <p>
+                        <i class="bi bi-play-circle me-2"></i>
+                        Explora nuestros reels fotográficos.
+                    </p>
+
+                    <p>
+                        <i class="bi bi-heart me-2"></i>
+                        Guarda tus looks favoritos.
+                    </p>
+
+                    <p>
+                        <i class="bi bi-stars me-2"></i>
+                        Encuentra nuevas ideas.
+                    </p>
+
+                    <div class="aside-line"></div>
+
+                    <a href="reservaciones.html"
+                       class="btn-alba btn-light-alba w-100 text-center">
+
+                        Book your glow ↗
+
+                    </a>
+
+                </div>
+
+            </aside>
+
+            <!-- GALERÍA -->
+
+            <section class="col-lg-9">
+
+                <!-- FILTROS -->
+
+                <div class="filter-bar">
+
+                    <button class="filter-btn active"
+                            data-filter="todos"
+                            aria-pressed="true">
+
+                        Todos
+
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="cabello"
+                            aria-pressed="false">
+
+                        Cabello
+
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="unas"
+                            aria-pressed="false">
+
+                        Uñas
+
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="mirada"
+                            aria-pressed="false">
+
+                        Mirada perfecta
+
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="favoritos"
+                            aria-pressed="false">
+
+                        <i class="bi bi-heart me-1"></i>
+
+                        Mis favoritos
+
+                    </button>
+
+                </div>
+
+                <div class="favorites-counter">
+
+                    <i class="bi bi-bookmark-heart me-1"></i>
+
+                    <span id="contadorFavoritos">
+                        0
+                    </span>
+
+                    looks guardados
+
+                </div>
+
+                <!-- TARJETAS DE REELS -->
+
+                <div class="row g-3">
+
+                    <!-- REEL 1 -->
+
+                    <div class="col-md-6 col-xl-4 reel-item"
+                         data-category="cabello"
+                         data-id="cabello">
+
+                        <article class="reel-card">
+
+                            <div class="reel-visual">
+
+                                <img src="fotos/cabello.webp"
+                                     alt="Inspiración de transformación de cabello"
+                                     loading="lazy">
+
+                                <span class="reel-number">
+                                    REEL 01
+                                </span>
+
+                                <span class="reel-duration">
+                                    0:15
+                                </span>
+
+                                <button class="play-button abrir-reel"
+                                        data-reel="cabello"
+                                        aria-label="Reproducir transformación de cabello">
+
+                                    <i class="bi bi-play-fill"></i>
+
+                                </button>
+
+                                <div class="reel-caption">
+
+                                    <span>THE HAIR EDIT</span>
+
+                                    <h3>
+                                        Transformación de cabello.
+                                    </h3>
+
+                                </div>
+
+                            </div>
+
+                            <div class="reel-body">
+
+                                <p>
+                                    Ondas, brillo y movimiento.
+                                    Descubre nuevas ideas para
+                                    renovar tu cabello.
+                                </p>
+
+                                <div class="reel-actions">
+
+                                    <button class="action-btn favorito"
+                                            data-reel="cabello"
+                                            aria-label="Guardar cabello en favoritos"
+                                            aria-pressed="false">
+
+                                        <i class="bi bi-heart"></i>
+
+                                    </button>
+
+                                    <button class="action-btn compartir"
+                                            data-reel="cabello"
+                                            aria-label="Compartir inspiración de cabello">
+
+                                        <i class="bi bi-share"></i>
+
+                                    </button>
+
+                                    <a href="hairmatch.html"
+                                       class="action-btn"
+                                       aria-label="Ir a Hair Match">
+
+                                        <i class="bi bi-arrow-up-right"></i>
+
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <!-- REEL 2 -->
+
+                    <div class="col-md-6 col-xl-4 reel-item"
+                         data-category="unas"
+                         data-id="unas">
+
+                        <article class="reel-card">
+
+                            <div class="reel-visual">
+
+                                <img src="fotos/unas.webp"
+                                     alt="Inspiración de uñas en color vino"
+                                     loading="lazy">
+
+                                <span class="reel-number">
+                                    REEL 02
+                                </span>
+
+                                <span class="reel-duration">
+                                    0:15
+                                </span>
+
+                                <button class="play-button abrir-reel"
+                                        data-reel="unas"
+                                        aria-label="Reproducir uñas de ensueño">
+
+                                    <i class="bi bi-play-fill"></i>
+
+                                </button>
+
+                                <div class="reel-caption">
+
+                                    <span>THE NAIL EDIT</span>
+
+                                    <h3>
+                                        Uñas de ensueño.
+                                    </h3>
+
+                                </div>
+
+                            </div>
+
+                            <div class="reel-body">
+
+                                <p>
+                                    Diseños elegantes, colores
+                                    sofisticados y detalles
+                                    que expresan tu estilo.
+                                </p>
+
+                                <div class="reel-actions">
+
+                                    <button class="action-btn favorito"
+                                            data-reel="unas"
+                                            aria-label="Guardar uñas en favoritos"
+                                            aria-pressed="false">
+
+                                        <i class="bi bi-heart"></i>
+
+                                    </button>
+
+                                    <button class="action-btn compartir"
+                                            data-reel="unas"
+                                            aria-label="Compartir inspiración de uñas">
+
+                                        <i class="bi bi-share"></i>
+
+                                    </button>
+
+                                    <a href="reservaciones.html?servicio=Manicure"
+                                       class="action-btn"
+                                       aria-label="Solicitar manicure">
+
+                                        <i class="bi bi-arrow-up-right"></i>
+
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                    <!-- REEL 3 -->
+
+                    <div class="col-md-6 col-xl-4 reel-item"
+                         data-category="mirada"
+                         data-id="mirada">
+
+                        <article class="reel-card">
+
+                            <div class="reel-visual">
+
+                                <img src="fotos/mirada.webp"
+                                     alt="Inspiración de cejas y pestañas"
+                                     loading="lazy">
+
+                                <span class="reel-number">
+                                    REEL 03
+                                </span>
+
+                                <span class="reel-duration">
+                                    0:15
+                                </span>
+
+                                <button class="play-button abrir-reel"
+                                        data-reel="mirada"
+                                        aria-label="Reproducir mirada perfecta">
+
+                                    <i class="bi bi-play-fill"></i>
+
+                                </button>
+
+                                <div class="reel-caption">
+
+                                    <span>THE EYE EDIT</span>
+
+                                    <h3>
+                                        Mirada perfecta.
+                                    </h3>
+
+                                </div>
+
+                            </div>
+
+                            <div class="reel-body">
+
+                                <p>
+                                    Realza la expresión de tus
+                                    ojos con ideas de cejas,
+                                    pestañas y maquillaje.
+                                </p>
+
+                                <div class="reel-actions">
+
+                                    <button class="action-btn favorito"
+                                            data-reel="mirada"
+                                            aria-label="Guardar mirada en favoritos"
+                                            aria-pressed="false">
+
+                                        <i class="bi bi-heart"></i>
+
+                                    </button>
+
+                                    <button class="action-btn compartir"
+                                            data-reel="mirada"
+                                            aria-label="Compartir inspiración de mirada">
+
+                                        <i class="bi bi-share"></i>
+
+                                    </button>
+
+                                    <a href="reservaciones.html?servicio=Dise%C3%B1o%20de%20cejas"
+                                       class="action-btn"
+                                       aria-label="Solicitar diseño de cejas">
+
+                                        <i class="bi bi-arrow-up-right"></i>
+
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <!-- MENSAJE SIN FAVORITOS -->
+
+                <div class="empty-message d-none"
+                     id="sinFavoritos">
+
+                    <i class="bi bi-heart fs-1"></i>
+
+                    <h3 class="mt-3">
+                        Your favorites are waiting.
+                    </h3>
+
+                    <p class="small">
+                        Presiona el corazón de tus reels favoritos
+                        para guardarlos en esta colección.
+                    </p>
+
+                    <button class="btn-alba"
+                            id="explorarTodos">
+
+                        Explorar todos
+
+                    </button>
+
+                </div>
+
+                <p class="small text-secondary mt-4">
+
+                    <i class="bi bi-info-circle me-1"></i>
+
+                    Colección de reels fotográficos ilustrativos.
+                    Las secuencias muestran inspiración de belleza,
+                    no grabaciones de servicios reales.
+
+                </p>
+
+            </section>
+
+        </div>
+
+        <!-- SECCIÓN EDITORIAL -->
+
+        <section class="editorial-section">
+
+            <div class="row g-0">
+
+                <div class="col-lg-6">
+
+                    <img src="fotos/maquillaje.webp"
+                         class="editorial-image"
+                         alt="Inspiración editorial de maquillaje"
+                         loading="lazy">
+
+                </div>
+
+                <div class="col-lg-6">
+
+                    <div class="editorial-content">
+
+                        <div class="eyebrow">
+                            THE ALBA EDITORIAL
+                        </div>
+
+                        <h2>
+
+                            Make it<br>
+                            <em>your moment.</em>
+
+                        </h2>
+
+                        <p>
+                            Convierte la inspiración en una
+                            experiencia personal. Encuentra
+                            el servicio que más te guste
+                            y comienza a planear tu próximo look.
+                        </p>
+
+                        <a href="servicios.html"
+                           class="btn-alba btn-light-alba">
+
+                            Explorar servicios ↗
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FRASES MOTIVACIONALES -->
+
+        <section class="phrases-section">
+
+            <div class="section-label">
+                A LITTLE REMINDER
+            </div>
+
+            <h2 class="section-title">
+
+                More than<br>
+                <em>just beauty.</em>
+
+            </h2>
+
+            <div class="row g-3">
+
+                <div class="col-md-4">
+
+                    <article class="phrase-card">
+
+                        <i class="bi bi-stars"></i>
+
+                        <h3>
+                            Confianza en cada cambio.
+                        </h3>
+
+                        <span>01 / CONFIDENCE</span>
+
+                    </article>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <article class="phrase-card dark">
+
+                        <i class="bi bi-heart"></i>
+
+                        <h3>
+                            El autocuidado también es amor propio.
+                        </h3>
+
+                        <span>02 / SELF LOVE</span>
+
+                    </article>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <article class="phrase-card wine">
+
+                        <i class="bi bi-gem"></i>
+
+                        <h3>
+                            Descubre tu mejor versión.
+                        </h3>
+
+                        <span>03 / YOUR GLOW</span>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- MODAL DE REPRODUCCIÓN -->
+
+    <div class="modal fade"
+         id="reelModal"
+         tabindex="-1"
+         aria-labelledby="reelModalTitulo"
+         aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h2 class="modal-title"
+                        id="reelModalTitulo">
+
+                        ALBA / GLOW REELS
+
+                    </h2>
+
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal"
+                            aria-label="Cerrar">
+
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <!-- BARRA DE REPRODUCCIÓN -->
+
+                    <div class="player-progress">
+
+                        <div class="player-progress-bar"
+                             id="barraReel">
+
+                        </div>
+
+                    </div>
+
+                    <!-- IMAGEN Y TEXTO DEL REEL -->
+
+                    <div class="reel-player">
+
+                        <img id="imagenReel"
+                             alt="Inspiración de belleza">
+
+                        <div class="player-caption">
+
+                            <div class="eyebrow"
+                                 id="categoriaReel">
+
+                            </div>
+
+                            <h2 id="tituloReel"></h2>
+
+                            <p id="textoReel"></p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CONTROLES -->
+
+                    <div class="player-controls">
+
+                        <button id="anteriorReel"
+                                aria-label="Reel anterior">
+
+                            <i class="bi bi-skip-start-fill"></i>
+
+                        </button>
+
+                        <button id="reproducirReel"
+                                class="main-play"
+                                aria-label="Pausar reproducción">
+
+                            <i class="bi bi-pause-fill"></i>
+
+                        </button>
+
+                        <button id="siguienteReel"
+                                aria-label="Siguiente reel">
+
+                            <i class="bi bi-skip-end-fill"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="player-time">
+
+                        <span id="tiempoActual">
+                            0:00
+                        </span>
+
+                        / 0:15
+
+                    </div>
+
+                    <p class="text-center small px-3 pb-3">
+
+                        Reel fotográfico de inspiración ALBA
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- BANDA DECORATIVA -->
+
+    <div class="beauty-band">
+
+        GOOD HAIR ✦ GOOD MOOD ✦ GOOD GLOW
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-7">
+
+                    <div class="footer-brand">
+                        ALBA.
+                    </div>
+
+                    <small>
+                        © 2026 ESTÉTICA ALBA.
+                        Todos los derechos reservados.
+                    </small>
+
+                </div>
+
+                <div class="col-lg-5">
+
+                    <div class="social">
+
+                        <a href="#"
+                           data-pending
+                           aria-label="Instagram">
+
+                            <i class="bi bi-instagram"></i>
+
+                        </a>
+
+                        <a href="#"
+                           data-pending
+                           aria-label="TikTok">
+
+                            <i class="bi bi-tiktok"></i>
+
+                        </a>
+
+                        <a href="#"
+                           data-pending
+                           aria-label="Pinterest">
+
+                            <i class="bi bi-pinterest"></i>
+
+                        </a>
+
+                        <a href="reservaciones.html">
+
+                            <i class="bi bi-envelope"></i>
+                            Contacto
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="image-note">
+                Imágenes ilustrativas generadas con IA.
+                No representan instalaciones ni resultados reales.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- BOTÓN FLOTANTE -->
+
+    <a href="reservaciones.html"
+       class="float-wa"
+       aria-label="Preparar solicitud por WhatsApp">
+
+        <i class="bi bi-whatsapp"></i>
+
+    </a>
+
+    <!-- TOAST -->
+
+    <div class="toast-container position-fixed bottom-0 start-0 p-3">
+
+        <div class="toast"
+             id="aviso"
+             role="status"
+             aria-live="polite">
+
+            <div class="toast-header">
+
+                <strong class="me-auto">
+                    Estética ALBA
+                </strong>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="toast"
+                        aria-label="Cerrar">
+
+                </button>
+
+            </div>
+
+            <div class="toast-body" id="toastText"></div>
+
+        </div>
+
+    </div>
+
+    <!-- BOOTSTRAP -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- DATOS JSON -->
+
+    <script type="application/json" id="datosReels">
+
+        [
+            {
+                "id": "cabello",
+                "categoria": "THE HAIR EDIT",
+                "titulo": "Transformación de cabello.",
+                "escenas": [
+                    {
+                        "imagen": "fotos/cabello.webp",
+                        "texto": "Descubre nuevas posibilidades para tu cabello."
+                    },
+                    {
+                        "imagen": "fotos/editorial.webp",
+                        "texto": "Encuentra un estilo que refleje tu personalidad."
+                    },
+                    {
+                        "imagen": "fotos/cabello.webp",
+                        "texto": "Brillo, movimiento y confianza. Your hair, your rules."
+                    }
+                ]
+            },
+            {
+                "id": "unas",
+                "categoria": "THE NAIL EDIT",
+                "titulo": "Uñas de ensueño.",
+                "escenas": [
+                    {
+                        "imagen": "fotos/unas.webp",
+                        "texto": "Los pequeños detalles también cuentan."
+                    },
+                    {
+                        "imagen": "fotos/unas.webp",
+                        "texto": "Explora tonos sofisticados y acabados elegantes."
+                    },
+                    {
+                        "imagen": "fotos/unas.webp",
+                        "texto": "Elige un diseño que exprese tu esencia."
+                    }
+                ]
+            },
+            {
+                "id": "mirada",
+                "categoria": "THE EYE EDIT",
+                "titulo": "Mirada perfecta.",
+                "escenas": [
+                    {
+                        "imagen": "fotos/mirada.webp",
+                        "texto": "La belleza está en tu expresión natural."
+                    },
+                    {
+                        "imagen": "fotos/maquillaje.webp",
+                        "texto": "Descubre nuevas ideas para realzar tus facciones."
+                    },
+                    {
+                        "imagen": "fotos/mirada.webp",
+                        "texto": "Una mirada que refleje tu confianza."
+                    }
+                ]
+            }
+        ]
+
+    </script>
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        // Leer información de los reels
+
+        const reels = JSON.parse(
+            document.getElementById("datosReels").textContent
+        );
+
+        // NOTIFICACIONES
+
+        function aviso(mensaje) {
+
+            document.getElementById("toastText").textContent =
+                mensaje;
+
+            if (window.bootstrap) {
+
+                const toast = bootstrap.Toast.getOrCreateInstance(
+                    document.getElementById("aviso")
+                );
+
+                toast.show();
+
+            } else {
+
+                alert(mensaje);
+
+            }
+
+        }
+
+        // RECUPERAR FAVORITOS
+
+        let favoritos = [];
+
+        try {
+
+            const guardados = JSON.parse(
+                localStorage.getItem("albaFavoritos") || "[]"
+            );
+
+            if (Array.isArray(guardados)) {
+
+                favoritos = guardados.filter(function(id) {
+
+                    return reels.some(function(reel) {
+
+                        return reel.id === id;
+
+                    });
+
+                });
+
+                favoritos = [...new Set(favoritos)];
+
+            }
+
+        } catch (error) {
+
+            favoritos = [];
+
+        }
+
+        let filtroActual = "todos";
+
+        // FILTRAR GALERÍA
+
+        const filtros = document.querySelectorAll(".filter-btn");
+
+        const tarjetas = document.querySelectorAll(".reel-item");
+
+        function aplicarFiltro(categoria) {
+
+            filtroActual = categoria;
+
+            let visibles = 0;
+
+            filtros.forEach(function(boton) {
+
+                const activo =
+                    boton.dataset.filter === categoria;
+
+                boton.classList.toggle("active", activo);
+
+                boton.setAttribute(
+                    "aria-pressed",
+                    String(activo)
+                );
+
+            });
+
+            tarjetas.forEach(function(tarjeta) {
+
+                let mostrar = false;
+
+                if (categoria === "todos") {
+
+                    mostrar = true;
+
+                } else if (categoria === "favoritos") {
+
+                    mostrar = favoritos.includes(
+                        tarjeta.dataset.id
+                    );
+
+                } else {
+
+                    mostrar =
+                        tarjeta.dataset.category === categoria;
+
+                }
+
+                tarjeta.classList.toggle("d-none", !mostrar);
+
+                if (mostrar) {
+
+                    visibles++;
+
+                }
+
+            });
+
+            document.getElementById("sinFavoritos")
+                .classList.toggle(
+                    "d-none",
+                    categoria !== "favoritos" || visibles > 0
+                );
+
+        }
+
+        filtros.forEach(function(boton) {
+
+            boton.addEventListener("click", function() {
+
+                aplicarFiltro(boton.dataset.filter);
+
+            });
+
+        });
+
+        document.getElementById("explorarTodos")
+            .addEventListener("click", function() {
+
+                aplicarFiltro("todos");
+
+            });
+
+        // ACTUALIZAR FAVORITOS
+
+        function actualizarFavoritos() {
+
+            document.getElementById("contadorFavoritos")
+                .textContent = favoritos.length;
+
+            document.querySelectorAll(".favorito")
+                .forEach(function(boton) {
+
+                    const seleccionado = favoritos.includes(
+                        boton.dataset.reel
+                    );
+
+                    boton.classList.toggle(
+                        "selected",
+                        seleccionado
+                    );
+
+                    boton.setAttribute(
+                        "aria-pressed",
+                        String(seleccionado)
+                    );
+
+                    boton.innerHTML = seleccionado
+
+                        ? '<i class="bi bi-heart-fill"></i>'
+
+                        : '<i class="bi bi-heart"></i>';
+
+                });
+
+            aplicarFiltro(filtroActual);
+
+        }
+
+        // GUARDAR O ELIMINAR FAVORITOS
+
+        document.querySelectorAll(".favorito")
+            .forEach(function(boton) {
+
+                boton.addEventListener("click", function() {
+
+                    const id = boton.dataset.reel;
+
+                    let mensaje = "";
+
+                    if (favoritos.includes(id)) {
+
+                        favoritos = favoritos.filter(
+                            function(favorito) {
+
+                                return favorito !== id;
+
+                            }
+                        );
+
+                        mensaje = "Look eliminado de tus favoritos.";
+
+                    } else {
+
+                        favoritos.push(id);
+
+                        mensaje = "¡Look agregado a tus favoritos!";
+
+                    }
+
+                    try {
+
+                        localStorage.setItem(
+                            "albaFavoritos",
+                            JSON.stringify(favoritos)
+                        );
+
+                    } catch (error) {
+
+                        mensaje += " Disponible durante esta sesión.";
+
+                    }
+
+                    actualizarFavoritos();
+
+                    aviso(mensaje);
+
+                });
+
+            });
+
+        // REPRODUCTOR DE REELS
+
+        let reelActual = 0;
+
+        let tiempo = 0;
+
+        let reproduciendo = false;
+
+        let temporizador = null;
+
+        let escenaActual = -1;
+
+        const duracion = 15;
+
+        const imagenReel = document.getElementById("imagenReel");
+
+        const botonReproducir = document.getElementById(
+            "reproducirReel"
+        );
+
+        // ACTUALIZAR ESCENAS Y TIEMPO
+
+        function actualizarReel() {
+
+            const reel = reels[reelActual];
+
+            const indiceEscena = Math.min(
+                Math.floor(tiempo / 5),
+                reel.escenas.length - 1
+            );
+
+            const escena = reel.escenas[indiceEscena];
+
+            document.getElementById("categoriaReel")
+                .textContent = reel.categoria;
+
+            document.getElementById("tituloReel")
+                .textContent = reel.titulo;
+
+            if (escenaActual !== indiceEscena) {
+
+                escenaActual = indiceEscena;
+
+                imagenReel.style.visibility = "visible";
+
+                imagenReel.src = escena.imagen;
+
+                imagenReel.alt = reel.titulo;
+
+                document.getElementById("textoReel")
+                    .textContent = escena.texto;
+
+            }
+
+            document.getElementById("barraReel")
+                .style.width = (tiempo / duracion * 100) + "%";
+
+            document.getElementById("tiempoActual")
+                .textContent =
+                    "0:" + String(Math.floor(tiempo))
+                    .padStart(2, "0");
+
+        }
+
+        // PAUSAR REPRODUCCIÓN
+
+        function pausarReel() {
+
+            reproduciendo = false;
+
+            clearInterval(temporizador);
+
+            temporizador = null;
+
+            botonReproducir.innerHTML =
+                '<i class="bi bi-play-fill"></i>';
+
+            botonReproducir.setAttribute(
+                "aria-label",
+                "Reproducir reel"
+            );
+
+        }
+
+        // INICIAR REPRODUCCIÓN
+
+        function iniciarReel() {
+
+            clearInterval(temporizador);
+
+            if (tiempo >= duracion) {
+
+                tiempo = 0;
+
+                escenaActual = -1;
+
+                actualizarReel();
+
+            }
+
+            reproduciendo = true;
+
+            botonReproducir.innerHTML =
+                '<i class="bi bi-pause-fill"></i>';
+
+            botonReproducir.setAttribute(
+                "aria-label",
+                "Pausar reel"
+            );
+
+            let inicio = performance.now() - tiempo * 1000;
+
+            temporizador = setInterval(function() {
+
+                tiempo = Math.min(
+                    (performance.now() - inicio) / 1000,
+                    duracion
+                );
+
+                actualizarReel();
+
+                if (tiempo >= duracion) {
+
+                    pausarReel();
+
+                }
+
+            }, 100);
+
+        }
+
+        // CARGAR UN REEL
+
+        function cargarReel(indice) {
+
+            pausarReel();
+
+            reelActual =
+                (indice + reels.length) % reels.length;
+
+            tiempo = 0;
+
+            escenaActual = -1;
+
+            actualizarReel();
+
+        }
+
+        // ABRIR MODAL
+
+        function abrirReel(id) {
+
+            if (!window.bootstrap) {
+
+                aviso("No se pudo cargar Bootstrap.");
+
+                return;
+
+            }
+
+            const indice = reels.findIndex(function(reel) {
+
+                return reel.id === id;
+
+            });
+
+            if (indice === -1) {
+
+                return;
+
+            }
+
+            cargarReel(indice);
+
+            const modal = bootstrap.Modal.getOrCreateInstance(
+                document.getElementById("reelModal")
+            );
+
+            modal.show();
+
+            if (!window.matchMedia(
+                "(prefers-reduced-motion: reduce)"
+            ).matches) {
+
+                iniciarReel();
+
+            }
+
+        }
+
+        document.querySelectorAll(".abrir-reel")
+            .forEach(function(boton) {
+
+                boton.addEventListener("click", function() {
+
+                    abrirReel(boton.dataset.reel);
+
+                });
+
+            });
+
+        // BOTÓN REPRODUCIR Y PAUSAR
+
+        botonReproducir.addEventListener("click", function() {
+
+            if (reproduciendo) {
+
+                pausarReel();
+
+            } else {
+
+                iniciarReel();
+
+            }
+
+        });
+
+        // REEL ANTERIOR
+
+        document.getElementById("anteriorReel")
+            .addEventListener("click", function() {
+
+                const estabaReproduciendo = reproduciendo;
+
+                cargarReel(reelActual - 1);
+
+                if (estabaReproduciendo) {
+
+                    iniciarReel();
+
+                }
+
+            });
+
+        // SIGUIENTE REEL
+
+        document.getElementById("siguienteReel")
+            .addEventListener("click", function() {
+
+                const estabaReproduciendo = reproduciendo;
+
+                cargarReel(reelActual + 1);
+
+                if (estabaReproduciendo) {
+
+                    iniciarReel();
+
+                }
+
+            });
+
+        // DETENER REPRODUCCIÓN AL CERRAR
+
+        document.getElementById("reelModal")
+            .addEventListener("hide.bs.modal", function() {
+
+                pausarReel();
+
+            });
+
+        // COMPARTIR REELS
+
+        document.querySelectorAll(".compartir")
+            .forEach(function(boton) {
+
+                boton.addEventListener("click", async function() {
+
+                    const reel = reels.find(function(elemento) {
+
+                        return elemento.id === boton.dataset.reel;
+
+                    });
+
+                    const enlace = new URL(window.location.href);
+
+                    enlace.searchParams.set("reel", reel.id);
+
+                    enlace.hash = "galeria";
+
+                    const texto =
+                        "Estética ALBA | " + reel.titulo;
+
+                    const esLocal =
+                        enlace.hostname === "localhost" ||
+                        enlace.hostname === "127.0.0.1" ||
+                        enlace.protocol === "file:";
+
+                    try {
+
+                        if (esLocal) {
+
+                            if (navigator.clipboard) {
+
+                                await navigator.clipboard.writeText(
+                                    texto
+                                );
+
+                                aviso(
+                                    "Título copiado. El sitio aún no está publicado."
+                                );
+
+                            } else {
+
+                                window.prompt(
+                                    "Copia esta inspiración:",
+                                    texto
+                                );
+
+                            }
+
+                        } else if (navigator.share) {
+
+                            await navigator.share({
+
+                                title: "Glow Reels | ALBA",
+
+                                text: texto,
+
+                                url: enlace.href
+
+                            });
+
+                        } else if (navigator.clipboard) {
+
+                            await navigator.clipboard.writeText(
+                                enlace.href
+                            );
+
+                            aviso("Enlace copiado.");
+
+                        } else {
+
+                            window.prompt(
+                                "Copia este enlace:",
+                                enlace.href
+                            );
+
+                        }
+
+                    } catch (error) {
+
+                        if (error.name !== "AbortError") {
+
+                            aviso("No fue posible compartir el reel.");
+
+                        }
+
+                    }
+
+                });
+
+            });
+
+        // REDES SOCIALES PENDIENTES
+
+        document.querySelectorAll("[data-pending]")
+            .forEach(function(red) {
+
+                red.addEventListener("click", function(evento) {
+
+                    evento.preventDefault();
+
+                    aviso("Información oficial por confirmar.");
+
+                });
+
+            });
+
+        // CONTROLAR ERRORES DE IMÁGENES
+
+        document.querySelectorAll(
+            'img[src^="fotos/"], #imagenReel'
+        ).forEach(function(imagen) {
+
+            function imagenNoDisponible() {
+
+                imagen.style.visibility = "hidden";
+
+                imagen.parentElement.classList.add("fallback");
+
+            }
+
+            imagen.addEventListener(
+                "error",
+                imagenNoDisponible
+            );
+
+            if (
+                imagen.getAttribute("src") &&
+                imagen.complete &&
+                imagen.naturalWidth === 0
+            ) {
+
+                imagenNoDisponible();
+
+            }
+
+        });
+
+        // MOSTRAR FAVORITOS GUARDADOS
+
+        actualizarFavoritos();
+
+        // ABRIR REEL DESDE UN ENLACE COMPARTIDO
+
+        const parametros = new URLSearchParams(
+            window.location.search
+        );
+
+        const reelCompartido = parametros.get("reel");
+
+        if (reelCompartido) {
+
+            abrirReel(reelCompartido);
+
+        }
+
+    </script>
+
+</body>
+
+</html>
