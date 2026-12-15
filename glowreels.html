@@ -1,0 +1,2550 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Descubre procedimientos, tendencias e inspiración de belleza en Glow Reels de Estética ALBA.">
+
+    <title>Glow Reels | Estética ALBA</title>
+
+    <!-- BOOTSTRAP -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- ICONOS -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- TIPOGRAFÍAS -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* PALETA ALBA NOIR */
+
+        :root {
+            --vino: #641F27;
+            --negro: #191313;
+            --rosa: #D5A39A;
+            --beige: #E7DFD1;
+            --crema: #F6F2E7;
+            --dorado: #B49A72;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: var(--crema);
+            color: var(--negro);
+            font-family: 'DM Sans', Arial, sans-serif;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Bodoni Moda', Georgia, serif;
+            font-weight: 500;
+            letter-spacing: -2px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        /* BARRA SUPERIOR */
+
+        .top-bar {
+            background: var(--negro);
+            color: var(--crema);
+            padding: 11px 15px;
+            text-align: center;
+            font-size: 10px;
+            letter-spacing: 4px;
+        }
+
+        /* MENÚ DE NAVEGACIÓN */
+
+        .navbar {
+            background: var(--crema);
+            border-bottom: 1px solid #D5C8B7;
+            padding: 10px 0;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--vino);
+        }
+
+        .brand img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+            mix-blend-mode: multiply;
+        }
+
+        .brand span {
+            font-family: 'Bodoni Moda', Georgia, serif;
+            font-size: 19px;
+            line-height: 1;
+            letter-spacing: 3px;
+        }
+
+        .nav-link {
+            color: var(--negro);
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 12px !important;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--vino) !important;
+        }
+
+        .nav-link.active {
+            border-bottom: 1px solid var(--vino);
+        }
+
+        .nav-book {
+            background: var(--vino);
+            color: var(--crema) !important;
+            padding: 13px 22px !important;
+        }
+
+        .nav-book:hover {
+            background: var(--negro);
+        }
+
+        /* ENCABEZADO */
+
+        .glow-hero {
+            position: relative;
+            min-height: 650px;
+            background: var(--vino);
+            overflow: hidden;
+            isolation: isolate;
+        }
+
+        .hero-photo {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 35%;
+            z-index: -2;
+        }
+
+        .glow-hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                90deg,
+                #191313F0,
+                #641F2770,
+                #19131315
+            );
+            z-index: -1;
+        }
+
+        .hero-content {
+            padding: 90px 10%;
+            min-height: 650px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            color: var(--crema);
+        }
+
+        .eyebrow {
+            font-size: 11px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(75px, 12vw, 170px);
+            line-height: 0.85;
+            letter-spacing: -6px;
+            margin: 30px 0;
+            animation: aparecer 1s ease;
+        }
+
+        .hero-content h1 em {
+            color: #EAD2C4;
+        }
+
+        .hero-content p {
+            font-size: 15px;
+            line-height: 1.9;
+            max-width: 430px;
+            color: var(--beige);
+        }
+
+        .hero-label {
+            position: absolute;
+            bottom: 30px;
+            right: 5%;
+            color: white;
+            font-size: 10px;
+            letter-spacing: 3px;
+        }
+
+        /* BOTONES */
+
+        .btn-alba {
+            display: inline-block;
+            background: var(--vino);
+            color: var(--crema);
+            border: 1px solid var(--vino);
+            padding: 15px 25px;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        .btn-alba:hover {
+            background: var(--negro);
+            color: white;
+            border-color: var(--negro);
+            transform: translateY(-3px);
+        }
+
+        .btn-light-alba {
+            background: var(--crema);
+            color: var(--vino);
+            border-color: var(--crema);
+        }
+
+        /* CONTENIDO PRINCIPAL */
+
+        .main-layout {
+            max-width: 1500px;
+            margin: auto;
+            padding: 75px 6%;
+        }
+
+        #galeria {
+            scroll-margin-top: 110px;
+        }
+
+        .section-label {
+            color: var(--vino);
+            font-size: 11px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            color: var(--vino);
+            font-size: clamp(45px, 6vw, 85px);
+            line-height: 1;
+            margin-bottom: 25px;
+        }
+
+        .intro {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 65px;
+        }
+
+        .intro p {
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+        .decorative-line {
+            width: 65px;
+            height: 1px;
+            background: var(--dorado);
+            margin: 25px auto;
+        }
+
+        /* COLUMNA LATERAL */
+
+        .beauty-aside {
+            background: var(--negro);
+            color: var(--crema);
+            padding: 35px 25px;
+        }
+
+        .beauty-aside .eyebrow {
+            color: var(--rosa);
+        }
+
+        .beauty-aside h3 {
+            font-size: 42px;
+            line-height: 1;
+            margin: 25px 0;
+        }
+
+        .beauty-aside p {
+            color: var(--beige);
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        .aside-line {
+            height: 1px;
+            background: #FFFFFF30;
+            margin: 25px 0;
+        }
+
+        /* FILTROS */
+
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 30px;
+        }
+
+        .filter-btn {
+            background: transparent;
+            color: var(--vino);
+            border: 1px solid #641F2750;
+            padding: 11px 18px;
+            font-size: 11px;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--vino);
+            color: white;
+            border-color: var(--vino);
+        }
+
+        .favorites-counter {
+            font-size: 12px;
+            color: var(--vino);
+            margin-bottom: 20px;
+        }
+
+        /* TARJETAS DE REELS */
+
+        .reel-card {
+            background: var(--negro);
+            color: var(--crema);
+            height: 100%;
+            overflow: hidden;
+            transition: 0.4s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .reel-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 15px 35px #19131330;
+        }
+
+        .reel-visual {
+            position: relative;
+            aspect-ratio: 9 / 13;
+            overflow: hidden;
+            background: var(--vino);
+        }
+
+        .reel-visual img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 1s ease;
+        }
+
+        .reel-card:hover .reel-visual img {
+            transform: scale(1.05);
+        }
+
+        .reel-visual::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                0deg,
+                #191313E0,
+                transparent 65%
+            );
+            pointer-events: none;
+        }
+
+        .reel-number {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            z-index: 2;
+            background: var(--crema);
+            color: var(--vino);
+            font-size: 10px;
+            letter-spacing: 2px;
+            padding: 9px 12px;
+        }
+
+        .reel-duration {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: #19131390;
+            color: white;
+            font-size: 11px;
+            padding: 8px 10px;
+            z-index: 2;
+        }
+
+        .play-button {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            background: #F6F2E730;
+            border: 1px solid #FFFFFFAA;
+            color: white;
+            display: grid;
+            place-items: center;
+            font-size: 32px;
+            backdrop-filter: blur(8px);
+            z-index: 3;
+            transition: 0.3s;
+        }
+
+        .play-button:hover {
+            background: var(--crema);
+            color: var(--vino);
+        }
+
+        .reel-caption {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            right: 20px;
+            z-index: 2;
+        }
+
+        .reel-caption span {
+            font-size: 9px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--beige);
+        }
+
+        .reel-caption h3 {
+            font-size: 34px;
+            line-height: 1;
+            margin-top: 12px;
+        }
+
+        .reel-body {
+            padding: 22px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .reel-body p {
+            font-size: 12px;
+            line-height: 1.8;
+            color: var(--beige);
+            flex: 1;
+        }
+
+        .reel-actions {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #FFFFFF25;
+            padding-top: 15px;
+        }
+
+        .action-btn {
+            background: transparent;
+            color: var(--crema);
+            border: none;
+            padding: 6px;
+            font-size: 20px;
+            transition: 0.3s;
+        }
+
+        .action-btn:hover,
+        .action-btn.selected {
+            color: var(--rosa);
+        }
+
+        .empty-message {
+            padding: 50px 20px;
+            text-align: center;
+            border: 1px solid #D5C8B7;
+            color: var(--vino);
+        }
+
+        /* REPRODUCTOR DE VIDEOS */
+
+        .modal-content {
+            background: var(--negro);
+            color: var(--crema);
+            border: 1px solid #FFFFFF25;
+            border-radius: 0;
+        }
+
+        .modal-header {
+            background: var(--vino);
+            border: none;
+            padding: 18px 22px;
+        }
+
+        .modal-title {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 12px;
+            letter-spacing: 3px;
+        }
+
+        .modal-header .btn-close {
+            filter: invert(1);
+        }
+
+        .modal-body {
+            padding: 0;
+        }
+
+        .video-container {
+            width: 100%;
+            background: #100D0D;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #videoAlba {
+            display: block;
+            width: 100%;
+            height: min(60vh, 600px);
+            object-fit: contain;
+            background: #100D0D;
+        }
+
+        .video-information {
+            padding: 20px 25px 10px;
+            text-align: center;
+        }
+
+        .video-information .eyebrow {
+            color: var(--rosa);
+            font-size: 9px;
+        }
+
+        .video-information h2 {
+            font-size: 35px;
+            margin-top: 12px;
+        }
+
+        .video-information p {
+            font-size: 12px;
+            color: var(--beige);
+            line-height: 1.7;
+        }
+
+        .player-controls {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px 15px 20px;
+        }
+
+        .player-controls button {
+            width: 42px;
+            height: 42px;
+            border: 1px solid #FFFFFF50;
+            background: transparent;
+            color: white;
+            border-radius: 50%;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .player-controls button:hover {
+            background: var(--vino);
+        }
+
+        .player-controls .main-play {
+            width: 55px;
+            height: 55px;
+            background: var(--crema);
+            color: var(--vino);
+            font-size: 24px;
+        }
+
+        .player-controls .main-play:hover {
+            color: white;
+        }
+
+        .player-progress {
+            height: 4px;
+            background: #FFFFFF30;
+        }
+
+        .player-progress-bar {
+            height: 100%;
+            width: 0;
+            background: var(--rosa);
+        }
+
+        .player-time {
+            text-align: center;
+            font-size: 11px;
+            color: var(--beige);
+            padding-bottom: 15px;
+        }
+
+        .video-error {
+            padding: 20px;
+            background: var(--vino);
+            color: white;
+            font-size: 12px;
+            text-align: center;
+        }
+
+        .video-creditos {
+            font-size: 10px;
+            text-align: center;
+            color: var(--beige);
+            padding: 0 20px 20px;
+        }
+
+        /* SECCIÓN EDITORIAL */
+
+        .editorial-section {
+            background: var(--vino);
+            color: var(--crema);
+            margin-top: 85px;
+            overflow: hidden;
+        }
+
+        .editorial-image {
+            width: 100%;
+            height: 100%;
+            min-height: 450px;
+            object-fit: cover;
+        }
+
+        .editorial-content {
+            padding: 60px 10%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            height: 100%;
+        }
+
+        .editorial-content .eyebrow {
+            color: var(--rosa);
+        }
+
+        .editorial-content h2 {
+            font-size: clamp(45px, 6vw, 85px);
+            line-height: 1;
+            margin: 25px 0;
+        }
+
+        .editorial-content p {
+            font-size: 14px;
+            line-height: 1.9;
+            color: var(--beige);
+            margin-bottom: 25px;
+        }
+
+        /* FRASES */
+
+        .phrases-section {
+            margin-top: 75px;
+        }
+
+        .phrase-card {
+            background: var(--beige);
+            color: var(--vino);
+            padding: 40px 25px;
+            min-height: 240px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .phrase-card.dark {
+            background: var(--negro);
+            color: var(--crema);
+        }
+
+        .phrase-card.wine {
+            background: var(--vino);
+            color: var(--crema);
+        }
+
+        .phrase-card i {
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        .phrase-card h3 {
+            font-size: 37px;
+            line-height: 1.1;
+        }
+
+        .phrase-card span {
+            font-size: 10px;
+            letter-spacing: 3px;
+            margin-top: 15px;
+        }
+
+        /* FOOTER */
+
+        .beauty-band {
+            background: var(--negro);
+            color: var(--crema);
+            text-align: center;
+            padding: 24px 15px;
+            font-size: 11px;
+            letter-spacing: 4px;
+        }
+
+        footer {
+            background: var(--negro);
+            color: var(--crema);
+            padding: 50px 0 25px;
+        }
+
+        .footer-brand {
+            font-family: 'Bodoni Moda', Georgia, serif;
+            font-size: 50px;
+            letter-spacing: 8px;
+        }
+
+        footer small {
+            font-size: 11px;
+            color: var(--beige);
+        }
+
+        footer a {
+            color: var(--crema);
+            transition: 0.3s;
+        }
+
+        footer a:hover {
+            color: var(--rosa);
+        }
+
+        .social {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .social i {
+            font-size: 21px;
+        }
+
+        .image-note {
+            border-top: 1px solid #FFFFFF25;
+            margin-top: 30px;
+            padding-top: 20px;
+            text-align: center;
+            font-size: 10px;
+            color: var(--beige);
+        }
+
+        /* BOTÓN FLOTANTE */
+
+        .float-wa {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 55px;
+            height: 55px;
+            background: var(--vino);
+            color: white;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            font-size: 25px;
+            z-index: 100;
+            box-shadow: 0 5px 25px #00000030;
+            transition: 0.3s;
+        }
+
+        .float-wa:hover {
+            background: var(--negro);
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        .fallback {
+            background: linear-gradient(
+                135deg,
+                var(--vino),
+                var(--negro)
+            );
+        }
+
+        @keyframes aparecer {
+
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+        }
+
+        :focus-visible {
+            outline: 3px solid var(--dorado);
+            outline-offset: 4px;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 991px) {
+
+            .navbar-nav {
+                padding: 15px 0;
+            }
+
+            .hero-content {
+                padding: 65px 8%;
+            }
+
+            .beauty-aside {
+                margin-bottom: 20px;
+            }
+
+        }
+
+        @media (max-width: 767px) {
+
+            .top-bar {
+                font-size: 8px;
+                letter-spacing: 2px;
+            }
+
+            .brand img {
+                width: 50px;
+                height: 50px;
+            }
+
+            .glow-hero,
+            .hero-content {
+                min-height: 540px;
+            }
+
+            .hero-content h1 {
+                font-size: clamp(65px, 15vw, 100px);
+                letter-spacing: -3px;
+            }
+
+            .hero-content p {
+                font-size: 13px;
+            }
+
+            .main-layout {
+                padding: 50px 5%;
+            }
+
+            .editorial-content {
+                padding: 45px 8%;
+            }
+
+            .editorial-image {
+                min-height: 300px;
+                max-height: 400px;
+            }
+
+            .beauty-band {
+                font-size: 9px;
+                letter-spacing: 2px;
+            }
+
+            .social {
+                margin-top: 20px;
+            }
+
+            #videoAlba {
+                height: 52vh;
+            }
+
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation: none !important;
+                transition: none !important;
+                scroll-behavior: auto !important;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- BARRA SUPERIOR -->
+
+    <div class="top-bar">
+        THE BEAUTY EDIT ✦ BEAUTY ON YOUR TERMS
+    </div>
+
+    <!-- MENÚ -->
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+
+        <div class="container">
+
+            <a class="brand" href="index.html">
+
+                <img src="logo-alba.webp"
+                     alt="Logotipo de Estética ALBA">
+
+                <span>ESTÉTICA<br>ALBA</span>
+
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menu"
+                    aria-label="Abrir menú"
+                    aria-controls="menu"
+                    aria-expanded="false">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <div class="navbar-nav ms-auto gap-lg-3">
+
+                    <a class="nav-link" href="index.html">
+                        Home
+                    </a>
+
+                    <a class="nav-link" href="servicios.html">
+                        Nuestros servicios
+                    </a>
+
+                    <a class="nav-link" href="hairmatch.html">
+                        Hair Match
+                    </a>
+
+                    <a class="nav-link active"
+                       href="glowreels.html"
+                       aria-current="page">
+
+                        Glow Reels
+
+                    </a>
+
+                    <a class="nav-link nav-book"
+                       href="reservaciones.html">
+
+                        Book your glow ↗
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- ENCABEZADO -->
+
+    <header class="glow-hero">
+
+        <img src="fotos/editorial.webp"
+             class="hero-photo"
+             alt="Retrato editorial de belleza">
+
+        <div class="hero-content">
+
+            <div class="eyebrow">
+                04 / THE BEAUTY JOURNAL
+            </div>
+
+            <h1>
+
+                Glow<br>
+                <em>Reels.</em>
+
+            </h1>
+
+            <p>
+                Un espacio para inspirarte, descubrir nuevas
+                tendencias y conocer diferentes procedimientos
+                de belleza. Cada transformación cuenta una historia.
+            </p>
+
+            <a href="#galeria"
+               class="btn-alba btn-light-alba mt-3">
+
+                Explore the glow ↓
+
+            </a>
+
+        </div>
+
+        <div class="hero-label">
+            ALBA / BEAUTY EDIT NO. 04
+        </div>
+
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main class="main-layout">
+
+        <section class="intro">
+
+            <div class="section-label">
+                THE BEAUTY JOURNAL
+            </div>
+
+            <h2 class="section-title">
+
+                Inspiration<br>
+                <em>looks good on you.</em>
+
+            </h2>
+
+            <div class="decorative-line"></div>
+
+            <p>
+                Descubre transformaciones de cabello,
+                procesos de uñas y tratamientos para realzar
+                tu mirada. Guarda tus estilos favoritos
+                e inspírate para tu próxima visita.
+            </p>
+
+        </section>
+
+        <div class="row g-4" id="galeria">
+
+            <!-- ASIDE -->
+
+            <aside class="col-lg-3">
+
+                <div class="beauty-aside">
+
+                    <div class="eyebrow">
+                        THE GLOW CLUB
+                    </div>
+
+                    <h3>
+
+                        Get inspired.<br>
+                        <em>Be yourself.</em>
+
+                    </h3>
+
+                    <p>
+                        Cada cambio comienza con una idea.
+                        Explora nuestra colección de videos
+                        y descubre lo que más conecta contigo.
+                    </p>
+
+                    <div class="aside-line"></div>
+
+                    <p>
+                        <i class="bi bi-play-circle me-2"></i>
+                        Descubre procedimientos de belleza.
+                    </p>
+
+                    <p>
+                        <i class="bi bi-heart me-2"></i>
+                        Guarda tus looks favoritos.
+                    </p>
+
+                    <p>
+                        <i class="bi bi-stars me-2"></i>
+                        Encuentra nuevas ideas.
+                    </p>
+
+                    <div class="aside-line"></div>
+
+                    <a href="reservaciones.html"
+                       class="btn-alba btn-light-alba w-100 text-center">
+
+                        Book your glow ↗
+
+                    </a>
+
+                </div>
+
+            </aside>
+
+            <!-- GALERÍA DE VIDEOS -->
+
+            <section class="col-lg-9">
+
+                <!-- FILTROS -->
+
+                <div class="filter-bar">
+
+                    <button class="filter-btn active"
+                            data-filter="todos"
+                            aria-pressed="true">
+
+                        Todos
+
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="cabello"
+                            aria-pressed="false">
+
+                        Cabello
+
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="unas"
+                            aria-pressed="false">
+
+                        Uñas
+
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="mirada"
+                            aria-pressed="false">
+
+                        Mirada perfecta
+
+                    </button>
+
+                    <button class="filter-btn"
+                            data-filter="favoritos"
+                            aria-pressed="false">
+
+                        <i class="bi bi-heart me-1"></i>
+
+                        Mis favoritos
+
+                    </button>
+
+                </div>
+
+                <div class="favorites-counter">
+
+                    <i class="bi bi-bookmark-heart me-1"></i>
+
+                    <span id="contadorFavoritos">0</span>
+
+                    looks guardados
+
+                </div>
+
+                <!-- TARJETAS GENERADAS CON JAVASCRIPT -->
+
+                <div class="row g-3" id="contenedorReels"></div>
+
+                <!-- MENSAJE SIN FAVORITOS -->
+
+                <div class="empty-message d-none"
+                     id="sinFavoritos">
+
+                    <i class="bi bi-heart fs-1"></i>
+
+                    <h3 class="mt-3">
+                        Your favorites are waiting.
+                    </h3>
+
+                    <p class="small">
+                        Presiona el corazón de tus reels favoritos
+                        para guardarlos en esta colección.
+                    </p>
+
+                    <button class="btn-alba"
+                            id="explorarTodos">
+
+                        Explorar todos
+
+                    </button>
+
+                </div>
+
+                <p class="small text-secondary mt-4">
+
+                    <i class="bi bi-info-circle me-1"></i>
+
+                    Videos de inspiración sobre procedimientos
+                    de belleza. El contenido pertenece a sus
+                    respectivos creadores y no representa
+                    trabajos realizados por Estética ALBA.
+
+                </p>
+
+            </section>
+
+        </div>
+
+        <!-- SECCIÓN EDITORIAL -->
+
+        <section class="editorial-section">
+
+            <div class="row g-0">
+
+                <div class="col-lg-6">
+
+                    <img src="fotos/maquillaje.webp"
+                         class="editorial-image"
+                         alt="Inspiración editorial de maquillaje"
+                         loading="lazy">
+
+                </div>
+
+                <div class="col-lg-6">
+
+                    <div class="editorial-content">
+
+                        <div class="eyebrow">
+                            THE ALBA EDITORIAL
+                        </div>
+
+                        <h2>
+
+                            Make it<br>
+                            <em>your moment.</em>
+
+                        </h2>
+
+                        <p>
+                            Convierte la inspiración en una
+                            experiencia personal. Encuentra
+                            el servicio que más te guste
+                            y comienza a planear tu próximo look.
+                        </p>
+
+                        <a href="servicios.html"
+                           class="btn-alba btn-light-alba">
+
+                            Explorar servicios ↗
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FRASES -->
+
+        <section class="phrases-section">
+
+            <div class="section-label">
+                A LITTLE REMINDER
+            </div>
+
+            <h2 class="section-title">
+
+                More than<br>
+                <em>just beauty.</em>
+
+            </h2>
+
+            <div class="row g-3">
+
+                <div class="col-md-4">
+
+                    <article class="phrase-card">
+
+                        <i class="bi bi-stars"></i>
+
+                        <h3>
+                            Confianza en cada cambio.
+                        </h3>
+
+                        <span>01 / CONFIDENCE</span>
+
+                    </article>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <article class="phrase-card dark">
+
+                        <i class="bi bi-heart"></i>
+
+                        <h3>
+                            El autocuidado también es amor propio.
+                        </h3>
+
+                        <span>02 / SELF LOVE</span>
+
+                    </article>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <article class="phrase-card wine">
+
+                        <i class="bi bi-gem"></i>
+
+                        <h3>
+                            Descubre tu mejor versión.
+                        </h3>
+
+                        <span>03 / YOUR GLOW</span>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- MODAL CON REPRODUCTOR REAL DE VIDEO -->
+
+    <div class="modal fade"
+         id="reelModal"
+         tabindex="-1"
+         aria-labelledby="reelModalTitulo"
+         aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h2 class="modal-title"
+                        id="reelModalTitulo">
+
+                        ALBA / BEAUTY IN MOTION
+
+                    </h2>
+
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal"
+                            aria-label="Cerrar">
+
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <!-- BARRA DE PROGRESO -->
+
+                    <div class="player-progress">
+
+                        <div class="player-progress-bar"
+                             id="barraVideo">
+
+                        </div>
+
+                    </div>
+
+                    <!-- VIDEO MP4 REAL -->
+
+                    <div class="video-container">
+
+                        <video id="videoAlba"
+                               controls
+                               playsinline
+                               preload="metadata">
+
+                            Tu navegador no permite
+                            reproducir este video.
+
+                        </video>
+
+                    </div>
+
+                    <!-- MENSAJE DE ERROR -->
+
+                    <div class="video-error d-none"
+                         id="errorVideo"
+                         role="alert">
+
+                    </div>
+
+                    <!-- INFORMACIÓN DEL VIDEO -->
+
+                    <div class="video-information">
+
+                        <div class="eyebrow"
+                             id="categoriaVideo">
+
+                        </div>
+
+                        <h2 id="tituloVideo"></h2>
+
+                        <p id="descripcionVideo"></p>
+
+                    </div>
+
+                    <!-- CONTROLES PERSONALIZADOS -->
+
+                    <div class="player-controls">
+
+                        <button id="anteriorVideo"
+                                aria-label="Video anterior">
+
+                            <i class="bi bi-skip-start-fill"></i>
+
+                        </button>
+
+                        <button id="playVideo"
+                                class="main-play"
+                                aria-label="Reproducir video">
+
+                            <i class="bi bi-play-fill"></i>
+
+                        </button>
+
+                        <button id="siguienteVideo"
+                                aria-label="Siguiente video">
+
+                            <i class="bi bi-skip-end-fill"></i>
+
+                        </button>
+
+                        <button id="silenciarVideo"
+                                aria-label="Silenciar video">
+
+                            <i class="bi bi-volume-up-fill"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="player-time">
+
+                        <span id="tiempoActual">0:00</span>
+
+                        /
+
+                        <span id="tiempoTotal">0:00</span>
+
+                    </div>
+
+                    <div class="video-creditos">
+
+                        ALBA / BEAUTY IN MOTION<br>
+
+                        Video de inspiración de terceros.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- BANDA DECORATIVA -->
+
+    <div class="beauty-band">
+
+        GOOD HAIR ✦ GOOD MOOD ✦ GOOD GLOW
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-7">
+
+                    <div class="footer-brand">
+                        ALBA.
+                    </div>
+
+                    <small>
+                        © 2026 ESTÉTICA ALBA.
+                        Todos los derechos reservados.
+                    </small>
+
+                </div>
+
+                <div class="col-lg-5">
+
+                    <div class="social">
+
+                        <a href="#"
+                           data-pending
+                           aria-label="Instagram">
+
+                            <i class="bi bi-instagram"></i>
+
+                        </a>
+
+                        <a href="#"
+                           data-pending
+                           aria-label="TikTok">
+
+                            <i class="bi bi-tiktok"></i>
+
+                        </a>
+
+                        <a href="#"
+                           data-pending
+                           aria-label="Pinterest">
+
+                            <i class="bi bi-pinterest"></i>
+
+                        </a>
+
+                        <a href="reservaciones.html">
+
+                            <i class="bi bi-envelope"></i>
+                            Contacto
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="image-note">
+                Imágenes ilustrativas generadas con IA.
+                Videos de inspiración pertenecientes
+                a sus respectivos creadores.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- WHATSAPP -->
+
+    <a href="reservaciones.html"
+       class="float-wa"
+       aria-label="Preparar solicitud de cita">
+
+        <i class="bi bi-whatsapp"></i>
+
+    </a>
+
+    <!-- NOTIFICACIONES TOAST -->
+
+    <div class="toast-container position-fixed bottom-0 start-0 p-3"
+         style="z-index:2000">
+
+        <div class="toast"
+             id="aviso"
+             role="status"
+             aria-live="polite">
+
+            <div class="toast-header">
+
+                <strong class="me-auto">
+                    Estética ALBA
+                </strong>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="toast"
+                        aria-label="Cerrar">
+
+                </button>
+
+            </div>
+
+            <div class="toast-body" id="toastText"></div>
+
+        </div>
+
+    </div>
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- INFORMACIÓN JSON DE LOS TRES VIDEOS -->
+
+    <script type="application/json" id="datosReels">
+
+        [
+            {
+                "id": "cabello",
+                "numero": "01",
+                "categoria": "THE HAIR EDIT",
+                "titulo": "Transformación de cabello.",
+                "portada": "fotos/cabello.webp",
+                "video": "videos/cabello.mp4",
+                "descripcion": "Ondas, brillo y movimiento. Descubre nuevas ideas para renovar tu cabello.",
+                "enlace": "hairmatch.html"
+            },
+            {
+                "id": "unas",
+                "numero": "02",
+                "categoria": "THE NAIL EDIT",
+                "titulo": "Uñas de ensueño.",
+                "portada": "fotos/unas.webp",
+                "video": "videos/unas.mp4",
+                "descripcion": "Diseños elegantes, colores sofisticados y detalles que expresan tu estilo.",
+                "enlace": "reservaciones.html?servicio=Manicure"
+            },
+            {
+                "id": "mirada",
+                "numero": "03",
+                "categoria": "THE EYE EDIT",
+                "titulo": "Mirada perfecta.",
+                "portada": "fotos/mirada.webp",
+                "video": "videos/mirada.mp4",
+                "descripcion": "Descubre el lifting de pestañas y el laminado de cejas para realzar tu mirada.",
+                "enlace": "reservaciones.html?servicio=Lifting%20de%20pesta%C3%B1as"
+            }
+        ]
+
+    </script>
+
+    <!-- JAVASCRIPT INTERNO -->
+
+    <script>
+
+        // LEER DATOS JSON
+
+        const reels = JSON.parse(
+            document.getElementById("datosReels").textContent
+        );
+
+        const contenedor = document.getElementById(
+            "contenedorReels"
+        );
+
+        const video = document.getElementById("videoAlba");
+
+        const modalElemento = document.getElementById("reelModal");
+
+        const botonPlay = document.getElementById("playVideo");
+
+        const botonSilenciar = document.getElementById(
+            "silenciarVideo"
+        );
+
+        const mensajeError = document.getElementById("errorVideo");
+
+        let reelActual = 0;
+
+        let filtroActual = "todos";
+
+        let favoritos = [];
+
+        // RECUPERAR FAVORITOS GUARDADOS
+
+        try {
+
+            const guardados = JSON.parse(
+                localStorage.getItem("albaFavoritos") || "[]"
+            );
+
+            if (Array.isArray(guardados)) {
+
+                favoritos = [...new Set(guardados)].filter(
+                    id => reels.some(reel => reel.id === id)
+                );
+
+            }
+
+        } catch (error) {
+
+            favoritos = [];
+
+        }
+
+        // MOSTRAR NOTIFICACIONES
+
+        function aviso(mensaje) {
+
+            document.getElementById("toastText").textContent =
+                mensaje;
+
+            if (window.bootstrap) {
+
+                bootstrap.Toast.getOrCreateInstance(
+                    document.getElementById("aviso")
+                ).show();
+
+            } else {
+
+                alert(mensaje);
+
+            }
+
+        }
+
+        // FORMATEAR TIEMPO DEL VIDEO
+
+        function formatoTiempo(segundos) {
+
+            if (!Number.isFinite(segundos)) {
+
+                return "0:00";
+
+            }
+
+            const minutos = Math.floor(segundos / 60);
+
+            const restantes = Math.floor(segundos % 60);
+
+            return minutos + ":" +
+                String(restantes).padStart(2, "0");
+
+        }
+
+        // CREAR TARJETAS DINÁMICAMENTE
+
+        reels.forEach(function(reel, indice) {
+
+            const columna = document.createElement("div");
+
+            columna.className =
+                "col-md-6 col-xl-4 reel-item";
+
+            columna.dataset.id = reel.id;
+
+            columna.dataset.category = reel.id;
+
+            columna.innerHTML = `
+
+                <article class="reel-card">
+
+                    <div class="reel-visual">
+
+                        <img src="${reel.portada}"
+                             alt="${reel.titulo}"
+                             loading="lazy">
+
+                        <span class="reel-number">
+
+                            REEL ${reel.numero}
+
+                        </span>
+
+                        <span class="reel-duration"
+                              id="duracion-${reel.id}">
+
+                            VIDEO
+
+                        </span>
+
+                        <button class="play-button"
+                                data-play="${indice}"
+                                aria-label="Reproducir ${reel.titulo}">
+
+                            <i class="bi bi-play-fill"></i>
+
+                        </button>
+
+                        <div class="reel-caption">
+
+                            <span>${reel.categoria}</span>
+
+                            <h3>${reel.titulo}</h3>
+
+                        </div>
+
+                    </div>
+
+                    <div class="reel-body">
+
+                        <p>${reel.descripcion}</p>
+
+                        <div class="reel-actions">
+
+                            <button class="action-btn favorito"
+                                    data-favorito="${reel.id}"
+                                    aria-label="Guardar en favoritos"
+                                    aria-pressed="false">
+
+                                <i class="bi bi-heart"></i>
+
+                            </button>
+
+                            <button class="action-btn"
+                                    data-compartir="${reel.id}"
+                                    aria-label="Compartir video">
+
+                                <i class="bi bi-share"></i>
+
+                            </button>
+
+                            <a href="${reel.enlace}"
+                               class="action-btn"
+                               aria-label="Explorar servicio">
+
+                                <i class="bi bi-arrow-up-right"></i>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            `;
+
+            contenedor.appendChild(columna);
+
+            // OBTENER DURACIÓN REAL DEL MP4
+
+            const videoTemporal = document.createElement("video");
+
+            videoTemporal.preload = "metadata";
+
+            videoTemporal.addEventListener(
+                "loadedmetadata",
+                function() {
+
+                    document.getElementById(
+                        "duracion-" + reel.id
+                    ).textContent = formatoTiempo(
+                        videoTemporal.duration
+                    );
+
+                    videoTemporal.removeAttribute("src");
+
+                    videoTemporal.load();
+
+                },
+                { once: true }
+            );
+
+            videoTemporal.addEventListener(
+                "error",
+                function() {
+
+                    document.getElementById(
+                        "duracion-" + reel.id
+                    ).textContent = "VIDEO";
+
+                },
+                { once: true }
+            );
+
+            videoTemporal.src = reel.video;
+
+        });
+
+        // FILTRAR TARJETAS
+
+        function aplicarFiltro(categoria) {
+
+            filtroActual = categoria;
+
+            let visibles = 0;
+
+            document.querySelectorAll(".filter-btn")
+                .forEach(function(boton) {
+
+                    const activo =
+                        boton.dataset.filter === categoria;
+
+                    boton.classList.toggle("active", activo);
+
+                    boton.setAttribute(
+                        "aria-pressed",
+                        String(activo)
+                    );
+
+                });
+
+            document.querySelectorAll(".reel-item")
+                .forEach(function(tarjeta) {
+
+                    let mostrar;
+
+                    if (categoria === "todos") {
+
+                        mostrar = true;
+
+                    } else if (categoria === "favoritos") {
+
+                        mostrar = favoritos.includes(
+                            tarjeta.dataset.id
+                        );
+
+                    } else {
+
+                        mostrar =
+                            tarjeta.dataset.category === categoria;
+
+                    }
+
+                    tarjeta.classList.toggle(
+                        "d-none",
+                        !mostrar
+                    );
+
+                    if (mostrar) {
+
+                        visibles++;
+
+                    }
+
+                });
+
+            document.getElementById("sinFavoritos")
+                .classList.toggle(
+                    "d-none",
+                    categoria !== "favoritos" || visibles > 0
+                );
+
+        }
+
+        document.querySelectorAll(".filter-btn")
+            .forEach(function(boton) {
+
+                boton.addEventListener("click", function() {
+
+                    aplicarFiltro(boton.dataset.filter);
+
+                });
+
+            });
+
+        document.getElementById("explorarTodos")
+            .addEventListener("click", function() {
+
+                aplicarFiltro("todos");
+
+            });
+
+        // ACTUALIZAR FAVORITOS
+
+        function actualizarFavoritos() {
+
+            document.getElementById("contadorFavoritos")
+                .textContent = favoritos.length;
+
+            document.querySelectorAll(".favorito")
+                .forEach(function(boton) {
+
+                    const seleccionado = favoritos.includes(
+                        boton.dataset.favorito
+                    );
+
+                    boton.classList.toggle(
+                        "selected",
+                        seleccionado
+                    );
+
+                    boton.setAttribute(
+                        "aria-pressed",
+                        String(seleccionado)
+                    );
+
+                    boton.innerHTML = seleccionado
+
+                        ? '<i class="bi bi-heart-fill"></i>'
+
+                        : '<i class="bi bi-heart"></i>';
+
+                });
+
+            aplicarFiltro(filtroActual);
+
+        }
+
+        function cambiarFavorito(id) {
+
+            let mensaje;
+
+            if (favoritos.includes(id)) {
+
+                favoritos = favoritos.filter(
+                    favorito => favorito !== id
+                );
+
+                mensaje = "Look eliminado de tus favoritos.";
+
+            } else {
+
+                favoritos.push(id);
+
+                mensaje = "¡Look agregado a tus favoritos!";
+
+            }
+
+            try {
+
+                localStorage.setItem(
+                    "albaFavoritos",
+                    JSON.stringify(favoritos)
+                );
+
+            } catch (error) {
+
+                mensaje += " Disponible durante esta sesión.";
+
+            }
+
+            actualizarFavoritos();
+
+            aviso(mensaje);
+
+        }
+
+        // CARGAR VIDEO REAL
+
+        function cargarVideo(indice) {
+
+            reelActual =
+                (indice + reels.length) % reels.length;
+
+            const reel = reels[reelActual];
+
+            video.pause();
+
+            mensajeError.classList.add("d-none");
+
+            // AQUÍ SE CONECTA EL ARCHIVO MP4
+
+            video.src = reel.video;
+
+            video.poster = reel.portada;
+
+            video.load();
+
+            document.getElementById("categoriaVideo")
+                .textContent = reel.categoria;
+
+            document.getElementById("tituloVideo")
+                .textContent = reel.titulo;
+
+            document.getElementById("descripcionVideo")
+                .textContent = reel.descripcion;
+
+            document.getElementById("tiempoActual")
+                .textContent = "0:00";
+
+            document.getElementById("tiempoTotal")
+                .textContent = "0:00";
+
+            document.getElementById("barraVideo")
+                .style.width = "0%";
+
+        }
+
+        // REPRODUCIR VIDEO
+
+        function reproducirVideo() {
+
+            if (video.ended) {
+
+                video.currentTime = 0;
+
+            }
+
+            video.play().catch(function(error) {
+
+                if (error.name === "NotAllowedError") {
+
+                    aviso(
+                        "Presiona Play para iniciar el video."
+                    );
+
+                } else if (
+                    error.name !== "AbortError" &&
+                    video.error
+                ) {
+
+                    mostrarErrorVideo();
+
+                }
+
+            });
+
+        }
+
+        // ABRIR MODAL
+
+        function abrirVideo(indice) {
+
+            if (!window.bootstrap) {
+
+                window.open(
+                    reels[indice].video,
+                    "_blank",
+                    "noopener,noreferrer"
+                );
+
+                return;
+
+            }
+
+            cargarVideo(indice);
+
+            const modal = bootstrap.Modal.getOrCreateInstance(
+                modalElemento
+            );
+
+            modal.show();
+
+            reproducirVideo();
+
+        }
+
+        // EVENTOS DE LAS TARJETAS
+
+        contenedor.addEventListener("click", function(evento) {
+
+            const botonReel = evento.target.closest(
+                "[data-play]"
+            );
+
+            const botonFavorito = evento.target.closest(
+                "[data-favorito]"
+            );
+
+            const botonCompartir = evento.target.closest(
+                "[data-compartir]"
+            );
+
+            if (botonReel) {
+
+                abrirVideo(Number(botonReel.dataset.play));
+
+            }
+
+            if (botonFavorito) {
+
+                cambiarFavorito(
+                    botonFavorito.dataset.favorito
+                );
+
+            }
+
+            if (botonCompartir) {
+
+                compartirReel(
+                    botonCompartir.dataset.compartir
+                );
+
+            }
+
+        });
+
+        // BOTÓN PLAY Y PAUSA
+
+        botonPlay.addEventListener("click", function() {
+
+            if (video.paused) {
+
+                reproducirVideo();
+
+            } else {
+
+                video.pause();
+
+            }
+
+        });
+
+        video.addEventListener("play", function() {
+
+            botonPlay.innerHTML =
+                '<i class="bi bi-pause-fill"></i>';
+
+            botonPlay.setAttribute(
+                "aria-label",
+                "Pausar video"
+            );
+
+        });
+
+        video.addEventListener("pause", function() {
+
+            botonPlay.innerHTML =
+                '<i class="bi bi-play-fill"></i>';
+
+            botonPlay.setAttribute(
+                "aria-label",
+                "Reproducir video"
+            );
+
+        });
+
+        // VIDEO ANTERIOR
+
+        document.getElementById("anteriorVideo")
+            .addEventListener("click", function() {
+
+                cargarVideo(reelActual - 1);
+
+                reproducirVideo();
+
+            });
+
+        // SIGUIENTE VIDEO
+
+        document.getElementById("siguienteVideo")
+            .addEventListener("click", function() {
+
+                cargarVideo(reelActual + 1);
+
+                reproducirVideo();
+
+            });
+
+        // CONTROL DE SONIDO
+
+        botonSilenciar.addEventListener("click", function() {
+
+            video.muted = !video.muted;
+
+        });
+
+        video.addEventListener("volumechange", function() {
+
+            const silenciado =
+                video.muted || video.volume === 0;
+
+            botonSilenciar.innerHTML = silenciado
+
+                ? '<i class="bi bi-volume-mute-fill"></i>'
+
+                : '<i class="bi bi-volume-up-fill"></i>';
+
+            botonSilenciar.setAttribute(
+                "aria-label",
+                silenciado
+                    ? "Activar sonido"
+                    : "Silenciar video"
+            );
+
+        });
+
+        // DURACIÓN DEL VIDEO
+
+        video.addEventListener("loadedmetadata", function() {
+
+            document.getElementById("tiempoTotal")
+                .textContent = formatoTiempo(video.duration);
+
+            mensajeError.classList.add("d-none");
+
+        });
+
+        // BARRA DE PROGRESO
+
+        video.addEventListener("timeupdate", function() {
+
+            document.getElementById("tiempoActual")
+                .textContent = formatoTiempo(
+                    video.currentTime
+                );
+
+            if (
+                Number.isFinite(video.duration) &&
+                video.duration > 0
+            ) {
+
+                const porcentaje =
+                    video.currentTime / video.duration * 100;
+
+                document.getElementById("barraVideo")
+                    .style.width = porcentaje + "%";
+
+            }
+
+        });
+
+        // AL FINALIZAR EL VIDEO
+
+        video.addEventListener("ended", function() {
+
+            botonPlay.innerHTML =
+                '<i class="bi bi-play-fill"></i>';
+
+            botonPlay.setAttribute(
+                "aria-label",
+                "Volver a reproducir"
+            );
+
+        });
+
+        // DETENER VIDEO AL CERRAR EL MODAL
+
+        modalElemento.addEventListener(
+            "hide.bs.modal",
+            function() {
+
+                video.pause();
+
+            }
+        );
+
+        modalElemento.addEventListener(
+            "hidden.bs.modal",
+            function() {
+
+                video.removeAttribute("src");
+
+                video.load();
+
+                mensajeError.classList.add("d-none");
+
+            }
+        );
+
+        // MOSTRAR ERROR SI EL VIDEO NO CARGA
+
+        function mostrarErrorVideo() {
+
+            mensajeError.classList.remove("d-none");
+
+            mensajeError.textContent =
+
+                "No se pudo reproducir el archivo " +
+
+                reels[reelActual].video +
+
+                ". Comprueba que exista en la carpeta videos " +
+
+                "y que sea un MP4 compatible con tu navegador.";
+
+        }
+
+        video.addEventListener("error", function() {
+
+            if (video.getAttribute("src")) {
+
+                mostrarErrorVideo();
+
+            }
+
+        });
+
+        // COMPARTIR REELS
+
+        async function compartirReel(id) {
+
+            const reel = reels.find(
+                elemento => elemento.id === id
+            );
+
+            if (!reel) return;
+
+            const enlace = new URL(window.location.href);
+
+            enlace.searchParams.set("reel", id);
+
+            enlace.hash = "galeria";
+
+            const texto =
+                "Estética ALBA | " + reel.titulo;
+
+            const esLocal =
+                enlace.protocol === "file:" ||
+                enlace.hostname === "localhost" ||
+                enlace.hostname === "127.0.0.1";
+
+            try {
+
+                if (esLocal) {
+
+                    if (navigator.clipboard) {
+
+                        await navigator.clipboard.writeText(
+                            texto
+                        );
+
+                        aviso(
+                            "Título copiado. El sitio aún no está publicado."
+                        );
+
+                    } else {
+
+                        window.prompt(
+                            "Copia esta inspiración:",
+                            texto
+                        );
+
+                    }
+
+                } else if (navigator.share) {
+
+                    await navigator.share({
+
+                        title: "Glow Reels | ALBA",
+
+                        text: texto,
+
+                        url: enlace.href
+
+                    });
+
+                } else if (navigator.clipboard) {
+
+                    await navigator.clipboard.writeText(
+                        enlace.href
+                    );
+
+                    aviso("¡Enlace copiado!");
+
+                } else {
+
+                    window.prompt(
+                        "Copia el enlace:",
+                        enlace.href
+                    );
+
+                }
+
+            } catch (error) {
+
+                if (error.name !== "AbortError") {
+
+                    aviso("No fue posible compartir el reel.");
+
+                }
+
+            }
+
+        }
+
+        // REDES SOCIALES PENDIENTES
+
+        document.querySelectorAll("[data-pending]")
+            .forEach(function(red) {
+
+                red.addEventListener("click", function(evento) {
+
+                    evento.preventDefault();
+
+                    aviso("Información oficial por confirmar.");
+
+                });
+
+            });
+
+        // PROTEGER DISEÑO SI UNA IMAGEN NO CARGA
+
+        document.querySelectorAll('img[src^="fotos/"]')
+            .forEach(function(imagen) {
+
+                function imagenNoDisponible() {
+
+                    imagen.style.visibility = "hidden";
+
+                    imagen.parentElement.classList.add(
+                        "fallback"
+                    );
+
+                }
+
+                imagen.addEventListener(
+                    "error",
+                    imagenNoDisponible
+                );
+
+                if (
+                    imagen.complete &&
+                    imagen.naturalWidth === 0
+                ) {
+
+                    imagenNoDisponible();
+
+                }
+
+            });
+
+        // MOSTRAR FAVORITOS GUARDADOS
+
+        actualizarFavoritos();
+
+        // ABRIR REEL DESDE ENLACE COMPARTIDO
+
+        const parametros = new URLSearchParams(
+            window.location.search
+        );
+
+        const reelCompartido = parametros.get("reel");
+
+        if (reelCompartido) {
+
+            const indice = reels.findIndex(
+                reel => reel.id === reelCompartido
+            );
+
+            if (indice !== -1) {
+
+                cargarVideo(indice);
+
+                if (window.bootstrap) {
+
+                    bootstrap.Modal.getOrCreateInstance(
+                        modalElemento
+                    ).show();
+
+                }
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>
